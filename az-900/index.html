@@ -1,0 +1,596 @@
+<!doctype html>
+<html lang="pt-BR" class="sem-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simulado AZ-900 grátis: 15 questões comentadas</title>
+<meta name="description" content="15 questões grátis no estilo da prova AZ-900, com a explicação de cada alternativa e o link da fonte oficial. Sem cadastro.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Simulado AZ-900 grátis: 15 questões comentadas">
+<meta property="og:description" content="15 questões grátis no estilo da prova AZ-900, com a explicação de cada alternativa e o link da fonte oficial. Sem cadastro.">
+<meta property="og:locale" content="pt_BR">
+<link rel="canonical" href="https://simulado-explicado.github.io/az-900/">
+<link rel="alternate" hreflang="pt-BR" href="https://simulado-explicado.github.io/az-900/">
+<link rel="alternate" hreflang="es" href="https://simulado-explicado.github.io/es/az-900/">
+<link rel="alternate" hreflang="x-default" href="https://simulado-explicado.github.io/az-900/">
+<meta property="og:url" content="https://simulado-explicado.github.io/az-900/">
+<meta property="og:image" content="https://simulado-explicado.github.io/capa.png">
+<meta name="theme-color" content="#fbf8f1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23fbf8f1'/%3E%3Cpath d='M13 37c-2-9 3-19 12-24' fill='none' stroke='%23f5d547' stroke-width='11' stroke-linecap='round'/%3E%3Cpath d='M33 7c13 1 23 11 23 24 0 14-11 25-25 25C17 56 7 46 8 32 9 20 19 9 34 9' fill='none' stroke='%231f2a44' stroke-width='4.5' stroke-linecap='round'/%3E%3Cpath d='M20 33l9 9 17-20' fill='none' stroke='%231f2a44' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<style>
+:root {
+  --papel: #fbf8f1; --folha: #fffdf8; --tinta: #1f2a44; --tinta-2: #4b556e; --linha: #e4dccb;
+  --marca: #f5d547; --marca-2: rgba(245, 213, 71, .55); --margem: #eab0a8;
+  --verde: #2b7a4b; --verde-2: #eaf4ed; --vermelho: #b8372b; --vermelho-2: #fbecea;
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--papel); color: var(--tinta); font-family: var(--sans); font-size: 17px; line-height: 1.6; }
+a { color: var(--tinta); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.pagina { max-width: 700px; margin: 0 auto; padding: 18px 18px 56px; }
+
+.topo { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.nome { display: inline-flex; align-items: center; gap: 10px; color: var(--tinta); text-decoration: none; font-family: var(--serif); font-size: 20px; font-weight: 700; }
+.logo { width: 40px; height: 40px; flex: none; }
+.idioma { font-size: 15px; color: var(--tinta-2); }
+
+h1 { font-family: var(--serif); font-size: clamp(30px, 6.2vw, 44px); line-height: 1.12; font-weight: 700; letter-spacing: -.01em; margin: 36px 0 16px; text-wrap: balance; }
+.grifo { background: linear-gradient(100deg, transparent 0 1%, var(--marca-2) 2% 97%, transparent 99%); padding: 0 .12em; margin: 0 -.12em; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.chamada { margin: 0 0 6px; font-size: 19px; color: var(--tinta-2); max-width: 58ch; }
+.detalhes { margin: 0; font-size: 15px; color: var(--tinta-2); }
+
+.bilhete { position: relative; margin: 34px 4px 40px; padding: 22px 22px 18px; background: #fff; border: 1px solid var(--linha); transform: rotate(-.7deg); box-shadow: 0 10px 22px -16px rgba(31, 42, 68, .45); }
+.bilhete::before { content: ""; position: absolute; top: -11px; left: 50%; width: 92px; height: 22px; margin-left: -46px; background: rgba(245, 213, 71, .6); transform: rotate(2deg); }
+.bilhete p { margin: 0 0 8px; font-family: var(--serif); font-size: 18px; line-height: 1.55; }
+.bilhete p:last-child { margin: 0; }
+
+.questoes { list-style: none; margin: 0; padding: 0; }
+.questao { padding: 30px 0 28px; border-top: 1px dashed var(--linha); scroll-margin-top: 12px; }
+.questao:first-child { border-top: 0; padding-top: 8px; }
+.cabeca { display: flex; align-items: baseline; gap: 10px; margin-bottom: 8px; }
+.num { font-family: var(--serif); font-size: 34px; font-weight: 700; line-height: 1; }
+.de { font-size: 14px; color: var(--tinta-2); }
+.tema { font-family: var(--serif); font-style: italic; font-size: 15px; color: var(--tinta-2); margin-left: auto; text-align: right; }
+.enunciado { margin: 0 0 16px; font-size: 18.5px; font-weight: 500; }
+
+.opcoes { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+.opcao { width: 100%; display: grid; grid-template-columns: 40px 1fr; gap: 8px; align-items: start; text-align: left; font: inherit; font-size: 17px; color: var(--tinta); background: transparent; border: 0; border-radius: 6px; padding: 8px 8px 8px 4px; cursor: pointer; }
+.opcao:hover:not([aria-disabled]) { background: rgba(245, 213, 71, .22); }
+.sem-js .opcao, .opcao[aria-disabled] { cursor: default; }
+.opcao .texto { padding-top: 5px; }
+.letra { position: relative; width: 36px; height: 36px; display: grid; place-items: center; font-family: var(--serif); font-size: 19px; font-weight: 700; color: var(--tinta-2); }
+.circulo { position: absolute; inset: -3px; width: 42px; height: 42px; overflow: visible; }
+.circulo path { fill: none; stroke: var(--linha); stroke-width: 2.2; stroke-linecap: round; }
+.opcao.certa .letra, .opcao.errada .letra { color: var(--tinta); }
+.opcao.certa .circulo path { stroke: var(--verde); stroke-width: 3; stroke-dasharray: 130; stroke-dashoffset: 130; animation: risca .5s ease-out forwards; }
+.opcao.errada .circulo path { stroke: var(--vermelho); stroke-width: 3; stroke-dasharray: 130; stroke-dashoffset: 130; animation: risca .5s ease-out forwards; }
+.opcao.certa .texto { font-weight: 600; }
+.opcao.errada .texto { color: var(--tinta-2); text-decoration: line-through; text-decoration-color: var(--vermelho); text-decoration-thickness: 1.5px; }
+@keyframes risca { to { stroke-dashoffset: 0; } }
+@media (prefers-reduced-motion: reduce) { .opcao .circulo path { animation: none !important; stroke-dashoffset: 0 !important; } }
+:focus-visible { outline: 2px solid var(--tinta); outline-offset: 2px; }
+
+.veredito { margin: 12px 0 0; font-family: var(--serif); font-style: italic; font-size: 18px; }
+.veredito.ok { color: var(--verde); }
+.veredito.bad { color: var(--vermelho); }
+details { margin-top: 12px; }
+summary { cursor: pointer; display: inline-block; font-weight: 600; color: var(--tinta); text-decoration: underline; text-decoration-color: var(--marca); text-decoration-thickness: 3px; text-underline-offset: 4px; }
+.explica { margin-top: 14px; padding: 4px 0 4px 18px; border-left: 3px solid var(--marca); display: grid; gap: 10px; }
+.explica p { margin: 0; }
+.gabarito b { color: var(--verde); }
+.sub { font-family: var(--serif); font-style: italic; font-weight: 700; }
+.porque { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; font-size: 15.5px; color: var(--tinta-2); }
+.porque li { display: grid; grid-template-columns: 22px 1fr; gap: 6px; }
+.porque b { font-family: var(--serif); color: var(--tinta); }
+
+.placar { margin: 18px 0 40px; padding-top: 22px; border-top: 1px dashed var(--linha); }
+.placar .total { margin: 0; color: var(--tinta); font-family: var(--serif); font-size: 28px; font-weight: 700; }
+.placar .total span { background: linear-gradient(transparent 62%, var(--marca-2) 62% 92%, transparent 92%); }
+.placar p { margin: 4px 0 0; color: var(--tinta-2); }
+
+.continua { background: #fff; border: 1px solid var(--linha); border-radius: 4px; padding: 26px 24px; box-shadow: 0 10px 22px -18px rgba(31, 42, 68, .5); }
+.continua h2 { margin: 0 0 8px; font-family: var(--serif); font-size: 26px; line-height: 1.2; }
+.continua p { margin: 0 0 18px; }
+.botao { display: inline-block; text-decoration: none; font-weight: 700; color: var(--tinta); background: var(--marca); border: 2px solid var(--tinta); border-radius: 6px; padding: 11px 18px; }
+.botao:hover { background: #f8de6a; }
+
+.rodape { margin-top: 40px; font-size: 13.5px; color: var(--tinta-2); display: grid; gap: 4px; }
+.rodape p { margin: 0; }
+
+@media (min-width: 720px) {
+  .questoes { border-left: 2px solid var(--margem); padding-left: 26px; margin-left: -28px; }
+}
+.outros { margin-top: 36px; }
+.outros h2 { margin: 0 0 8px; font-family: var(--serif); font-size: 22px; line-height: 1.25; }
+.outros ul { margin: 0; padding-left: 20px; }
+.outros li { margin: 4px 0; }
+.fonte { font-size: 15px; color: var(--tinta-2); }
+.prova { margin: 0 0 28px; }
+.prova h2, .outros h2 { margin: 0 0 8px; font-family: var(--serif); font-size: 22px; line-height: 1.25; }
+.prova ul, .outros ul { margin: 0; padding-left: 20px; }
+.prova li, .outros li { margin: 4px 0; }
+.outros { margin-top: 36px; }
+</style>
+</head>
+<body>
+<div class="pagina">
+  <header class="topo">
+    <a class="nome" href="/"><svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><path d="M13 37c-2-9 3-19 12-24" fill="none" stroke="#f5d547" stroke-width="11" stroke-linecap="round" opacity=".9"/><path d="M33 7c13 1 23 11 23 24 0 14-11 25-25 25C17 56 7 46 8 32 9 20 19 9 34 9" fill="none" stroke="#1f2a44" stroke-width="3.6" stroke-linecap="round"/><path d="M20 33l9 9 17-20" fill="none" stroke="#1f2a44" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>Simulado Explicado</a>
+    <a class="idioma" href="/es/az-900/" hreflang="es" lang="es">Español</a>
+  </header>
+
+  <main>
+    <h1>15 questões comentadas da prova <span class="grifo">AZ-900</span></h1>
+    <p class="chamada">Escolha uma alternativa. Na hora, você vê se acertou e por que cada uma das outras está errada.</p>
+    <p class="detalhes">Grátis e sem cadastro. Leva uns 20 minutos. Atualizado em dezembro de 2026.</p>
+
+    <aside class="bilhete">
+      <p>Oi! Eu trabalho com service desk e tenho a certificação AZ-900. Montei estas questões a partir do guia de estudo oficial, na versão de julho de 2026. A divisão segue os pesos do guia: 4 de conceitos de nuvem, 6 de arquitetura e serviços e 5 de gerenciamento e governança.</p>
+      <p>Uma dica: decorar nomes ajuda pouco. O que resolve é saber a diferença entre os parecidos, como Azure Policy e RBAC, ou LRS, ZRS e GRS.</p>
+    </aside>
+
+    <ol class="questoes">
+      <li class="questao" id="q1" data-certa="A">
+        <div class="cabeca"><span class="num">1</span><span class="de">de 15</span><span class="tema">Conceitos de nuvem</span></div>
+        <p class="enunciado">Um hospital mantém os prontuários em servidores próprios, por regra interna, e usa o Azure para o site e o agendamento. Os dois ambientes trocam dados. Qual modelo de nuvem é esse?</p>
+        <ul class="opcoes">
+          <li><button type="button" class="opcao" data-letra="A"><span class="letra">A</span><span class="texto">Nuvem híbrida</span></button></li>
+          <li><button type="button" class="opcao" data-letra="B"><span class="letra">B</span><span class="texto">Nuvem pública</span></button></li>
+          <li><button type="button" class="opcao" data-letra="C"><span class="letra">C</span><span class="texto">Nuvem privada</span></button></li>
+          <li><button type="button" class="opcao" data-letra="D"><span class="letra">D</span><span class="texto">Multinuvem</span></button></li>
+        </ul>
+        <p class="veredito" hidden></p>
+        <details>
+          <summary>Ver resposta e explicação</summary>
+          <div class="explica">
+            <p class="gabarito">Resposta certa: <b>A) Nuvem híbrida</b></p>
+            <p>Híbrida é a nuvem que liga o ambiente privado ao público. É comum quando uma lei, um contrato ou um sistema antigo impede de levar tudo. O preço dessa liberdade é a complexidade: a equipe passa a cuidar de dois ambientes.</p>
+            <p class="sub">Por que as outras estão erradas</p>
+            <ul class="porque">
+              <li><b>B</b><span>Seria pública se tudo estivesse no Azure, sem nada nos servidores do hospital.</span></li>
+              <li><b>C</b><span>Seria privada se o ambiente fosse usado só pelo hospital, sem a parte no Azure.</span></li>
+              <li><b>D</b><span>É usar dois ou mais provedores de nuvem pública. Aqui só há um.</span></li>
+            </ul>
+            <p class="fonte">Fonte oficial: <a href="https://learn.microsoft.com/pt-br/training/modules/describe-cloud-compute/5-define-cloud-models" rel="noopener">Definir modelos de nuvem</a></p>
+          </div>
+        </details>
+      </li>
+      <li class="questao" id="q2" data-certa="C">
+        <div class="cabeca"><span class="num">2</span><span class="de">de 15</span><span class="tema">Conceitos de nuvem</span></div>
+        <p class="enunciado">Antes, a empresa comprava servidores a cada quatro anos. Agora, no Azure, a fatura muda todo mês, e o contador quer saber por quê. Qual é a melhor explicação?</p>
+        <ul class="opcoes">
+          <li><button type="button" class="opcao" data-letra="A"><span class="letra">A</span><span class="texto">A Microsoft divide o preço dos servidores em parcelas mensais</span></button></li>
+          <li><button type="button" class="opcao" data-letra="B"><span class="letra">B</span><span class="texto">O preço dos serviços é sorteado a cada novo ciclo</span></button></li>
+          <li><button type="button" class="opcao" data-letra="C"><span class="letra">C</span><span class="texto">O modelo é baseado em consumo: paga-se pelo que foi usado</span></button></li>
+          <li><button type="button" class="opcao" data-letra="D"><span class="letra">D</span><span class="texto">A nuvem só aceita despesas de capital (CapEx)</span></button></li>
+        </ul>
+        <p class="veredito" hidden></p>
+        <details>
+          <summary>Ver resposta e explicação</summary>
+          <div class="explica">
+            <p class="gabarito">Resposta certa: <b>C) O modelo é baseado em consumo: paga-se pelo que foi usado</b></p>
+            <p>Comprar servidor é um gasto grande e adiantado, mesmo que a máquina fique ociosa. Na nuvem, paga-se conforme o uso, e desligar o que não serve reduz a conta. Por isso a fatura sobe e desce com o movimento da empresa.</p>
+            <p class="sub">Por que as outras estão erradas</p>
+            <ul class="porque">
+              <li><b>A</b><span>A empresa não está comprando servidores aos poucos. Ela usa os da Microsoft.</span></li>
+              <li><b>B</b><span>Os preços são publicados. O que varia é quanto a empresa usou.</span></li>
+              <li><b>D</b><span>É o contrário. Comprar servidor é despesa de capital; pagar pelo uso é despesa operacional (OpEx).</span></li>
+            </ul>
+            <p class="fonte">Fonte oficial: <a href="https://learn.microsoft.com/pt-br/training/modules/describe-cloud-compute/6-describe-consumption-based-model" rel="noopener">Modelo baseado em consumo</a></p>
+          </div>
+        </details>
+      </li>
+      <li class="questao" id="q3" data-certa="D">
+        <div class="cabeca"><span class="num">3</span><span class="de">de 15</span><span class="tema">Conceitos de nuvem</span></div>
+        <p class="enunciado">Uma equipe quer publicar um aplicativo web que ela mesma escreveu, sem instalar nem atualizar sistema operacional. Qual tipo de serviço combina com isso?</p>
+        <ul class="opcoes">
+          <li><button type="button" class="opcao" data-letra="A"><span class="letra">A</span><span class="texto">Infraestrutura como serviço (IaaS)</span></button></li>
+          <li><button type="button" class="opcao" data-letra="B"><span class="letra">B</span><span class="texto">Software como serviço (SaaS)</span></button></li>
+          <li><button type="button" class="opcao" data-letra="C"><span class="letra">C</span><span class="texto">Servidor próprio no escritório (local)</span></button></li>
+          <li><button type="button" class="opcao" data-letra="D"><span class="letra">D</span><span class="texto">Plataforma como serviço (PaaS)</span></button></li>
+        </ul>
+        <p class="veredito" hidden></p>
+        <details>
+          <summary>Ver resposta e explicação</summary>
+          <div class="explica">
+            <p class="gabarito">Resposta certa: <b>D) Plataforma como serviço (PaaS)</b></p>
+            <p>No PaaS, a equipe traz o código e os dados, e a Microsoft cuida do servidor, do sistema operacional e das ferramentas de execução. O Serviço de Aplicativo do Azure é um exemplo. Uma ordem para lembrar: IaaS dá mais controle e mais trabalho, SaaS dá menos dos dois, e PaaS fica no meio.</p>
+            <p class="sub">Por que as outras estão erradas</p>
+            <ul class="porque">
+              <li><b>A</b><span>Em máquinas virtuais, a equipe continuaria cuidando do sistema operacional.</span></li>
+              <li><b>B</b><span>No SaaS, o programa já vem pronto, como o Microsoft 365. Não há código próprio para publicar.</span></li>
+              <li><b>C</b><span>Aí a equipe cuidaria de tudo, até do equipamento.</span></li>
+            </ul>
+            <p class="fonte">Fonte oficial: <a href="https://learn.microsoft.com/pt-br/training/modules/describe-cloud-service-types/3-describe-platform-service" rel="noopener">Plataforma como serviço</a></p>
+          </div>
+        </details>
+      </li>
+      <li class="questao" id="q4" data-certa="B">
+        <div class="cabeca"><span class="num">4</span><span class="de">de 15</span><span class="tema">Conceitos de nuvem</span></div>
+        <p class="enunciado">Uma loja virtual ficou lenta. Em vez de trocar o servidor por um maior, a equipe colocou mais duas máquinas virtuais iguais dividindo o trabalho. O que ela fez?</p>
+        <ul class="opcoes">
+          <li><button type="button" class="opcao" data-letra="A"><span class="letra">A</span><span class="texto">Escala vertical</span></button></li>
+          <li><button type="button" class="opcao" data-letra="B"><span class="letra">B</span><span class="texto">Escala horizontal</span></button></li>
+          <li><button type="button" class="opcao" data-letra="C"><span class="letra">C</span><span class="texto">Recuperação de desastre</span></button></li>
+          <li><button type="button" class="opcao" data-letra="D"><span class="letra">D</span><span class="texto">Migração</span></button></li>
+        </ul>
+        <p class="veredito" hidden></p>
+        <details>
+          <summary>Ver resposta e explicação</summary>
+          <div class="explica">
+            <p class="gabarito">Resposta certa: <b>B) Escala horizontal</b></p>
+            <p>Horizontal muda a quantidade de máquinas; vertical muda o tamanho delas. A horizontal tem uma vantagem extra: se uma máquina falhar, as outras continuam atendendo. E dá para voltar ao número antigo quando o movimento cair.</p>
+            <p class="sub">Por que as outras estão erradas</p>
+            <ul class="porque">
+              <li><b>A</b><span>Seria aumentar a mesma máquina, com mais memória ou processador.</span></li>
+              <li><b>C</b><span>É voltar a funcionar depois de uma falha grave, muitas vezes em outra região.</span></li>
+              <li><b>D</b><span>É levar um sistema de um ambiente para outro. A loja já estava na nuvem.</span></li>
+            </ul>
+            <p class="fonte">Fonte oficial: <a href="https://learn.microsoft.com/pt-br/training/modules/describe-benefits-use-cloud-services/2-high-availability-scalability-cloud" rel="noopener">Alta disponibilidade e escalabilidade</a></p>
+          </div>
+        </details>
+      </li>
+      <li class="questao" id="q5" data-certa="D">
+        <div class="cabeca"><span class="num">5</span><span class="de">de 15</span><span class="tema">Arquitetura e serviços</span></div>
+        <p class="enunciado">Um sistema precisa continuar no ar mesmo que um datacenter inteiro fique sem energia. Os dados não podem sair da região. O que usar?</p>
+        <ul class="opcoes">
+          <li><button type="button" class="opcao" data-letra="A"><span class="letra">A</span><span class="texto">Pares de regiões</span></button></li>
+          <li><button type="button" class="opcao" data-letra="B"><span class="letra">B</span><span class="texto">Grupos de recursos</span></button></li>
+          <li><button type="button" class="opcao" data-letra="C"><span class="letra">C</span><span class="texto">Assinaturas separadas do Azure</span></button></li>
+          <li><button type="button" class="opcao" data-letra="D"><span class="letra">D</span><span class="texto">Zonas de disponibilidade</span></button></li>
+        </ul>
+        <p class="veredito" hidden></p>
+        <details>
+          <summary>Ver resposta e explicação</summary>
+          <div class="explica">
+            <p class="gabarito">Resposta certa: <b>D) Zonas de disponibilidade</b></p>
+            <p>Uma zona de disponibilidade é um grupo separado de datacenters dentro da mesma região, com energia, resfriamento e rede independentes. Com o sistema em duas ou três zonas, a queda de uma não derruba o serviço. Nem toda região do Azure tem zonas, então vale conferir antes.</p>
+            <p class="sub">Por que as outras estão erradas</p>
+            <ul class="porque">
+              <li><b>A</b><span>Levaria uma cópia para outra região, e os dados não podem sair desta.</span></li>
+              <li><b>B</b><span>Organizam recursos para gerenciar juntos. Não protegem contra falha.</span></li>
+              <li><b>C</b><span>Separam cobrança e acesso. As máquinas poderiam estar no mesmo datacenter.</span></li>
+            </ul>
+            <p class="fonte">Fonte oficial: <a href="https://learn.microsoft.com/pt-br/azure/reliability/availability-zones-overview" rel="noopener">O que são zonas de disponibilidade</a></p>
+          </div>
+        </details>
+      </li>
+      <li class="questao" id="q6" data-certa="A">
+        <div class="cabeca"><span class="num">6</span><span class="de">de 15</span><span class="tema">Arquitetura e serviços</span></div>
+        <p class="enunciado">Uma empresa tem 12 assinaturas do Azure e quer aplicar a mesma regra de governança a todas de uma vez. Em que nível ela deve aplicar?</p>
+        <ul class="opcoes">
+          <li><button type="button" class="opcao" data-letra="A"><span class="letra">A</span><span class="texto">Grupo de gerenciamento</span></button></li>
+          <li><button type="button" class="opcao" data-letra="B"><span class="letra">B</span><span class="texto">Grupo de recursos</span></button></li>
+          <li><button type="button" class="opcao" data-letra="C"><span class="letra">C</span><span class="texto">Zona de disponibilidade</span></button></li>
+          <li><button type="button" class="opcao" data-letra="D"><span class="letra">D</span><span class="texto">Cada recurso, um por um</span></button></li>
+        </ul>
+        <p class="veredito" hidden></p>
+        <details>
+          <summary>Ver resposta e explicação</summary>
+          <div class="explica">
+            <p class="gabarito">Resposta certa: <b>A) Grupo de gerenciamento</b></p>
+            <p>A ordem, de cima para baixo, é: grupo de gerenciamento, assinatura, grupo de recursos e recurso. O que se aplica em cima vale para tudo o que está embaixo, por herança. Então basta juntar as 12 assinaturas num grupo de gerenciamento.</p>
+            <p class="sub">Por que as outras estão erradas</p>
+            <ul class="porque">
+              <li><b>B</b><span>Fica dentro de uma única assinatura. Seria preciso repetir a regra muitas vezes.</span></li>
+              <li><b>C</b><span>É um lugar físico, não um nível de organização.</span></li>
+              <li><b>D</b><span>Funciona, mas dá um trabalho enorme e algum sempre fica de fora.</span></li>
+            </ul>
+            <p class="fonte">Fonte oficial: <a href="https://learn.microsoft.com/pt-br/azure/governance/management-groups/overview" rel="noopener">Grupos de gerenciamento do Azure</a></p>
+          </div>
+        </details>
+      </li>
+      <li class="questao" id="q7" data-certa="A">
+        <div class="cabeca"><span class="num">7</span><span class="de">de 15</span><span class="tema">Arquitetura e serviços</span></div>
+        <p class="enunciado">Na semana de matrículas, um portal precisa passar de 3 para 20 máquinas virtuais iguais e voltar a 3 depois, sem ninguém mexer. Qual recurso faz isso?</p>
+        <ul class="opcoes">
+          <li><button type="button" class="opcao" data-letra="A"><span class="letra">A</span><span class="texto">Conjuntos de Dimensionamento de Máquinas Virtuais</span></button></li>
+          <li><button type="button" class="opcao" data-letra="B"><span class="letra">B</span><span class="texto">Conjuntos de disponibilidade de máquinas virtuais</span></button></li>
+          <li><button type="button" class="opcao" data-letra="C"><span class="letra">C</span><span class="texto">Área de Trabalho Virtual do Azure</span></button></li>
+          <li><button type="button" class="opcao" data-letra="D"><span class="letra">D</span><span class="texto">Azure Data Box</span></button></li>
+        </ul>
+        <p class="veredito" hidden></p>
+        <details>
+          <summary>Ver resposta e explicação</summary>
+          <div class="explica">
+            <p class="gabarito">Resposta certa: <b>A) Conjuntos de Dimensionamento de Máquinas Virtuais</b></p>
+            <p>O conjunto de dimensionamento gerencia um grupo de máquinas iguais, atrás de um balanceador de carga, e muda a quantidade conforme a procura ou o horário. Cuidado com os nomes: conjunto de dimensionamento muda a quantidade, conjunto de disponibilidade só espalha o que já existe.</p>
+            <p class="sub">Por que as outras estão erradas</p>
+            <ul class="porque">
+              <li><b>B</b><span>Espalham as máquinas para que uma falha não atinja todas. Não criam máquinas novas.</span></li>
+              <li><b>C</b><span>Entrega computadores Windows pela nuvem para as pessoas trabalharem.</span></li>
+              <li><b>D</b><span>É um equipamento para levar muitos dados ao Azure pelo correio.</span></li>
+            </ul>
+            <p class="fonte">Fonte oficial: <a href="https://learn.microsoft.com/pt-br/azure/virtual-machine-scale-sets/overview" rel="noopener">Conjuntos de Dimensionamento de Máquinas Virtuais</a></p>
+          </div>
+        </details>
+      </li>
+      <li class="questao" id="q8" data-certa="C">
+        <div class="cabeca"><span class="num">8</span><span class="de">de 15</span><span class="tema">Arquitetura e serviços</span></div>
+        <p class="enunciado">Um banco quer ligar o próprio datacenter ao Azure por uma conexão privada, que não passe pela internet pública. Qual serviço atende?</p>
+        <ul class="opcoes">
+          <li><button type="button" class="opcao" data-letra="A"><span class="letra">A</span><span class="texto">Gateway de VPN do Azure</span></button></li>
+          <li><button type="button" class="opcao" data-letra="B"><span class="letra">B</span><span class="texto">Emparelhamento de redes virtuais</span></button></li>
+          <li><button type="button" class="opcao" data-letra="C"><span class="letra">C</span><span class="texto">Azure ExpressRoute</span></button></li>
+          <li><button type="button" class="opcao" data-letra="D"><span class="letra">D</span><span class="texto">DNS do Azure</span></button></li>
+        </ul>
+        <p class="veredito" hidden></p>
+        <details>
+          <summary>Ver resposta e explicação</summary>
+          <div class="explica">
+            <p class="gabarito">Resposta certa: <b>C) Azure ExpressRoute</b></p>
+            <p>O ExpressRoute usa a rede de um provedor de conectividade, com velocidade mais estável. Costuma custar mais e demorar mais para instalar do que uma VPN. Na prova, procure a pista: “não passa pela internet pública” aponta para o ExpressRoute; “criptografado pela internet”, para a VPN.</p>
+            <p class="sub">Por que as outras estão erradas</p>
+            <ul class="porque">
+              <li><b>A</b><span>Criptografa o tráfego, mas ele viaja pela internet pública.</span></li>
+              <li><b>B</b><span>Liga duas redes virtuais dentro do Azure, não o datacenter da empresa.</span></li>
+              <li><b>D</b><span>Traduz nomes de domínio em endereços IP. Não conecta redes.</span></li>
+            </ul>
+            <p class="fonte">Fonte oficial: <a href="https://learn.microsoft.com/pt-br/azure/expressroute/expressroute-introduction" rel="noopener">O que é o Azure ExpressRoute</a></p>
+          </div>
+        </details>
+      </li>
+      <li class="questao" id="q9" data-certa="B">
+        <div class="cabeca"><span class="num">9</span><span class="de">de 15</span><span class="tema">Arquitetura e serviços</span></div>
+        <p class="enunciado">Uma seguradora quer que os arquivos guardados no Azure sobrevivam até à perda de uma região inteira. Qual opção de redundância atende?</p>
+        <ul class="opcoes">
+          <li><button type="button" class="opcao" data-letra="A"><span class="letra">A</span><span class="texto">Armazenamento com redundância local (LRS)</span></button></li>
+          <li><button type="button" class="opcao" data-letra="B"><span class="letra">B</span><span class="texto">Armazenamento com redundância geográfica (GRS)</span></button></li>
+          <li><button type="button" class="opcao" data-letra="C"><span class="letra">C</span><span class="texto">Armazenamento com redundância de zona (ZRS)</span></button></li>
+          <li><button type="button" class="opcao" data-letra="D"><span class="letra">D</span><span class="texto">Camada de arquivo morto do Armazenamento de Blobs</span></button></li>
+        </ul>
+        <p class="veredito" hidden></p>
+        <details>
+          <summary>Ver resposta e explicação</summary>
+          <div class="explica">
+            <p class="gabarito">Resposta certa: <b>B) Armazenamento com redundância geográfica (GRS)</b></p>
+            <p>No GRS, o Azure copia os dados para uma segunda região, a centenas de quilômetros. Uma escada para lembrar: LRS protege contra falha dentro do datacenter, ZRS contra a queda de uma zona e GRS contra a queda da região. O GZRS junta os dois últimos.</p>
+            <p class="sub">Por que as outras estão erradas</p>
+            <ul class="porque">
+              <li><b>A</b><span>Guarda as cópias num único datacenter. Protege contra a falha de um disco, não de uma região.</span></li>
+              <li><b>C</b><span>Espalha as cópias por zonas da mesma região. Se a região inteira cair, elas caem juntas.</span></li>
+              <li><b>D</b><span>É uma forma de pagar menos por dados pouco usados. Não diz quantas cópias existem nem onde.</span></li>
+            </ul>
+            <p class="fonte">Fonte oficial: <a href="https://learn.microsoft.com/pt-br/azure/storage/common/storage-redundancy" rel="noopener">Redundância do Armazenamento do Azure</a></p>
+          </div>
+        </details>
+      </li>
+      <li class="questao" id="q10" data-certa="D">
+        <div class="cabeca"><span class="num">10</span><span class="de">de 15</span><span class="tema">Arquitetura e serviços</span></div>
+        <p class="enunciado">Um estagiário precisa ver os recursos de um projeto no portal do Azure, sem poder alterar nada. O resto da equipe continua trabalhando normalmente. O que fazer?</p>
+        <ul class="opcoes">
+          <li><button type="button" class="opcao" data-letra="A"><span class="letra">A</span><span class="texto">Dar a ele a função Colaborador na assinatura inteira</span></button></li>
+          <li><button type="button" class="opcao" data-letra="B"><span class="letra">B</span><span class="texto">Colocar um bloqueio Somente leitura no grupo de recursos</span></button></li>
+          <li><button type="button" class="opcao" data-letra="C"><span class="letra">C</span><span class="texto">Passar a ele a senha de um dos administradores do projeto</span></button></li>
+          <li><button type="button" class="opcao" data-letra="D"><span class="letra">D</span><span class="texto">Dar a ele a função Leitor no grupo de recursos do projeto</span></button></li>
+        </ul>
+        <p class="veredito" hidden></p>
+        <details>
+          <summary>Ver resposta e explicação</summary>
+          <div class="explica">
+            <p class="gabarito">Resposta certa: <b>D) Dar a ele a função Leitor no grupo de recursos do projeto</b></p>
+            <p>No controle de acesso baseado em função (RBAC), três peças se juntam: quem, qual função e em que escopo. Aqui: o estagiário, Leitor, no grupo de recursos do projeto. É o privilégio mínimo na prática, com o menor poder no menor espaço que resolve.</p>
+            <p class="sub">Por que as outras estão erradas</p>
+            <ul class="porque">
+              <li><b>A</b><span>Colaborador pode criar, alterar e apagar, e a assinatura inteira é muito mais do que o projeto.</span></li>
+              <li><b>B</b><span>O bloqueio vale para todo mundo. A equipe inteira pararia de conseguir alterar.</span></li>
+              <li><b>C</b><span>Daria poder demais, e ninguém saberia quem fez o quê.</span></li>
+            </ul>
+            <p class="fonte">Fonte oficial: <a href="https://learn.microsoft.com/pt-br/azure/role-based-access-control/overview" rel="noopener">O que é o RBAC do Azure</a></p>
+          </div>
+        </details>
+      </li>
+      <li class="questao" id="q11" data-certa="C">
+        <div class="cabeca"><span class="num">11</span><span class="de">de 15</span><span class="tema">Gerenciamento e governança</span></div>
+        <p class="enunciado">Por contrato, a empresa só pode criar recursos em duas regiões. Mesmo quem tem permissão para criar não deve conseguir usar as outras. Qual serviço garante isso?</p>
+        <ul class="opcoes">
+          <li><button type="button" class="opcao" data-letra="A"><span class="letra">A</span><span class="texto">Controle de acesso baseado em função</span></button></li>
+          <li><button type="button" class="opcao" data-letra="B"><span class="letra">B</span><span class="texto">Marcas (tags)</span></button></li>
+          <li><button type="button" class="opcao" data-letra="C"><span class="letra">C</span><span class="texto">Azure Policy</span></button></li>
+          <li><button type="button" class="opcao" data-letra="D"><span class="letra">D</span><span class="texto">Assistente do Azure</span></button></li>
+        </ul>
+        <p class="veredito" hidden></p>
+        <details>
+          <summary>Ver resposta e explicação</summary>
+          <div class="explica">
+            <p class="gabarito">Resposta certa: <b>C) Azure Policy</b></p>
+            <p>O Azure Policy confere se os recursos seguem as regras da empresa e pode negar o que estiver fora. “Locais permitidos” é um dos exemplos clássicos. A diferença que mais cai em dúvida: RBAC olha para a pessoa, Policy olha para o recurso.</p>
+            <p class="sub">Por que as outras estão erradas</p>
+            <ul class="porque">
+              <li><b>A</b><span>Define quem pode fazer o quê. Quem pode criar máquinas poderia criá-las em qualquer região.</span></li>
+              <li><b>B</b><span>Servem para identificar e agrupar recursos. Não impedem nada.</span></li>
+              <li><b>D</b><span>Dá recomendações. Quem decide seguir é a equipe.</span></li>
+            </ul>
+            <p class="fonte">Fonte oficial: <a href="https://learn.microsoft.com/pt-br/azure/governance/policy/overview" rel="noopener">O que é o Azure Policy</a></p>
+          </div>
+        </details>
+      </li>
+      <li class="questao" id="q12" data-certa="B">
+        <div class="cabeca"><span class="num">12</span><span class="de">de 15</span><span class="tema">Gerenciamento e governança</span></div>
+        <p class="enunciado">Um administrador apagou o banco de dados de produção sem querer. A empresa quer evitar que isso se repita, mas ele precisa continuar alterando o banco no dia a dia. O que usar?</p>
+        <ul class="opcoes">
+          <li><button type="button" class="opcao" data-letra="A"><span class="letra">A</span><span class="texto">Um bloqueio do tipo Somente leitura no banco de dados</span></button></li>
+          <li><button type="button" class="opcao" data-letra="B"><span class="letra">B</span><span class="texto">Um bloqueio do tipo Excluir no banco de dados</span></button></li>
+          <li><button type="button" class="opcao" data-letra="C"><span class="letra">C</span><span class="texto">Um alerta de orçamento para a assinatura</span></button></li>
+          <li><button type="button" class="opcao" data-letra="D"><span class="letra">D</span><span class="texto">Uma marca (tag) com o texto “não apagar”</span></button></li>
+        </ul>
+        <p class="veredito" hidden></p>
+        <details>
+          <summary>Ver resposta e explicação</summary>
+          <div class="explica">
+            <p class="gabarito">Resposta certa: <b>B) Um bloqueio do tipo Excluir no banco de dados</b></p>
+            <p>O bloqueio Excluir deixa ler e alterar, mas não apagar, e vale até para quem é proprietário. Para apagar de propósito, é preciso remover o bloqueio antes. Esse passo a mais é justamente o que evita o acidente.</p>
+            <p class="sub">Por que as outras estão erradas</p>
+            <ul class="porque">
+              <li><b>A</b><span>Impediria também as alterações, e ele precisa delas.</span></li>
+              <li><b>C</b><span>Avisa sobre gasto. Não impede ninguém de apagar.</span></li>
+              <li><b>D</b><span>Ajuda a avisar, mas o Azure não impede a exclusão por causa dela.</span></li>
+            </ul>
+            <p class="fonte">Fonte oficial: <a href="https://learn.microsoft.com/pt-br/azure/azure-resource-manager/management/lock-resources" rel="noopener">Bloqueio de recursos do Azure</a></p>
+          </div>
+        </details>
+      </li>
+      <li class="questao" id="q13" data-certa="B">
+        <div class="cabeca"><span class="num">13</span><span class="de">de 15</span><span class="tema">Gerenciamento e governança</span></div>
+        <p class="enunciado">A equipe criou um orçamento de US$ 500 por mês no Gerenciamento de Custos. No dia 20, o gasto chegou a US$ 500. O que acontece com as máquinas virtuais?</p>
+        <ul class="opcoes">
+          <li><button type="button" class="opcao" data-letra="A"><span class="letra">A</span><span class="texto">São desligadas sozinhas até o início do mês seguinte</span></button></li>
+          <li><button type="button" class="opcao" data-letra="B"><span class="letra">B</span><span class="texto">Continuam ligadas; a equipe só recebe um aviso</span></button></li>
+          <li><button type="button" class="opcao" data-letra="C"><span class="letra">C</span><span class="texto">São apagadas, e os dados vão para o arquivo</span></button></li>
+          <li><button type="button" class="opcao" data-letra="D"><span class="letra">D</span><span class="texto">Passam a ser gratuitas até o fim do mês</span></button></li>
+        </ul>
+        <p class="veredito" hidden></p>
+        <details>
+          <summary>Ver resposta e explicação</summary>
+          <div class="explica">
+            <p class="gabarito">Resposta certa: <b>B) Continuam ligadas; a equipe só recebe um aviso</b></p>
+            <p>Pegadinha comum: orçamento é alarme, não freio. Ele avisa quando o gasto passa do limite que você marcou, e os recursos seguem funcionando e custando. Por isso vale criar avisos antes do fim, por exemplo em 50% e 80%. Para desligar de verdade, é preciso ligar o alerta a uma automação.</p>
+            <p class="sub">Por que as outras estão erradas</p>
+            <ul class="porque">
+              <li><b>A</b><span>O orçamento não desliga nada sozinho.</span></li>
+              <li><b>C</b><span>Nenhum recurso é apagado por causa do orçamento.</span></li>
+              <li><b>D</b><span>O consumo continua sendo cobrado normalmente.</span></li>
+            </ul>
+            <p class="fonte">Fonte oficial: <a href="https://learn.microsoft.com/pt-br/azure/cost-management-billing/costs/tutorial-acm-create-budgets" rel="noopener">Criar e gerenciar orçamentos</a></p>
+          </div>
+        </details>
+      </li>
+      <li class="questao" id="q14" data-certa="A">
+        <div class="cabeca"><span class="num">14</span><span class="de">de 15</span><span class="tema">Gerenciamento e governança</span></div>
+        <p class="enunciado">A Microsoft vai fazer uma manutenção planejada, e a empresa quer saber se ela afeta os serviços e as regiões que usa. Onde olhar?</p>
+        <ul class="opcoes">
+          <li><button type="button" class="opcao" data-letra="A"><span class="letra">A</span><span class="texto">Integridade do Serviço do Azure</span></button></li>
+          <li><button type="button" class="opcao" data-letra="B"><span class="letra">B</span><span class="texto">Assistente do Azure</span></button></li>
+          <li><button type="button" class="opcao" data-letra="C"><span class="letra">C</span><span class="texto">Calculadora de preços</span></button></li>
+          <li><button type="button" class="opcao" data-letra="D"><span class="letra">D</span><span class="texto">Azure Arc</span></button></li>
+        </ul>
+        <p class="veredito" hidden></p>
+        <details>
+          <summary>Ver resposta e explicação</summary>
+          <div class="explica">
+            <p class="gabarito">Resposta certa: <b>A) Integridade do Serviço do Azure</b></p>
+            <p>A Integridade do Serviço mostra problemas, manutenções e avisos que tocam os serviços e as regiões que você usa, e pode mandar alerta. Já a página de status do Azure mostra o mundo todo, sem saber o que é seu. Para um único recurso, existe a integridade do recurso.</p>
+            <p class="sub">Por que as outras estão erradas</p>
+            <ul class="porque">
+              <li><b>B</b><span>Recomenda melhorias de custo, segurança e desempenho. Não anuncia manutenção.</span></li>
+              <li><b>C</b><span>Estima quanto um serviço vai custar.</span></li>
+              <li><b>D</b><span>Permite gerenciar pelo Azure servidores que estão em outros lugares.</span></li>
+            </ul>
+            <p class="fonte">Fonte oficial: <a href="https://learn.microsoft.com/pt-br/azure/service-health/overview" rel="noopener">Integridade do Serviço do Azure</a></p>
+          </div>
+        </details>
+      </li>
+      <li class="questao" id="q15" data-certa="C">
+        <div class="cabeca"><span class="num">15</span><span class="de">de 15</span><span class="tema">Gerenciamento e governança</span></div>
+        <p class="enunciado">Uma equipe precisa criar o mesmo ambiente cinco vezes, uma para cada filial, sem diferença entre eles. Fazer tudo à mão no portal já deu erro. Qual é a melhor saída?</p>
+        <ul class="opcoes">
+          <li><button type="button" class="opcao" data-letra="A"><span class="letra">A</span><span class="texto">Tirar fotos das telas do portal e repetir os cliques</span></button></li>
+          <li><button type="button" class="opcao" data-letra="B"><span class="letra">B</span><span class="texto">Pedir ao suporte da Microsoft que crie os ambientes</span></button></li>
+          <li><button type="button" class="opcao" data-letra="C"><span class="letra">C</span><span class="texto">Descrever o ambiente num modelo do ARM e implantá-lo</span></button></li>
+          <li><button type="button" class="opcao" data-letra="D"><span class="letra">D</span><span class="texto">Criar um ambiente só e dividir entre as cinco filiais</span></button></li>
+        </ul>
+        <p class="veredito" hidden></p>
+        <details>
+          <summary>Ver resposta e explicação</summary>
+          <div class="explica">
+            <p class="gabarito">Resposta certa: <b>C) Descrever o ambiente num modelo do ARM e implantá-lo</b></p>
+            <p>Isso é infraestrutura como código. O modelo do Azure Resource Manager é um arquivo que diz como o ambiente deve ficar, e o Azure cria tudo igual todas as vezes. O arquivo ainda pode ser revisado e guardado com histórico, como qualquer código.</p>
+            <p class="sub">Por que as outras estão erradas</p>
+            <ul class="porque">
+              <li><b>A</b><span>Continua sendo à mão. Um clique diferente já muda o resultado.</span></li>
+              <li><b>B</b><span>O suporte ajuda com problemas. Não monta o ambiente do cliente.</span></li>
+              <li><b>D</b><span>Resolve outro problema. O pedido era um ambiente por filial.</span></li>
+            </ul>
+            <p class="fonte">Fonte oficial: <a href="https://learn.microsoft.com/pt-br/azure/azure-resource-manager/templates/overview" rel="noopener">O que são modelos ARM</a></p>
+          </div>
+        </details>
+      </li>
+    </ol>
+
+    <section class="placar" aria-live="polite">
+      <p class="total" id="total">0 de 15 respondidas</p>
+      <p id="nota" hidden></p>
+    </section>
+
+    <section class="prova">
+      <h2>A prova em resumo</h2>
+      <ul>
+        <li>45 minutos de prova.</li>
+        <li>Nota mínima: 700 pontos, numa escala até 1.000.</li>
+        <li>O preço varia conforme o país. A página da Microsoft mostra o do seu.</li>
+        <li>Dá para fazer em português do Brasil.</li>
+      </ul>
+    </section>
+
+    <section class="continua">
+      <h2>Quer continuar treinando?</h2>
+      <p>Por enquanto, são estas 15 questões. Se muita gente estudar por aqui, eu monto os simulados completos. O guia da Microsoft mostra tudo o que pode cair e tem links para o curso gratuito e a avaliação de prática.</p>
+      <a class="botao" href="https://learn.microsoft.com/pt-br/credentials/certifications/resources/study-guides/az-900" rel="noopener">Ver o guia oficial da Microsoft</a>
+    </section>
+
+    <section class="outros">
+      <h2>Outros simulados grátis</h2>
+      <ul>
+        <li><a href="/">ITIL® Foundation versão 5</a></li>
+        <li><a href="/aws-cloud-practitioner/">AWS Cloud Practitioner (CLF-C02)</a></li>
+        <li><a href="/sc-900/">SC-900: segurança da Microsoft</a></li>
+        <li><a href="/aws-ai-practitioner/">AWS AI Practitioner (AIF-C01)</a></li>
+        <li><a href="/scrum/">Scrum</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p>Material independente, sem ligação com a Microsoft. Microsoft, Azure e os nomes dos produtos são marcas do grupo Microsoft.</p>
+    <p>Questões originais, escritas com ajuda de IA a partir do guia e da documentação oficiais. Não são perguntas reais da prova.</p>
+    <p>Sem cookies e sem rastreamento.</p>
+  </footer>
+</div>
+<script type="application/json" id="textos">{"acertou": "Isso! Você acertou.", "errou": "Não foi dessa vez. A certa está circulada em verde.", "respondidas": "{X} de {T} respondidas", "placar": "Você acertou {X} de {T}", "acima": "Acima de 70%, um bom sinal: a prova pede 700 pontos de 1.000.", "abaixo": "Abaixo de 70%. A prova pede 700 pontos de 1.000. Releia as explicações das que errou."}</script>
+<script>
+(function () {
+  document.documentElement.classList.remove("sem-js");
+  var T = JSON.parse(document.getElementById("textos").textContent);
+  var questoes = Array.prototype.slice.call(document.querySelectorAll(".questao"));
+  var total = document.getElementById("total"), nota = document.getElementById("nota");
+  var respondidas = 0, acertos = 0;
+  var CIRCULO = '<svg class="circulo" viewBox="0 0 44 44" aria-hidden="true"><path d="M24 4c10 1 17 9 16 19-1 11-10 18-20 17C10 39 3 31 4 21 5 12 13 5 26 6"/></svg>';
+  Array.prototype.forEach.call(document.querySelectorAll(".letra"), function (l) { l.insertAdjacentHTML("beforeend", CIRCULO); });
+  function preencher(s, x) { return s.replace("{X}", x).replace("{T}", questoes.length); }
+  questoes.forEach(function (q) {
+    var opcoes = Array.prototype.slice.call(q.querySelectorAll(".opcao"));
+    opcoes.forEach(function (b) {
+      b.addEventListener("click", function () {
+        if (q.classList.contains("respondida")) return;
+        q.classList.add("respondida");
+        var certa = q.getAttribute("data-certa");
+        var ok = b.getAttribute("data-letra") === certa;
+        respondidas++; if (ok) acertos++;
+        opcoes.forEach(function (o) {
+          o.setAttribute("aria-disabled", "true");
+          if (o.getAttribute("data-letra") === certa) o.classList.add("certa");
+        });
+        if (!ok) b.classList.add("errada");
+        b.setAttribute("aria-pressed", "true");
+        var v = q.querySelector(".veredito");
+        v.textContent = ok ? T.acertou : T.errou;
+        v.className = "veredito " + (ok ? "ok" : "bad");
+        v.hidden = false;
+        q.querySelector("details").open = true;
+        if (respondidas === questoes.length) {
+          total.innerHTML = "<span>" + preencher(T.placar, acertos) + "</span>";
+          nota.textContent = acertos / questoes.length >= 0.70 ? T.acima : T.abaixo;
+          nota.hidden = false;
+        } else {
+          total.textContent = preencher(T.respondidas, respondidas);
+        }
+      });
+    });
+  });
+})();
+</script>
+</body>
+</html>
