@@ -1,0 +1,594 @@
+<!doctype html>
+<html lang="es" class="sem-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simulacro AWS Cloud Practitioner gratis (CLF-C02): 15 preguntas comentadas</title>
+<meta name="description" content="15 preguntas gratis al estilo del examen AWS Cloud Practitioner (CLF-C02), con la explicación de cada alternativa y el enlace a la fuente oficial. Sin registro.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Simulacro AWS Cloud Practitioner gratis (CLF-C02): 15 preguntas comentadas">
+<meta property="og:description" content="15 preguntas gratis al estilo del examen AWS Cloud Practitioner (CLF-C02), con la explicación de cada alternativa y el enlace a la fuente oficial. Sin registro.">
+<meta property="og:locale" content="es_ES">
+<link rel="canonical" href="https://simulado-explicado.github.io/es/aws-cloud-practitioner/">
+<link rel="alternate" hreflang="pt-BR" href="https://simulado-explicado.github.io/aws-cloud-practitioner/">
+<link rel="alternate" hreflang="es" href="https://simulado-explicado.github.io/es/aws-cloud-practitioner/">
+<link rel="alternate" hreflang="x-default" href="https://simulado-explicado.github.io/aws-cloud-practitioner/">
+<meta property="og:url" content="https://simulado-explicado.github.io/es/aws-cloud-practitioner/">
+<meta property="og:image" content="https://simulado-explicado.github.io/capa.png">
+<meta name="theme-color" content="#fbf8f1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23fbf8f1'/%3E%3Cpath d='M13 37c-2-9 3-19 12-24' fill='none' stroke='%23f5d547' stroke-width='11' stroke-linecap='round'/%3E%3Cpath d='M33 7c13 1 23 11 23 24 0 14-11 25-25 25C17 56 7 46 8 32 9 20 19 9 34 9' fill='none' stroke='%231f2a44' stroke-width='4.5' stroke-linecap='round'/%3E%3Cpath d='M20 33l9 9 17-20' fill='none' stroke='%231f2a44' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<style>
+:root {
+  --papel: #fbf8f1; --folha: #fffdf8; --tinta: #1f2a44; --tinta-2: #4b556e; --linha: #e4dccb;
+  --marca: #f5d547; --marca-2: rgba(245, 213, 71, .55); --margem: #eab0a8;
+  --verde: #2b7a4b; --verde-2: #eaf4ed; --vermelho: #b8372b; --vermelho-2: #fbecea;
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--papel); color: var(--tinta); font-family: var(--sans); font-size: 17px; line-height: 1.6; }
+a { color: var(--tinta); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.pagina { max-width: 700px; margin: 0 auto; padding: 18px 18px 56px; }
+
+.topo { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.nome { display: inline-flex; align-items: center; gap: 10px; color: var(--tinta); text-decoration: none; font-family: var(--serif); font-size: 20px; font-weight: 700; }
+.logo { width: 40px; height: 40px; flex: none; }
+.idioma { font-size: 15px; color: var(--tinta-2); }
+
+h1 { font-family: var(--serif); font-size: clamp(30px, 6.2vw, 44px); line-height: 1.12; font-weight: 700; letter-spacing: -.01em; margin: 36px 0 16px; text-wrap: balance; }
+.grifo { background: linear-gradient(100deg, transparent 0 1%, var(--marca-2) 2% 97%, transparent 99%); padding: 0 .12em; margin: 0 -.12em; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.chamada { margin: 0 0 6px; font-size: 19px; color: var(--tinta-2); max-width: 58ch; }
+.detalhes { margin: 0; font-size: 15px; color: var(--tinta-2); }
+
+.bilhete { position: relative; margin: 34px 4px 40px; padding: 22px 22px 18px; background: #fff; border: 1px solid var(--linha); transform: rotate(-.7deg); box-shadow: 0 10px 22px -16px rgba(31, 42, 68, .45); }
+.bilhete::before { content: ""; position: absolute; top: -11px; left: 50%; width: 92px; height: 22px; margin-left: -46px; background: rgba(245, 213, 71, .6); transform: rotate(2deg); }
+.bilhete p { margin: 0 0 8px; font-family: var(--serif); font-size: 18px; line-height: 1.55; }
+.bilhete p:last-child { margin: 0; }
+
+.questoes { list-style: none; margin: 0; padding: 0; }
+.questao { padding: 30px 0 28px; border-top: 1px dashed var(--linha); scroll-margin-top: 12px; }
+.questao:first-child { border-top: 0; padding-top: 8px; }
+.cabeca { display: flex; align-items: baseline; gap: 10px; margin-bottom: 8px; }
+.num { font-family: var(--serif); font-size: 34px; font-weight: 700; line-height: 1; }
+.de { font-size: 14px; color: var(--tinta-2); }
+.tema { font-family: var(--serif); font-style: italic; font-size: 15px; color: var(--tinta-2); margin-left: auto; text-align: right; }
+.enunciado { margin: 0 0 16px; font-size: 18.5px; font-weight: 500; }
+
+.opcoes { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+.opcao { width: 100%; display: grid; grid-template-columns: 40px 1fr; gap: 8px; align-items: start; text-align: left; font: inherit; font-size: 17px; color: var(--tinta); background: transparent; border: 0; border-radius: 6px; padding: 8px 8px 8px 4px; cursor: pointer; }
+.opcao:hover:not([aria-disabled]) { background: rgba(245, 213, 71, .22); }
+.sem-js .opcao, .opcao[aria-disabled] { cursor: default; }
+.opcao .texto { padding-top: 5px; }
+.letra { position: relative; width: 36px; height: 36px; display: grid; place-items: center; font-family: var(--serif); font-size: 19px; font-weight: 700; color: var(--tinta-2); }
+.circulo { position: absolute; inset: -3px; width: 42px; height: 42px; overflow: visible; }
+.circulo path { fill: none; stroke: var(--linha); stroke-width: 2.2; stroke-linecap: round; }
+.opcao.certa .letra, .opcao.errada .letra { color: var(--tinta); }
+.opcao.certa .circulo path { stroke: var(--verde); stroke-width: 3; stroke-dasharray: 130; stroke-dashoffset: 130; animation: risca .5s ease-out forwards; }
+.opcao.errada .circulo path { stroke: var(--vermelho); stroke-width: 3; stroke-dasharray: 130; stroke-dashoffset: 130; animation: risca .5s ease-out forwards; }
+.opcao.certa .texto { font-weight: 600; }
+.opcao.errada .texto { color: var(--tinta-2); text-decoration: line-through; text-decoration-color: var(--vermelho); text-decoration-thickness: 1.5px; }
+@keyframes risca { to { stroke-dashoffset: 0; } }
+@media (prefers-reduced-motion: reduce) { .opcao .circulo path { animation: none !important; stroke-dashoffset: 0 !important; } }
+:focus-visible { outline: 2px solid var(--tinta); outline-offset: 2px; }
+
+.veredito { margin: 12px 0 0; font-family: var(--serif); font-style: italic; font-size: 18px; }
+.veredito.ok { color: var(--verde); }
+.veredito.bad { color: var(--vermelho); }
+details { margin-top: 12px; }
+summary { cursor: pointer; display: inline-block; font-weight: 600; color: var(--tinta); text-decoration: underline; text-decoration-color: var(--marca); text-decoration-thickness: 3px; text-underline-offset: 4px; }
+.explica { margin-top: 14px; padding: 4px 0 4px 18px; border-left: 3px solid var(--marca); display: grid; gap: 10px; }
+.explica p { margin: 0; }
+.gabarito b { color: var(--verde); }
+.sub { font-family: var(--serif); font-style: italic; font-weight: 700; }
+.porque { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; font-size: 15.5px; color: var(--tinta-2); }
+.porque li { display: grid; grid-template-columns: 22px 1fr; gap: 6px; }
+.porque b { font-family: var(--serif); color: var(--tinta); }
+
+.placar { margin: 18px 0 40px; padding-top: 22px; border-top: 1px dashed var(--linha); }
+.placar .total { margin: 0; color: var(--tinta); font-family: var(--serif); font-size: 28px; font-weight: 700; }
+.placar .total span { background: linear-gradient(transparent 62%, var(--marca-2) 62% 92%, transparent 92%); }
+.placar p { margin: 4px 0 0; color: var(--tinta-2); }
+
+.continua { background: #fff; border: 1px solid var(--linha); border-radius: 4px; padding: 26px 24px; box-shadow: 0 10px 22px -18px rgba(31, 42, 68, .5); }
+.continua h2 { margin: 0 0 8px; font-family: var(--serif); font-size: 26px; line-height: 1.2; }
+.continua p { margin: 0 0 18px; }
+.botao { display: inline-block; text-decoration: none; font-weight: 700; color: var(--tinta); background: var(--marca); border: 2px solid var(--tinta); border-radius: 6px; padding: 11px 18px; }
+.botao:hover { background: #f8de6a; }
+
+.rodape { margin-top: 40px; font-size: 13.5px; color: var(--tinta-2); display: grid; gap: 4px; }
+.rodape p { margin: 0; }
+
+@media (min-width: 720px) {
+  .questoes { border-left: 2px solid var(--margem); padding-left: 26px; margin-left: -28px; }
+}
+.outros { margin-top: 36px; }
+.outros h2 { margin: 0 0 8px; font-family: var(--serif); font-size: 22px; line-height: 1.25; }
+.outros ul { margin: 0; padding-left: 20px; }
+.outros li { margin: 4px 0; }
+.fonte { font-size: 15px; color: var(--tinta-2); }
+.prova { margin: 0 0 28px; }
+.prova h2, .outros h2 { margin: 0 0 8px; font-family: var(--serif); font-size: 22px; line-height: 1.25; }
+.prova ul, .outros ul { margin: 0; padding-left: 20px; }
+.prova li, .outros li { margin: 4px 0; }
+.outros { margin-top: 36px; }
+</style>
+</head>
+<body>
+<div class="pagina">
+  <header class="topo">
+    <a class="nome" href="/es/"><svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><path d="M13 37c-2-9 3-19 12-24" fill="none" stroke="#f5d547" stroke-width="11" stroke-linecap="round" opacity=".9"/><path d="M33 7c13 1 23 11 23 24 0 14-11 25-25 25C17 56 7 46 8 32 9 20 19 9 34 9" fill="none" stroke="#1f2a44" stroke-width="3.6" stroke-linecap="round"/><path d="M20 33l9 9 17-20" fill="none" stroke="#1f2a44" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>Simulado Explicado</a>
+    <a class="idioma" href="/aws-cloud-practitioner/" hreflang="pt-BR" lang="pt-BR">Português</a>
+  </header>
+
+  <main>
+    <h1>15 preguntas comentadas del examen <span class="grifo">AWS Cloud Practitioner</span></h1>
+    <p class="chamada">Elige una alternativa. Al instante ves si acertaste y por qué cada una de las otras está mal.</p>
+    <p class="detalhes">Gratis y sin registro. Te lleva unos 20 minutos. Actualizado en diciembre de 2026.</p>
+
+    <aside class="bilhete">
+      <p>¡Hola! Trabajo en service desk y armé estas preguntas a partir de la guía oficial del examen (CLF-C02). La división sigue los pesos de la guía: 4 de conceptos de la nube, 4 de seguridad, 5 de tecnología y 2 de facturación y soporte.</p>
+      <p>Un consejo: muchos servicios tienen nombres parecidos. Cuando falles una, lee también por qué las otras alternativas no sirven. Ahí se ve la diferencia entre ellos.</p>
+    </aside>
+
+    <ol class="questoes">
+      <li class="questao" id="q1" data-certa="B">
+        <div class="cabeca"><span class="num">1</span><span class="de">de 15</span><span class="tema">Conceptos de la nube</span></div>
+        <p class="enunciado">Una clínica tiene su sistema de citas en servidores de dos zonas de disponibilidad. Un martes por la mañana, una de las zonas deja de funcionar. Los pacientes siguen pidiendo cita y ni se dan cuenta. ¿Qué característica de la nube aparece aquí?</p>
+        <ul class="opcoes">
+          <li><button type="button" class="opcao" data-letra="A"><span class="letra">A</span><span class="texto">Elasticidad</span></button></li>
+          <li><button type="button" class="opcao" data-letra="B"><span class="letra">B</span><span class="texto">Alta disponibilidad</span></button></li>
+          <li><button type="button" class="opcao" data-letra="C"><span class="letra">C</span><span class="texto">Agilidad</span></button></li>
+          <li><button type="button" class="opcao" data-letra="D"><span class="letra">D</span><span class="texto">Economía de escala</span></button></li>
+        </ul>
+        <p class="veredito" hidden></p>
+        <details>
+          <summary>Ver respuesta y explicación</summary>
+          <div class="explica">
+            <p class="gabarito">Respuesta correcta: <b>B) Alta disponibilidad</b></p>
+            <p>El sistema no depende de un solo lugar. Cada zona de disponibilidad tiene uno o más centros de datos separados, con energía y red propias. Si una se detiene, la otra sigue atendiendo. Fíjate en que esto solo funcionó porque la clínica armó el sistema así: AWS ofrece las zonas, pero quien decide usar más de una es el cliente.</p>
+            <p class="sub">Por qué las otras están mal</p>
+            <ul class="porque">
+              <li><b>A</b><span>La elasticidad es aumentar y reducir recursos según la demanda. Aquí la demanda no cambió: lo que cambió fue que una zona quedó fuera de servicio.</span></li>
+              <li><b>C</b><span>La agilidad es crear, probar y borrar recursos en minutos. El caso no habla de rapidez para crear nada.</span></li>
+              <li><b>D</b><span>La economía de escala explica por qué AWS puede cobrar menos por unidad. No mantiene un sistema en funcionamiento.</span></li>
+            </ul>
+            <p class="fonte">Fuente oficial: <a href="https://aws.amazon.com/es/about-aws/global-infrastructure/regions_az/" rel="noopener">Regiones y zonas de disponibilidad</a></p>
+          </div>
+        </details>
+      </li>
+      <li class="questao" id="q2" data-certa="D">
+        <div class="cabeca"><span class="num">2</span><span class="de">de 15</span><span class="tema">Conceptos de la nube</span></div>
+        <p class="enunciado">Un equipo junta seis meses de cambios y publica todo en una sola noche. Siempre hay problemas, y volver a la versión anterior lleva un día entero. ¿Qué recomienda el pilar Excelencia operativa de AWS Well-Architected Framework?</p>
+        <ul class="opcoes">
+          <li><button type="button" class="opcao" data-letra="A"><span class="letra">A</span><span class="texto">Publicar una vez al año, para tener menos noches de riesgo</span></button></li>
+          <li><button type="button" class="opcao" data-letra="B"><span class="letra">B</span><span class="texto">Duplicar el tamaño de los servidores antes de cada publicación</span></button></li>
+          <li><button type="button" class="opcao" data-letra="C"><span class="letra">C</span><span class="texto">Pedir que el soporte de AWS apruebe cada cambio antes de publicarlo</span></button></li>
+          <li><button type="button" class="opcao" data-letra="D"><span class="letra">D</span><span class="texto">Publicar cambios pequeños, con frecuencia y fáciles de deshacer</span></button></li>
+        </ul>
+        <p class="veredito" hidden></p>
+        <details>
+          <summary>Ver respuesta y explicación</summary>
+          <div class="explica">
+            <p class="gabarito">Respuesta correcta: <b>D) Publicar cambios pequeños, con frecuencia y fáciles de deshacer</b></p>
+            <p>Un cambio pequeño es más fácil de probar, afecta menos cosas si falla y se deshace rápido. El pilar también recomienda automatizar la publicación, porque así se elimina el paso manual hecho de madrugada, que es donde muchas cosas salen mal.</p>
+            <p class="sub">Por qué las otras están mal</p>
+            <ul class="porque">
+              <li><b>A</b><span>Cuantos más cambios se acumulan, mayor es el daño cuando algo falla y más difícil es encontrar la causa.</span></li>
+              <li><b>B</b><span>El problema no es falta de capacidad. Es el tamaño del paquete de cambios.</span></li>
+              <li><b>C</b><span>AWS no aprueba cambios en la aplicación del cliente. Esa decisión es del propio equipo.</span></li>
+            </ul>
+            <p class="fonte">Fuente oficial: <a href="https://docs.aws.amazon.com/wellarchitected/latest/framework/ops-design-principles.html" rel="noopener">Principios de diseño de la Excelencia operativa (en inglés)</a></p>
+          </div>
+        </details>
+      </li>
+      <li class="questao" id="q3" data-certa="A">
+        <div class="cabeca"><span class="num">3</span><span class="de">de 15</span><span class="tema">Conceptos de la nube</span></div>
+        <p class="enunciado">Una editorial tiene 20 días para salir de su centro de datos. Un director quiere reescribir el sitio para usar funciones sin servidor. El otro quiere llevar todo como está y mejorarlo después. Con ese plazo, ¿qué estrategia de migración tiene más sentido?</p>
+        <ul class="opcoes">
+          <li><button type="button" class="opcao" data-letra="A"><span class="letra">A</span><span class="texto">Volver a alojar (rehost)</span></button></li>
+          <li><button type="button" class="opcao" data-letra="B"><span class="letra">B</span><span class="texto">Refactorizar (refactor)</span></button></li>
+          <li><button type="button" class="opcao" data-letra="C"><span class="letra">C</span><span class="texto">Retirar (retire)</span></button></li>
+          <li><button type="button" class="opcao" data-letra="D"><span class="letra">D</span><span class="texto">Retener (retain)</span></button></li>
+        </ul>
+        <p class="veredito" hidden></p>
+        <details>
+          <summary>Ver respuesta y explicación</summary>
+          <div class="explica">
+            <p class="gabarito">Respuesta correcta: <b>A) Volver a alojar (rehost)</b></p>
+            <p>Volver a alojar es mover la aplicación sin cambiar el código, el famoso lift and shift. Es el camino más rápido cuando el plazo aprieta. Una vez que el sitio esté en AWS, la editorial puede refactorizar con calma, una parte a la vez.</p>
+            <p class="sub">Por qué las otras están mal</p>
+            <ul class="porque">
+              <li><b>B</b><span>Es reescribir la aplicación para aprovechar la nube. Trae más beneficios, pero es la estrategia más compleja y no cabe en 20 días.</span></li>
+              <li><b>C</b><span>Es apagar lo que ya nadie usa. La editorial todavía necesita el sitio.</span></li>
+              <li><b>D</b><span>Es dejar el sistema donde está por ahora. La editorial va a perder el centro de datos.</span></li>
+            </ul>
+            <p class="fonte">Fuente oficial: <a href="https://docs.aws.amazon.com/es_es/prescriptive-guidance/latest/large-migration-guide/migration-strategies.html" rel="noopener">Las 7 estrategias de migración</a></p>
+          </div>
+        </details>
+      </li>
+      <li class="questao" id="q4" data-certa="C">
+        <div class="cabeca"><span class="num">4</span><span class="de">de 15</span><span class="tema">Conceptos de la nube</span></div>
+        <p class="enunciado">Los entornos de prueba de una empresa están encendidos día y noche, pero solo se usan de 8 a 18 h, de lunes a viernes. ¿Qué cambio reduce el costo sin molestar a nadie?</p>
+        <ul class="opcoes">
+          <li><button type="button" class="opcao" data-letra="A"><span class="letra">A</span><span class="texto">Firmar un compromiso de tres años para los entornos de prueba</span></button></li>
+          <li><button type="button" class="opcao" data-letra="B"><span class="letra">B</span><span class="texto">Mover los entornos de prueba a una Región más lejana</span></button></li>
+          <li><button type="button" class="opcao" data-letra="C"><span class="letra">C</span><span class="texto">Programarlos para que se apaguen solos fuera de ese horario</span></button></li>
+          <li><button type="button" class="opcao" data-letra="D"><span class="letra">D</span><span class="texto">Agrandar las instancias, para que las pruebas terminen antes</span></button></li>
+        </ul>
+        <p class="veredito" hidden></p>
+        <details>
+          <summary>Ver respuesta y explicación</summary>
+          <div class="explica">
+            <p class="gabarito">Respuesta correcta: <b>C) Programarlos para que se apaguen solos fuera de ese horario</b></p>
+            <p>Son 50 horas de uso en una semana que tiene 168. En las otras 118, la empresa paga por máquinas que nadie está usando. Apagar con un horario lo que no necesita estar disponible es uno de los principios del pilar Optimización de costos.</p>
+            <p class="sub">Por qué las otras están mal</p>
+            <ul class="porque">
+              <li><b>A</b><span>El descuento por compromiso conviene cuando el uso es constante. Aquí sería pagar tres años por horas que nadie usa.</span></li>
+              <li><b>B</b><span>El precio varía entre Regiones, pero las máquinas seguirían encendidas sin necesidad y el equipo podría notar más lentitud.</span></li>
+              <li><b>D</b><span>Una instancia más grande cuesta más por hora y seguiría encendida de madrugada.</span></li>
+            </ul>
+            <p class="fonte">Fuente oficial: <a href="https://docs.aws.amazon.com/wellarchitected/latest/framework/cost-design-principles.html" rel="noopener">Principios de diseño de la Optimización de costos (en inglés)</a></p>
+          </div>
+        </details>
+      </li>
+      <li class="questao" id="q5" data-certa="C">
+        <div class="cabeca"><span class="num">5</span><span class="de">de 15</span><span class="tema">Seguridad y cumplimiento</span></div>
+        <p class="enunciado">Una auditora hace tres preguntas sobre un sitio que funciona en Amazon EC2. ¿Quién controla la entrada al edificio de los servidores? ¿Quién actualiza el sistema operativo de la instancia? ¿Quién decide qué datos cifrar? ¿Qué respuesta es correcta?</p>
+        <ul class="opcoes">
+          <li><button type="button" class="opcao" data-letra="A"><span class="letra">A</span><span class="texto">AWS en el edificio y el sistema operativo; la empresa solo en los datos</span></button></li>
+          <li><button type="button" class="opcao" data-letra="B"><span class="letra">B</span><span class="texto">AWS en las tres cosas, porque el sitio está en su nube</span></button></li>
+          <li><button type="button" class="opcao" data-letra="C"><span class="letra">C</span><span class="texto">AWS en el edificio; la empresa en el sistema operativo y los datos</span></button></li>
+          <li><button type="button" class="opcao" data-letra="D"><span class="letra">D</span><span class="texto">La empresa en las tres cosas, porque el sitio es suyo</span></button></li>
+        </ul>
+        <p class="veredito" hidden></p>
+        <details>
+          <summary>Ver respuesta y explicación</summary>
+          <div class="explica">
+            <p class="gabarito">Respuesta correcta: <b>C) AWS en el edificio; la empresa en el sistema operativo y los datos</b></p>
+            <p>Es el modelo de responsabilidad compartida. AWS se ocupa de la seguridad DE la nube: edificios, equipos y virtualización. El cliente se ocupa de la seguridad EN la nube. En EC2, eso incluye aplicar parches al sistema operativo, configurar el grupo de seguridad y proteger sus propios datos.</p>
+            <p class="sub">Por qué las otras están mal</p>
+            <ul class="porque">
+              <li><b>A</b><span>Eso vale para un servicio administrado, como Amazon RDS. En EC2, quien actualiza el sistema operativo de la instancia es el cliente.</span></li>
+              <li><b>B</b><span>Estar en la nube no le pasa todo a AWS. La seguridad se reparte.</span></li>
+              <li><b>D</b><span>El cliente ni siquiera entra al centro de datos. La seguridad física siempre es de AWS.</span></li>
+            </ul>
+            <p class="fonte">Fuente oficial: <a href="https://aws.amazon.com/es/compliance/shared-responsibility-model/" rel="noopener">Modelo de responsabilidad compartida</a></p>
+          </div>
+        </details>
+      </li>
+      <li class="questao" id="q6" data-certa="A">
+        <div class="cabeca"><span class="num">6</span><span class="de">de 15</span><span class="tema">Seguridad y cumplimiento</span></div>
+        <p class="enunciado">El navegador muestra “no seguro” en el sitio de una papelería, que usa un Application Load Balancer. El equipo quiere activar HTTPS y no tener que acordarse de renovar el certificado. ¿Qué servicio lo resuelve?</p>
+        <ul class="opcoes">
+          <li><button type="button" class="opcao" data-letra="A"><span class="letra">A</span><span class="texto">AWS Certificate Manager (ACM)</span></button></li>
+          <li><button type="button" class="opcao" data-letra="B"><span class="letra">B</span><span class="texto">AWS Key Management Service (AWS KMS)</span></button></li>
+          <li><button type="button" class="opcao" data-letra="C"><span class="letra">C</span><span class="texto">AWS Secrets Manager</span></button></li>
+          <li><button type="button" class="opcao" data-letra="D"><span class="letra">D</span><span class="texto">AWS Shield</span></button></li>
+        </ul>
+        <p class="veredito" hidden></p>
+        <details>
+          <summary>Ver respuesta y explicación</summary>
+          <div class="explica">
+            <p class="gabarito">Respuesta correcta: <b>A) AWS Certificate Manager (ACM)</b></p>
+            <p>ACM emite certificados SSL/TLS para usarlos con servicios de AWS, como el equilibrador de carga y Amazon CloudFront. Los certificados que emite y que se validan por DNS se renuevan solos mientras estén en uso.</p>
+            <p class="sub">Por qué las otras están mal</p>
+            <ul class="porque">
+              <li><b>B</b><span>Crea y controla claves para cifrar datos. No emite el certificado del sitio.</span></li>
+              <li><b>C</b><span>Guarda y rota contraseñas y claves de acceso, como la contraseña de una base de datos.</span></li>
+              <li><b>D</b><span>Protege contra ataques de denegación de servicio (DDoS). No tiene relación con HTTPS.</span></li>
+            </ul>
+            <p class="fonte">Fuente oficial: <a href="https://docs.aws.amazon.com/es_es/acm/latest/userguide/managed-renewal.html" rel="noopener">Renovación administrada de certificados en ACM</a></p>
+          </div>
+        </details>
+      </li>
+      <li class="questao" id="q7" data-certa="D">
+        <div class="cabeca"><span class="num">7</span><span class="de">de 15</span><span class="tema">Seguridad y cumplimiento</span></div>
+        <p class="enunciado">Una startup abrió su cuenta de AWS la semana pasada. Las cuatro personas del equipo entran con el correo y la contraseña del usuario raíz. ¿Cuál es el primer paso recomendado?</p>
+        <ul class="opcoes">
+          <li><button type="button" class="opcao" data-letra="A"><span class="letra">A</span><span class="texto">Cambiar la contraseña del usuario raíz cada mes y avisar a las cuatro personas</span></button></li>
+          <li><button type="button" class="opcao" data-letra="B"><span class="letra">B</span><span class="texto">Crear una clave de acceso del usuario raíz para cada persona</span></button></li>
+          <li><button type="button" class="opcao" data-letra="C"><span class="letra">C</span><span class="texto">Abrir una cuenta de AWS separada para cada persona</span></button></li>
+          <li><button type="button" class="opcao" data-letra="D"><span class="letra">D</span><span class="texto">Crear un acceso de administrador para el día a día y proteger el raíz con MFA</span></button></li>
+        </ul>
+        <p class="veredito" hidden></p>
+        <details>
+          <summary>Ver respuesta y explicación</summary>
+          <div class="explica">
+            <p class="gabarito">Respuesta correcta: <b>D) Crear un acceso de administrador para el día a día y proteger el raíz con MFA</b></p>
+            <p>El usuario raíz puede hacer todo en la cuenta, incluso cerrarla. Por eso, AWS recomienda usarlo solo en las pocas tareas que exigen el raíz y crear un acceso administrativo para el trabajo diario. Así cada persona tiene su propio acceso, con los permisos que necesita.</p>
+            <p class="sub">Por qué las otras están mal</p>
+            <ul class="porque">
+              <li><b>A</b><span>Cuatro personas seguirían con acceso total y con la misma contraseña. Nadie sabría quién hizo qué.</span></li>
+              <li><b>B</b><span>AWS recomienda no crear claves de acceso para el usuario raíz.</span></li>
+              <li><b>C</b><span>Dispersa los recursos y la factura, y cada persona seguiría usando un usuario raíz.</span></li>
+            </ul>
+            <p class="fonte">Fuente oficial: <a href="https://docs.aws.amazon.com/es_es/IAM/latest/UserGuide/root-user-best-practices.html" rel="noopener">Prácticas recomendadas para el usuario raíz</a></p>
+          </div>
+        </details>
+      </li>
+      <li class="questao" id="q8" data-certa="B">
+        <div class="cabeca"><span class="num">8</span><span class="de">de 15</span><span class="tema">Seguridad y cumplimiento</span></div>
+        <p class="enunciado">La factura del mes se triplicó. Alguien entró en una instancia de Amazon EC2 y llevaba dos semanas usándola para minar criptomonedas. ¿Qué servicio analiza los registros de la cuenta y podría haber alertado sobre ese comportamiento?</p>
+        <ul class="opcoes">
+          <li><button type="button" class="opcao" data-letra="A"><span class="letra">A</span><span class="texto">Amazon Inspector</span></button></li>
+          <li><button type="button" class="opcao" data-letra="B"><span class="letra">B</span><span class="texto">Amazon GuardDuty</span></button></li>
+          <li><button type="button" class="opcao" data-letra="C"><span class="letra">C</span><span class="texto">AWS Artifact</span></button></li>
+          <li><button type="button" class="opcao" data-letra="D"><span class="letra">D</span><span class="texto">AWS Config</span></button></li>
+        </ul>
+        <p class="veredito" hidden></p>
+        <details>
+          <summary>Ver respuesta y explicación</summary>
+          <div class="explica">
+            <p class="gabarito">Respuesta correcta: <b>B) Amazon GuardDuty</b></p>
+            <p>GuardDuty analiza todo el tiempo eventos de AWS CloudTrail, registros de flujo de la VPC y registros de DNS, y tiene alertas propias para actividad de criptomonedas. Una alerta de AWS Budgets también mostraría que el gasto sube, pero no diría el motivo.</p>
+            <p class="sub">Por qué las otras están mal</p>
+            <ul class="porque">
+              <li><b>A</b><span>Busca fallas conocidas en los programas y exposición de red. Ayuda a evitar la intrusión, pero no observa lo que hace la instancia.</span></li>
+              <li><b>C</b><span>Es donde se descargan los informes de cumplimiento de AWS, como el SOC.</span></li>
+              <li><b>D</b><span>Registra cómo están configurados los recursos y qué cambió. No detecta minería.</span></li>
+            </ul>
+            <p class="fonte">Fuente oficial: <a href="https://docs.aws.amazon.com/es_es/guardduty/latest/ug/what-is-guardduty.html" rel="noopener">Qué es Amazon GuardDuty</a></p>
+          </div>
+        </details>
+      </li>
+      <li class="questao" id="q9" data-certa="A">
+        <div class="cabeca"><span class="num">9</span><span class="de">de 15</span><span class="tema">Tecnología y servicios</span></div>
+        <p class="enunciado">Una desarrolladora leyó en el blog de AWS sobre un servicio recién lanzado. Trabaja en la Región de São Paulo y, cuando abre el servicio en la consola, la página avisa que no está disponible. ¿Cuál es la explicación más probable?</p>
+        <ul class="opcoes">
+          <li><button type="button" class="opcao" data-letra="A"><span class="letra">A</span><span class="texto">El servicio todavía no se lanzó en esa Región</span></button></li>
+          <li><button type="button" class="opcao" data-letra="B"><span class="letra">B</span><span class="texto">Los servicios nuevos exigen un plan de soporte pago</span></button></li>
+          <li><button type="button" class="opcao" data-letra="C"><span class="letra">C</span><span class="texto">Los servicios nuevos solo funcionan con la AWS CLI</span></button></li>
+          <li><button type="button" class="opcao" data-letra="D"><span class="letra">D</span><span class="texto">Los servicios nuevos solo se abren para el usuario raíz</span></button></li>
+        </ul>
+        <p class="veredito" hidden></p>
+        <details>
+          <summary>Ver respuesta y explicación</summary>
+          <div class="explica">
+            <p class="gabarito">Respuesta correcta: <b>A) El servicio todavía no se lanzó en esa Región</b></p>
+            <p>No todos los servicios existen en todas las Regiones, y AWS publica la lista de lo que hay en cada una. Por eso, cuatro preguntas ayudan a elegir la Región: ¿la ley exige que los datos estén en algún lugar? ¿Queda cerca de los usuarios? ¿Tiene los servicios que necesito? ¿Cuánto cuesta ahí?</p>
+            <p class="sub">Por qué las otras están mal</p>
+            <ul class="porque">
+              <li><b>B</b><span>El plan de soporte cambia la atención, no la lista de servicios que la cuenta puede usar.</span></li>
+              <li><b>C</b><span>La consola, la CLI y los SDK son formas de acceso. Cambiar de herramienta no hace que el servicio exista en la Región.</span></li>
+              <li><b>D</b><span>Esa regla no existe. Y el usuario raíz no debe usarse para probar servicios.</span></li>
+            </ul>
+            <p class="fonte">Fuente oficial: <a href="https://aws.amazon.com/es/about-aws/global-infrastructure/regional-product-services/" rel="noopener">Servicios de AWS por Región</a></p>
+          </div>
+        </details>
+      </li>
+      <li class="questao" id="q10" data-certa="C">
+        <div class="cabeca"><span class="num">10</span><span class="de">de 15</span><span class="tema">Tecnología y servicios</span></div>
+        <p class="enunciado">Un sitio se acaba de instalar en una instancia de Amazon EC2, en una subred pública. Desde dentro de la instancia, la página abre. Desde internet, el navegador se queda esperando y no carga. ¿Qué conviene revisar primero?</p>
+        <ul class="opcoes">
+          <li><button type="button" class="opcao" data-letra="A"><span class="letra">A</span><span class="texto">Si la instancia necesita más memoria para abrir la página</span></button></li>
+          <li><button type="button" class="opcao" data-letra="B"><span class="letra">B</span><span class="texto">Si existe un bucket de Amazon S3 con los archivos del sitio</span></button></li>
+          <li><button type="button" class="opcao" data-letra="C"><span class="letra">C</span><span class="texto">Si el grupo de seguridad permite la entrada en los puertos 80 y 443</span></button></li>
+          <li><button type="button" class="opcao" data-letra="D"><span class="letra">D</span><span class="texto">Si la cuenta ya tiene un plan de soporte técnico de AWS</span></button></li>
+        </ul>
+        <p class="veredito" hidden></p>
+        <details>
+          <summary>Ver respuesta y explicación</summary>
+          <div class="explica">
+            <p class="gabarito">Respuesta correcta: <b>C) Si el grupo de seguridad permite la entrada en los puertos 80 y 443</b></p>
+            <p>Un grupo de seguridad nuevo no tiene ninguna regla de entrada, así que nadie de afuera puede llegar a la instancia. Hay que crear la regla para HTTP (puerto 80) y HTTPS (puerto 443). Para la respuesta no hace falta regla: el grupo de seguridad ya deja salir la respuesta de lo que permitió entrar.</p>
+            <p class="sub">Por qué las otras están mal</p>
+            <ul class="porque">
+              <li><b>A</b><span>La página abre desde dentro de la instancia. El programa está funcionando.</span></li>
+              <li><b>B</b><span>El sitio está en la instancia. No depende de un bucket para abrir.</span></li>
+              <li><b>D</b><span>El plan de soporte no permite ni bloquea tráfico.</span></li>
+            </ul>
+            <p class="fonte">Fuente oficial: <a href="https://docs.aws.amazon.com/es_es/vpc/latest/userguide/security-group-rules.html" rel="noopener">Reglas de grupos de seguridad</a></p>
+          </div>
+        </details>
+      </li>
+      <li class="questao" id="q11" data-certa="B">
+        <div class="cabeca"><span class="num">11</span><span class="de">de 15</span><span class="tema">Tecnología y servicios</span></div>
+        <p class="enunciado">Durante la promoción, Auto Scaling creó tres instancias nuevas, pero los visitantes siguen llegando todos a la primera, que está saturada. ¿Qué falta en esa arquitectura?</p>
+        <ul class="opcoes">
+          <li><button type="button" class="opcao" data-letra="A"><span class="letra">A</span><span class="texto">Una instancia reservada para cada servidor nuevo</span></button></li>
+          <li><button type="button" class="opcao" data-letra="B"><span class="letra">B</span><span class="texto">Un equilibrador de carga delante de las instancias</span></button></li>
+          <li><button type="button" class="opcao" data-letra="C"><span class="letra">C</span><span class="texto">Un volumen de Amazon EBS más grande en la primera instancia</span></button></li>
+          <li><button type="button" class="opcao" data-letra="D"><span class="letra">D</span><span class="texto">Una segunda cuenta de AWS para repartir el tráfico</span></button></li>
+        </ul>
+        <p class="veredito" hidden></p>
+        <details>
+          <summary>Ver respuesta y explicación</summary>
+          <div class="explica">
+            <p class="gabarito">Respuesta correcta: <b>B) Un equilibrador de carga delante de las instancias</b></p>
+            <p>Auto Scaling crea y elimina instancias, pero no encamina visitantes. De eso se ocupa Elastic Load Balancing: recibe todas las solicitudes en una sola dirección y las reparte entre las instancias en buen estado. Cuando los dos trabajan juntos, la instancia nueva empieza a atender sola.</p>
+            <p class="sub">Por qué las otras están mal</p>
+            <ul class="porque">
+              <li><b>A</b><span>La instancia reservada es una forma de pagar menos. No reparte visitantes.</span></li>
+              <li><b>C</b><span>Más disco no reparte el tráfico. Las tres instancias nuevas seguirían sin trabajo.</span></li>
+              <li><b>D</b><span>Las cuentas separan facturas y permisos. No encaminan solicitudes.</span></li>
+            </ul>
+            <p class="fonte">Fuente oficial: <a href="https://docs.aws.amazon.com/es_es/autoscaling/ec2/userguide/autoscaling-load-balancer.html" rel="noopener">Elastic Load Balancing con Auto Scaling</a></p>
+          </div>
+        </details>
+      </li>
+      <li class="questao" id="q12" data-certa="D">
+        <div class="cabeca"><span class="num">12</span><span class="de">de 15</span><span class="tema">Tecnología y servicios</span></div>
+        <p class="enunciado">Un laboratorio guarda millones de radiografías durante varios años. Cada una se abre más o menos una vez por trimestre, pero, cuando el médico hace clic, tiene que aparecer al instante. ¿Qué clase de Amazon S3 está pensada para este caso?</p>
+        <ul class="opcoes">
+          <li><button type="button" class="opcao" data-letra="A"><span class="letra">A</span><span class="texto">S3 Glacier Deep Archive</span></button></li>
+          <li><button type="button" class="opcao" data-letra="B"><span class="letra">B</span><span class="texto">S3 Standard</span></button></li>
+          <li><button type="button" class="opcao" data-letra="C"><span class="letra">C</span><span class="texto">S3 Glacier Flexible Retrieval</span></button></li>
+          <li><button type="button" class="opcao" data-letra="D"><span class="letra">D</span><span class="texto">S3 Glacier Instant Retrieval</span></button></li>
+        </ul>
+        <p class="veredito" hidden></p>
+        <details>
+          <summary>Ver respuesta y explicación</summary>
+          <div class="explica">
+            <p class="gabarito">Respuesta correcta: <b>D) S3 Glacier Instant Retrieval</b></p>
+            <p>El secreto está en mirar dos cosas: con qué frecuencia se abre el archivo y cuánto se puede esperar. Una vez por trimestre, con acceso en milisegundos, es la descripción oficial de Glacier Instant Retrieval. El nombre Glacier engaña: no todas las clases Glacier son lentas.</p>
+            <p class="sub">Por qué las otras están mal</p>
+            <ul class="porque">
+              <li><b>A</b><span>Es para lo que casi nunca se abre, menos de una vez al año. Recuperar el archivo lleva horas.</span></li>
+              <li><b>B</b><span>Abre al instante, pero está pensada para archivos de uso frecuente, más de una vez al mes.</span></li>
+              <li><b>C</b><span>Es para archivos que se abren cerca de una vez al año. Recuperarlos lleva de minutos a horas.</span></li>
+            </ul>
+            <p class="fonte">Fuente oficial: <a href="https://docs.aws.amazon.com/es_es/AmazonS3/latest/userguide/storage-class-intro.html" rel="noopener">Clases de almacenamiento de Amazon S3</a></p>
+          </div>
+        </details>
+      </li>
+      <li class="questao" id="q13" data-certa="C">
+        <div class="cabeca"><span class="num">13</span><span class="de">de 15</span><span class="tema">Tecnología y servicios</span></div>
+        <p class="enunciado">Un hospital tiene miles de fichas de registro impresas y escaneadas. Quiere pasar los campos, como nombre y fecha de nacimiento, a una tabla, sin que nadie los vuelva a escribir. ¿Qué servicio usar?</p>
+        <ul class="opcoes">
+          <li><button type="button" class="opcao" data-letra="A"><span class="letra">A</span><span class="texto">Amazon Transcribe</span></button></li>
+          <li><button type="button" class="opcao" data-letra="B"><span class="letra">B</span><span class="texto">Amazon Polly</span></button></li>
+          <li><button type="button" class="opcao" data-letra="C"><span class="letra">C</span><span class="texto">Amazon Textract</span></button></li>
+          <li><button type="button" class="opcao" data-letra="D"><span class="letra">D</span><span class="texto">Amazon Translate</span></button></li>
+        </ul>
+        <p class="veredito" hidden></p>
+        <details>
+          <summary>Ver respuesta y explicación</summary>
+          <div class="explica">
+            <p class="gabarito">Respuesta correcta: <b>C) Amazon Textract</b></p>
+            <p>Textract lee documentos escaneados y devuelve el texto, los campos de los formularios y las tablas ya separados, sin necesidad de entrenar un modelo. Para recordarlo: Textract lee documentos, Transcribe escucha, Polly habla y Translate traduce.</p>
+            <p class="sub">Por qué las otras están mal</p>
+            <ul class="porque">
+              <li><b>A</b><span>Convierte voz en texto. Las fichas son imágenes, no audio.</span></li>
+              <li><b>B</b><span>Hace el camino contrario: convierte texto en voz.</span></li>
+              <li><b>D</b><span>Traduce texto de un idioma a otro. Necesita el texto ya extraído.</span></li>
+            </ul>
+            <p class="fonte">Fuente oficial: <a href="https://aws.amazon.com/es/textract/" rel="noopener">Amazon Textract</a></p>
+          </div>
+        </details>
+      </li>
+      <li class="questao" id="q14" data-certa="A">
+        <div class="cabeca"><span class="num">14</span><span class="de">de 15</span><span class="tema">Facturación, precios y soporte</span></div>
+        <p class="enunciado">Para ahorrar, una persona detuvo la instancia de Amazon EC2 el viernes, sin eliminar nada. A fin de mes todavía aparece un cobro relacionado con ella. ¿Qué se sigue cobrando?</p>
+        <ul class="opcoes">
+          <li><button type="button" class="opcao" data-letra="A"><span class="letra">A</span><span class="texto">El volumen de Amazon EBS, que sigue guardando el disco</span></button></li>
+          <li><button type="button" class="opcao" data-letra="B"><span class="letra">B</span><span class="texto">Las horas de la instancia, que se cobran aunque esté detenida</span></button></li>
+          <li><button type="button" class="opcao" data-letra="C"><span class="letra">C</span><span class="texto">Nada, así que debe ser un error en la factura de AWS</span></button></li>
+          <li><button type="button" class="opcao" data-letra="D"><span class="letra">D</span><span class="texto">Una multa por detenerla antes de completar un mes de uso</span></button></li>
+        </ul>
+        <p class="veredito" hidden></p>
+        <details>
+          <summary>Ver respuesta y explicación</summary>
+          <div class="explica">
+            <p class="gabarito">Respuesta correcta: <b>A) El volumen de Amazon EBS, que sigue guardando el disco</b></p>
+            <p>Detener la instancia es como apagar la computadora: el disco sigue existiendo, y AWS cobra por él. Una dirección IP elástica también se cobra. Para dejar de pagar, hay que eliminar el volumen, después de copiar lo importante.</p>
+            <p class="sub">Por qué las otras están mal</p>
+            <ul class="porque">
+              <li><b>B</b><span>Con la instancia detenida, AWS no cobra su uso.</span></li>
+              <li><b>C</b><span>Detener no es eliminar. Lo que quedó guardado sigue generando costo.</span></li>
+              <li><b>D</b><span>En el uso bajo demanda no hay multa ni plazo mínimo de un mes.</span></li>
+            </ul>
+            <p class="fonte">Fuente oficial: <a href="https://docs.aws.amazon.com/es_es/AWSEC2/latest/UserGuide/ec2-instance-lifecycle.html" rel="noopener">Facturación por estado de la instancia</a></p>
+          </div>
+        </details>
+      </li>
+      <li class="questao" id="q15" data-certa="B">
+        <div class="cabeca"><span class="num">15</span><span class="de">de 15</span><span class="tema">Facturación, precios y soporte</span></div>
+        <p class="enunciado">Una empresa usa Basic Support, el plan sin costo, y recibió un cobro que nadie reconoce. ¿Puede abrir un caso con AWS?</p>
+        <ul class="opcoes">
+          <li><button type="button" class="opcao" data-letra="A"><span class="letra">A</span><span class="texto">No, cualquier caso con AWS exige un plan de soporte pago</span></button></li>
+          <li><button type="button" class="opcao" data-letra="B"><span class="letra">B</span><span class="texto">Sí, los casos de cuenta y facturación se atienden sin costo</span></button></li>
+          <li><button type="button" class="opcao" data-letra="C"><span class="letra">C</span><span class="texto">Sí, pero solo por medio de un socio de AWS contratado</span></button></li>
+          <li><button type="button" class="opcao" data-letra="D"><span class="letra">D</span><span class="texto">No, en Basic Support solo existe el foro de la comunidad</span></button></li>
+        </ul>
+        <p class="veredito" hidden></p>
+        <details>
+          <summary>Ver respuesta y explicación</summary>
+          <div class="explica">
+            <p class="gabarito">Respuesta correcta: <b>B) Sí, los casos de cuenta y facturación se atienden sin costo</b></p>
+            <p>Todo cliente de AWS puede abrir un caso sobre cuenta y facturación, incluso con Basic Support. Lo que cambia en los planes pagos es el soporte técnico: hablar con ingenieros, el tiempo de respuesta y, en los más completos, un gerente técnico de cuenta.</p>
+            <p class="sub">Por qué las otras están mal</p>
+            <ul class="porque">
+              <li><b>A</b><span>El plan pago se exige para el soporte técnico personalizado, no para dudas de la factura.</span></li>
+              <li><b>C</b><span>Los socios ayudan en proyectos. El caso de facturación se abre directamente con AWS.</span></li>
+              <li><b>D</b><span>Basic también incluye atención sobre cuenta y facturación, a cualquier hora.</span></li>
+            </ul>
+            <p class="fonte">Fuente oficial: <a href="https://docs.aws.amazon.com/es_es/awsaccountbilling/latest/aboutv2/billing-get-answers.html" rel="noopener">Ayuda con la factura de AWS</a></p>
+          </div>
+        </details>
+      </li>
+    </ol>
+
+    <section class="placar" aria-live="polite">
+      <p class="total" id="total">0 de 15 respondidas</p>
+      <p id="nota" hidden></p>
+    </section>
+
+    <section class="prova">
+      <h2>El examen en resumen</h2>
+      <ul>
+        <li>65 preguntas en 90 minutos. Solo 50 cuentan para la nota.</li>
+        <li>Puntaje mínimo: 700, en una escala de 100 a 1000.</li>
+        <li>Precio: 100 USD, sin contar el tipo de cambio y otros cargos.</li>
+        <li>Se puede hacer en español de Latinoamérica o de España.</li>
+      </ul>
+    </section>
+
+    <section class="continua">
+      <h2>¿Quieres seguir practicando?</h2>
+      <p>Estoy revisando 6 simulacros completos de este examen, con 65 preguntas cada uno y la misma explicación alternativa por alternativa. El enlace va a aparecer aquí cuando estén listos. Mientras tanto, la guía oficial muestra todo lo que puede entrar.</p>
+      <a class="botao" href="https://docs.aws.amazon.com/es_es/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html" rel="noopener">Ver la guía oficial de AWS</a>
+    </section>
+
+    <section class="outros">
+      <h2>Otros simulacros gratis</h2>
+      <ul>
+        <li><a href="/es/">ITIL® Foundation versión 5</a></li>
+        <li><a href="/es/sc-900/">SC-900: seguridad de Microsoft</a></li>
+        <li><a href="/es/aws-ai-practitioner/">AWS AI Practitioner (AIF-C01)</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p>Material independiente, sin relación con Amazon Web Services. AWS y los nombres de los servicios son marcas de Amazon.com, Inc. o de sus filiales.</p>
+    <p>Preguntas originales, escritas con ayuda de IA a partir de la guía y la documentación oficiales. No son preguntas reales del examen.</p>
+    <p>Sin cookies y sin seguimiento.</p>
+  </footer>
+</div>
+<script type="application/json" id="textos">{"acertou": "¡Eso! Acertaste.", "errou": "Esta vez no. La correcta está marcada en verde.", "respondidas": "{X} de {T} respondidas", "placar": "Acertaste {X} de {T}", "acima": "Más del 70 %, una buena señal: el examen pide 700 puntos de 1000.", "abaixo": "Menos del 70 %. El examen pide 700 puntos de 1000. Vuelve a leer las explicaciones de las que fallaste."}</script>
+<script>
+(function () {
+  document.documentElement.classList.remove("sem-js");
+  var T = JSON.parse(document.getElementById("textos").textContent);
+  var questoes = Array.prototype.slice.call(document.querySelectorAll(".questao"));
+  var total = document.getElementById("total"), nota = document.getElementById("nota");
+  var respondidas = 0, acertos = 0;
+  var CIRCULO = '<svg class="circulo" viewBox="0 0 44 44" aria-hidden="true"><path d="M24 4c10 1 17 9 16 19-1 11-10 18-20 17C10 39 3 31 4 21 5 12 13 5 26 6"/></svg>';
+  Array.prototype.forEach.call(document.querySelectorAll(".letra"), function (l) { l.insertAdjacentHTML("beforeend", CIRCULO); });
+  function preencher(s, x) { return s.replace("{X}", x).replace("{T}", questoes.length); }
+  questoes.forEach(function (q) {
+    var opcoes = Array.prototype.slice.call(q.querySelectorAll(".opcao"));
+    opcoes.forEach(function (b) {
+      b.addEventListener("click", function () {
+        if (q.classList.contains("respondida")) return;
+        q.classList.add("respondida");
+        var certa = q.getAttribute("data-certa");
+        var ok = b.getAttribute("data-letra") === certa;
+        respondidas++; if (ok) acertos++;
+        opcoes.forEach(function (o) {
+          o.setAttribute("aria-disabled", "true");
+          if (o.getAttribute("data-letra") === certa) o.classList.add("certa");
+        });
+        if (!ok) b.classList.add("errada");
+        b.setAttribute("aria-pressed", "true");
+        var v = q.querySelector(".veredito");
+        v.textContent = ok ? T.acertou : T.errou;
+        v.className = "veredito " + (ok ? "ok" : "bad");
+        v.hidden = false;
+        q.querySelector("details").open = true;
+        if (respondidas === questoes.length) {
+          total.innerHTML = "<span>" + preencher(T.placar, acertos) + "</span>";
+          nota.textContent = acertos / questoes.length >= 0.70 ? T.acima : T.abaixo;
+          nota.hidden = false;
+        } else {
+          total.textContent = preencher(T.respondidas, respondidas);
+        }
+      });
+    });
+  });
+})();
+</script>
+</body>
+</html>
