@@ -1,0 +1,594 @@
+<!doctype html>
+<html lang="es" class="sem-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simulacro SC-900 gratis: 15 preguntas comentadas</title>
+<meta name="description" content="15 preguntas gratis al estilo del examen SC-900, con la explicación de cada alternativa y el enlace a la fuente oficial. Sin registro.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Simulacro SC-900 gratis: 15 preguntas comentadas">
+<meta property="og:description" content="15 preguntas gratis al estilo del examen SC-900, con la explicación de cada alternativa y el enlace a la fuente oficial. Sin registro.">
+<meta property="og:locale" content="es_ES">
+<link rel="canonical" href="https://simulado-explicado.github.io/es/sc-900/">
+<link rel="alternate" hreflang="pt-BR" href="https://simulado-explicado.github.io/sc-900/">
+<link rel="alternate" hreflang="es" href="https://simulado-explicado.github.io/es/sc-900/">
+<link rel="alternate" hreflang="x-default" href="https://simulado-explicado.github.io/sc-900/">
+<meta property="og:url" content="https://simulado-explicado.github.io/es/sc-900/">
+<meta property="og:image" content="https://simulado-explicado.github.io/capa.png">
+<meta name="theme-color" content="#fbf8f1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23fbf8f1'/%3E%3Cpath d='M13 37c-2-9 3-19 12-24' fill='none' stroke='%23f5d547' stroke-width='11' stroke-linecap='round'/%3E%3Cpath d='M33 7c13 1 23 11 23 24 0 14-11 25-25 25C17 56 7 46 8 32 9 20 19 9 34 9' fill='none' stroke='%231f2a44' stroke-width='4.5' stroke-linecap='round'/%3E%3Cpath d='M20 33l9 9 17-20' fill='none' stroke='%231f2a44' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<style>
+:root {
+  --papel: #fbf8f1; --folha: #fffdf8; --tinta: #1f2a44; --tinta-2: #4b556e; --linha: #e4dccb;
+  --marca: #f5d547; --marca-2: rgba(245, 213, 71, .55); --margem: #eab0a8;
+  --verde: #2b7a4b; --verde-2: #eaf4ed; --vermelho: #b8372b; --vermelho-2: #fbecea;
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--papel); color: var(--tinta); font-family: var(--sans); font-size: 17px; line-height: 1.6; }
+a { color: var(--tinta); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.pagina { max-width: 700px; margin: 0 auto; padding: 18px 18px 56px; }
+
+.topo { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.nome { display: inline-flex; align-items: center; gap: 10px; color: var(--tinta); text-decoration: none; font-family: var(--serif); font-size: 20px; font-weight: 700; }
+.logo { width: 40px; height: 40px; flex: none; }
+.idioma { font-size: 15px; color: var(--tinta-2); }
+
+h1 { font-family: var(--serif); font-size: clamp(30px, 6.2vw, 44px); line-height: 1.12; font-weight: 700; letter-spacing: -.01em; margin: 36px 0 16px; text-wrap: balance; }
+.grifo { background: linear-gradient(100deg, transparent 0 1%, var(--marca-2) 2% 97%, transparent 99%); padding: 0 .12em; margin: 0 -.12em; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.chamada { margin: 0 0 6px; font-size: 19px; color: var(--tinta-2); max-width: 58ch; }
+.detalhes { margin: 0; font-size: 15px; color: var(--tinta-2); }
+
+.bilhete { position: relative; margin: 34px 4px 40px; padding: 22px 22px 18px; background: #fff; border: 1px solid var(--linha); transform: rotate(-.7deg); box-shadow: 0 10px 22px -16px rgba(31, 42, 68, .45); }
+.bilhete::before { content: ""; position: absolute; top: -11px; left: 50%; width: 92px; height: 22px; margin-left: -46px; background: rgba(245, 213, 71, .6); transform: rotate(2deg); }
+.bilhete p { margin: 0 0 8px; font-family: var(--serif); font-size: 18px; line-height: 1.55; }
+.bilhete p:last-child { margin: 0; }
+
+.questoes { list-style: none; margin: 0; padding: 0; }
+.questao { padding: 30px 0 28px; border-top: 1px dashed var(--linha); scroll-margin-top: 12px; }
+.questao:first-child { border-top: 0; padding-top: 8px; }
+.cabeca { display: flex; align-items: baseline; gap: 10px; margin-bottom: 8px; }
+.num { font-family: var(--serif); font-size: 34px; font-weight: 700; line-height: 1; }
+.de { font-size: 14px; color: var(--tinta-2); }
+.tema { font-family: var(--serif); font-style: italic; font-size: 15px; color: var(--tinta-2); margin-left: auto; text-align: right; }
+.enunciado { margin: 0 0 16px; font-size: 18.5px; font-weight: 500; }
+
+.opcoes { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+.opcao { width: 100%; display: grid; grid-template-columns: 40px 1fr; gap: 8px; align-items: start; text-align: left; font: inherit; font-size: 17px; color: var(--tinta); background: transparent; border: 0; border-radius: 6px; padding: 8px 8px 8px 4px; cursor: pointer; }
+.opcao:hover:not([aria-disabled]) { background: rgba(245, 213, 71, .22); }
+.sem-js .opcao, .opcao[aria-disabled] { cursor: default; }
+.opcao .texto { padding-top: 5px; }
+.letra { position: relative; width: 36px; height: 36px; display: grid; place-items: center; font-family: var(--serif); font-size: 19px; font-weight: 700; color: var(--tinta-2); }
+.circulo { position: absolute; inset: -3px; width: 42px; height: 42px; overflow: visible; }
+.circulo path { fill: none; stroke: var(--linha); stroke-width: 2.2; stroke-linecap: round; }
+.opcao.certa .letra, .opcao.errada .letra { color: var(--tinta); }
+.opcao.certa .circulo path { stroke: var(--verde); stroke-width: 3; stroke-dasharray: 130; stroke-dashoffset: 130; animation: risca .5s ease-out forwards; }
+.opcao.errada .circulo path { stroke: var(--vermelho); stroke-width: 3; stroke-dasharray: 130; stroke-dashoffset: 130; animation: risca .5s ease-out forwards; }
+.opcao.certa .texto { font-weight: 600; }
+.opcao.errada .texto { color: var(--tinta-2); text-decoration: line-through; text-decoration-color: var(--vermelho); text-decoration-thickness: 1.5px; }
+@keyframes risca { to { stroke-dashoffset: 0; } }
+@media (prefers-reduced-motion: reduce) { .opcao .circulo path { animation: none !important; stroke-dashoffset: 0 !important; } }
+:focus-visible { outline: 2px solid var(--tinta); outline-offset: 2px; }
+
+.veredito { margin: 12px 0 0; font-family: var(--serif); font-style: italic; font-size: 18px; }
+.veredito.ok { color: var(--verde); }
+.veredito.bad { color: var(--vermelho); }
+details { margin-top: 12px; }
+summary { cursor: pointer; display: inline-block; font-weight: 600; color: var(--tinta); text-decoration: underline; text-decoration-color: var(--marca); text-decoration-thickness: 3px; text-underline-offset: 4px; }
+.explica { margin-top: 14px; padding: 4px 0 4px 18px; border-left: 3px solid var(--marca); display: grid; gap: 10px; }
+.explica p { margin: 0; }
+.gabarito b { color: var(--verde); }
+.sub { font-family: var(--serif); font-style: italic; font-weight: 700; }
+.porque { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; font-size: 15.5px; color: var(--tinta-2); }
+.porque li { display: grid; grid-template-columns: 22px 1fr; gap: 6px; }
+.porque b { font-family: var(--serif); color: var(--tinta); }
+
+.placar { margin: 18px 0 40px; padding-top: 22px; border-top: 1px dashed var(--linha); }
+.placar .total { margin: 0; color: var(--tinta); font-family: var(--serif); font-size: 28px; font-weight: 700; }
+.placar .total span { background: linear-gradient(transparent 62%, var(--marca-2) 62% 92%, transparent 92%); }
+.placar p { margin: 4px 0 0; color: var(--tinta-2); }
+
+.continua { background: #fff; border: 1px solid var(--linha); border-radius: 4px; padding: 26px 24px; box-shadow: 0 10px 22px -18px rgba(31, 42, 68, .5); }
+.continua h2 { margin: 0 0 8px; font-family: var(--serif); font-size: 26px; line-height: 1.2; }
+.continua p { margin: 0 0 18px; }
+.botao { display: inline-block; text-decoration: none; font-weight: 700; color: var(--tinta); background: var(--marca); border: 2px solid var(--tinta); border-radius: 6px; padding: 11px 18px; }
+.botao:hover { background: #f8de6a; }
+
+.rodape { margin-top: 40px; font-size: 13.5px; color: var(--tinta-2); display: grid; gap: 4px; }
+.rodape p { margin: 0; }
+
+@media (min-width: 720px) {
+  .questoes { border-left: 2px solid var(--margem); padding-left: 26px; margin-left: -28px; }
+}
+.outros { margin-top: 36px; }
+.outros h2 { margin: 0 0 8px; font-family: var(--serif); font-size: 22px; line-height: 1.25; }
+.outros ul { margin: 0; padding-left: 20px; }
+.outros li { margin: 4px 0; }
+.fonte { font-size: 15px; color: var(--tinta-2); }
+.prova { margin: 0 0 28px; }
+.prova h2, .outros h2 { margin: 0 0 8px; font-family: var(--serif); font-size: 22px; line-height: 1.25; }
+.prova ul, .outros ul { margin: 0; padding-left: 20px; }
+.prova li, .outros li { margin: 4px 0; }
+.outros { margin-top: 36px; }
+</style>
+</head>
+<body>
+<div class="pagina">
+  <header class="topo">
+    <a class="nome" href="/es/"><svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><path d="M13 37c-2-9 3-19 12-24" fill="none" stroke="#f5d547" stroke-width="11" stroke-linecap="round" opacity=".9"/><path d="M33 7c13 1 23 11 23 24 0 14-11 25-25 25C17 56 7 46 8 32 9 20 19 9 34 9" fill="none" stroke="#1f2a44" stroke-width="3.6" stroke-linecap="round"/><path d="M20 33l9 9 17-20" fill="none" stroke="#1f2a44" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>Simulado Explicado</a>
+    <a class="idioma" href="/sc-900/" hreflang="pt-BR" lang="pt-BR">Português</a>
+  </header>
+
+  <main>
+    <h1>15 preguntas comentadas del examen <span class="grifo">SC-900</span></h1>
+    <p class="chamada">Elige una alternativa. Al instante ves si acertaste y por qué cada una de las otras está mal.</p>
+    <p class="detalhes">Gratis y sin registro. Te lleva unos 20 minutos. Actualizado en diciembre de 2026.</p>
+
+    <aside class="bilhete">
+      <p>¡Hola! Trabajo en service desk y armé estas preguntas a partir de la guía de estudio oficial de la SC-900, en la versión de octubre de 2026. La división sigue los pesos de la guía: 2 de conceptos, 4 de Microsoft Entra, 6 de soluciones de seguridad y 3 de cumplimiento.</p>
+      <p>Un consejo: casi todo en este examen es saber qué producto resuelve qué problema. Intenta responder antes de mirar las alternativas.</p>
+    </aside>
+
+    <ol class="questoes">
+      <li class="questao" id="q1" data-certa="C">
+        <div class="cabeca"><span class="num">1</span><span class="de">de 15</span><span class="tema">Conceptos de seguridad</span></div>
+        <p class="enunciado">Una escuela cambió su servidor de correo propio por Microsoft 365, que es un software como servicio (SaaS). ¿Qué sigue siendo responsabilidad de la escuela?</p>
+        <ul class="opcoes">
+          <li><button type="button" class="opcao" data-letra="A"><span class="letra">A</span><span class="texto">El mantenimiento de los servidores físicos del servicio</span></button></li>
+          <li><button type="button" class="opcao" data-letra="B"><span class="letra">B</span><span class="texto">Los parches del sistema operativo de los servidores</span></button></li>
+          <li><button type="button" class="opcao" data-letra="C"><span class="letra">C</span><span class="texto">Sus propios datos y las cuentas de quienes acceden</span></button></li>
+          <li><button type="button" class="opcao" data-letra="D"><span class="letra">D</span><span class="texto">La actualización del propio programa de correo en la nube</span></button></li>
+        </ul>
+        <p class="veredito" hidden></p>
+        <details>
+          <summary>Ver respuesta y explicación</summary>
+          <div class="explica">
+            <p class="gabarito">Respuesta correcta: <b>C) Sus propios datos y las cuentas de quienes acceden</b></p>
+            <p>Cuanto más completo es el servicio, más tareas pasan a Microsoft. Pero cuatro cosas quedan siempre con el cliente: los datos, los dispositivos usados para acceder, las cuentas y la administración del acceso. Si un profesor elige una contraseña débil, el problema es de la escuela.</p>
+            <p class="sub">Por qué las otras están mal</p>
+            <ul class="porque">
+              <li><b>A</b><span>Los equipos y el centro de datos son de Microsoft en cualquier servicio en la nube.</span></li>
+              <li><b>B</b><span>En SaaS, eso pasa a Microsoft. Sería de la escuela en máquinas virtuales (IaaS).</span></li>
+              <li><b>D</b><span>En SaaS, quien mantiene la aplicación es el proveedor.</span></li>
+            </ul>
+            <p class="fonte">Fuente oficial: <a href="https://learn.microsoft.com/es-es/azure/security/fundamentals/shared-responsibility" rel="noopener">Responsabilidad compartida en la nube</a></p>
+          </div>
+        </details>
+      </li>
+      <li class="questao" id="q2" data-certa="A">
+        <div class="cabeca"><span class="num">2</span><span class="de">de 15</span><span class="tema">Conceptos de seguridad</span></div>
+        <p class="enunciado">Una empleada está en la oficina, en la computadora de la empresa, conectada a la red interna. Aun así, al abrir la nómina, tiene que confirmar su identidad. ¿Qué principio de Confianza cero (Zero Trust) muestra esto?</p>
+        <ul class="opcoes">
+          <li><button type="button" class="opcao" data-letra="A"><span class="letra">A</span><span class="texto">Comprobar explícitamente</span></button></li>
+          <li><button type="button" class="opcao" data-letra="B"><span class="letra">B</span><span class="texto">Usar el acceso con privilegios mínimos</span></button></li>
+          <li><button type="button" class="opcao" data-letra="C"><span class="letra">C</span><span class="texto">Asumir la vulneración</span></button></li>
+          <li><button type="button" class="opcao" data-letra="D"><span class="letra">D</span><span class="texto">Confiar en quien está en la red interna</span></button></li>
+        </ul>
+        <p class="veredito" hidden></p>
+        <details>
+          <summary>Ver respuesta y explicación</summary>
+          <div class="explica">
+            <p class="gabarito">Respuesta correcta: <b>A) Comprobar explícitamente</b></p>
+            <p>Estar en la red de la empresa no prueba nada: alguien pudo robar la portátil o la contraseña. Por eso, cada acceso se decide con señales como la identidad, el dispositivo y el riesgo. Un consejo: “asumir la vulneración” todavía aparece con el nombre en inglés, assume breach, en mucho material de estudio.</p>
+            <p class="sub">Por qué las otras están mal</p>
+            <ul class="porque">
+              <li><b>B</b><span>Es dar solo el permiso necesario, por el tiempo necesario. El caso habla de confirmar quién es la persona, no de lo que puede hacer.</span></li>
+              <li><b>C</b><span>Es diseñar pensando que el atacante ya entró: separar redes, limitar el daño y detectar rápido.</span></li>
+              <li><b>D</b><span>Es lo contrario de Confianza cero, que no confía en nadie solo por el lugar desde donde accede.</span></li>
+            </ul>
+            <p class="fonte">Fuente oficial: <a href="https://learn.microsoft.com/es-es/security/zero-trust/zero-trust-overview" rel="noopener">Principios de Confianza cero</a></p>
+          </div>
+        </details>
+      </li>
+      <li class="questao" id="q3" data-certa="B">
+        <div class="cabeca"><span class="num">3</span><span class="de">de 15</span><span class="tema">Microsoft Entra</span></div>
+        <p class="enunciado">Una aplicación alojada en Azure busca una clave en Azure Key Vault. Hoy, la contraseña para abrir el almacén está escrita en el código. ¿Qué recurso permite que la aplicación entre sin guardar ninguna contraseña?</p>
+        <ul class="opcoes">
+          <li><button type="button" class="opcao" data-letra="A"><span class="letra">A</span><span class="texto">Cuenta de invitado</span></button></li>
+          <li><button type="button" class="opcao" data-letra="B"><span class="letra">B</span><span class="texto">Identidad administrada</span></button></li>
+          <li><button type="button" class="opcao" data-letra="C"><span class="letra">C</span><span class="texto">Autoservicio de restablecimiento de contraseña</span></button></li>
+          <li><button type="button" class="opcao" data-letra="D"><span class="letra">D</span><span class="texto">Revisión de acceso</span></button></li>
+        </ul>
+        <p class="veredito" hidden></p>
+        <details>
+          <summary>Ver respuesta y explicación</summary>
+          <div class="explica">
+            <p class="gabarito">Respuesta correcta: <b>B) Identidad administrada</b></p>
+            <p>La identidad administrada es una identidad de Microsoft Entra pensada para aplicaciones y servicios, no para personas. Azure crea y rota las credenciales solo, y ni siquiera el equipo puede verlas. Sin contraseña en el código, no hay contraseña que se filtre.</p>
+            <p class="sub">Por qué las otras están mal</p>
+            <ul class="porque">
+              <li><b>A</b><span>Es para personas de fuera de la empresa, como un socio o un proveedor.</span></li>
+              <li><b>C</b><span>Ayuda a una persona que olvidó su contraseña. Una aplicación no hace eso.</span></li>
+              <li><b>D</b><span>Sirve para comprobar, cada cierto tiempo, quién todavía necesita un acceso.</span></li>
+            </ul>
+            <p class="fonte">Fuente oficial: <a href="https://learn.microsoft.com/es-es/entra/identity/managed-identities-azure-resources/overview" rel="noopener">Identidades administradas para recursos de Azure</a></p>
+          </div>
+        </details>
+      </li>
+      <li class="questao" id="q4" data-certa="D">
+        <div class="cabeca"><span class="num">4</span><span class="de">de 15</span><span class="tema">Microsoft Entra</span></div>
+        <p class="enunciado">La empresa quiere pedir autenticación multifactor solo cuando alguien entra desde fuera de los países donde opera. Quien está en los países de siempre sigue entrando como hoy. ¿Qué recurso crea esa regla?</p>
+        <ul class="opcoes">
+          <li><button type="button" class="opcao" data-letra="A"><span class="letra">A</span><span class="texto">Privileged Identity Management (PIM)</span></button></li>
+          <li><button type="button" class="opcao" data-letra="B"><span class="letra">B</span><span class="texto">Azure Key Vault</span></button></li>
+          <li><button type="button" class="opcao" data-letra="C"><span class="letra">C</span><span class="texto">Revisiones de acceso</span></button></li>
+          <li><button type="button" class="opcao" data-letra="D"><span class="letra">D</span><span class="texto">Acceso condicional</span></button></li>
+        </ul>
+        <p class="veredito" hidden></p>
+        <details>
+          <summary>Ver respuesta y explicación</summary>
+          <div class="explica">
+            <p class="gabarito">Respuesta correcta: <b>D) Acceso condicional</b></p>
+            <p>Las directivas de acceso condicional funcionan como “si pasa esto, entonces aquello”: si el inicio de sesión viene de fuera de estos países, entonces pide MFA. Miran señales como usuario, ubicación, dispositivo, aplicación y riesgo, y pueden permitir, bloquear o pedir una prueba más.</p>
+            <p class="sub">Por qué las otras están mal</p>
+            <ul class="porque">
+              <li><b>A</b><span>Controla quién pasa a ser administrador y por cuánto tiempo. No es la herramienta para la regla de país de todos los usuarios.</span></li>
+              <li><b>B</b><span>Guarda contraseñas, claves y certificados que usan las aplicaciones.</span></li>
+              <li><b>C</b><span>Comprueban si la persona todavía necesita el acceso. No actúan en el momento del inicio de sesión.</span></li>
+            </ul>
+            <p class="fonte">Fuente oficial: <a href="https://learn.microsoft.com/es-es/entra/identity/conditional-access/overview" rel="noopener">Qué es el acceso condicional</a></p>
+          </div>
+        </details>
+      </li>
+      <li class="questao" id="q5" data-certa="B">
+        <div class="cabeca"><span class="num">5</span><span class="de">de 15</span><span class="tema">Microsoft Entra</span></div>
+        <p class="enunciado">Tres personas de soporte son administradoras globales todo el tiempo, pero solo usan ese poder una o dos veces al mes. ¿Qué recurso da el acceso solo cuando hace falta, por tiempo limitado y con aprobación?</p>
+        <ul class="opcoes">
+          <li><button type="button" class="opcao" data-letra="A"><span class="letra">A</span><span class="texto">Microsoft Entra ID Protection</span></button></li>
+          <li><button type="button" class="opcao" data-letra="B"><span class="letra">B</span><span class="texto">Privileged Identity Management (PIM)</span></button></li>
+          <li><button type="button" class="opcao" data-letra="C"><span class="letra">C</span><span class="texto">Acceso condicional</span></button></li>
+          <li><button type="button" class="opcao" data-letra="D"><span class="letra">D</span><span class="texto">Protección de contraseñas de Microsoft Entra</span></button></li>
+        </ul>
+        <p class="veredito" hidden></p>
+        <details>
+          <summary>Ver respuesta y explicación</summary>
+          <div class="explica">
+            <p class="gabarito">Respuesta correcta: <b>B) Privileged Identity Management (PIM)</b></p>
+            <p>Con PIM, la persona es apta para ser administradora, pero solo recibe el poder cuando activa el rol, con justificación, MFA o aprobación, si la empresa lo exige. Cuando termina el plazo, el acceso se retira. Es el acceso just-in-time, que va de la mano del privilegio mínimo.</p>
+            <p class="sub">Por qué las otras están mal</p>
+            <ul class="porque">
+              <li><b>A</b><span>Detecta cuentas e inicios de sesión con señales de riesgo. No presta poder de administrador.</span></li>
+              <li><b>C</b><span>Decide las condiciones del inicio de sesión, como pedir MFA. No le quita el rol de administrador a quien no lo está usando.</span></li>
+              <li><b>D</b><span>Bloquea contraseñas débiles cuando la persona crea o cambia su contraseña.</span></li>
+            </ul>
+            <p class="fonte">Fuente oficial: <a href="https://learn.microsoft.com/es-es/entra/id-governance/privileged-identity-management/pim-configure" rel="noopener">Qué es Privileged Identity Management</a></p>
+          </div>
+        </details>
+      </li>
+      <li class="questao" id="q6" data-certa="C">
+        <div class="cabeca"><span class="num">6</span><span class="de">de 15</span><span class="tema">Microsoft Entra</span></div>
+        <p class="enunciado">El correo y la contraseña de un vendedor aparecen en una lista filtrada en internet. ¿Qué recurso lo detecta y marca al usuario como de riesgo, incluso antes de que alguien intente entrar?</p>
+        <ul class="opcoes">
+          <li><button type="button" class="opcao" data-letra="A"><span class="letra">A</span><span class="texto">Protección de contraseñas de Microsoft Entra</span></button></li>
+          <li><button type="button" class="opcao" data-letra="B"><span class="letra">B</span><span class="texto">Privileged Identity Management (PIM)</span></button></li>
+          <li><button type="button" class="opcao" data-letra="C"><span class="letra">C</span><span class="texto">Microsoft Entra ID Protection</span></button></li>
+          <li><button type="button" class="opcao" data-letra="D"><span class="letra">D</span><span class="texto">Auditoría de Microsoft Purview</span></button></li>
+        </ul>
+        <p class="veredito" hidden></p>
+        <details>
+          <summary>Ver respuesta y explicación</summary>
+          <div class="explica">
+            <p class="gabarito">Respuesta correcta: <b>C) Microsoft Entra ID Protection</b></p>
+            <p>Credenciales filtradas es una de las detecciones de riesgo de usuario de ID Protection. Microsoft vigila listas de filtraciones y las compara con las cuentas de la empresa. El riesgo puede ser una condición del acceso condicional: por ejemplo, exigir que la persona cambie la contraseña antes de seguir.</p>
+            <p class="sub">Por qué las otras están mal</p>
+            <ul class="porque">
+              <li><b>A</b><span>Frena contraseñas débiles o prohibidas al crearlas o cambiarlas. No busca contraseñas filtradas de cada usuario.</span></li>
+              <li><b>B</b><span>Se ocupa del acceso de los administradores, por tiempo limitado.</span></li>
+              <li><b>D</b><span>Guarda el registro de lo que hicieron las personas. Ayuda después, en la investigación.</span></li>
+            </ul>
+            <p class="fonte">Fuente oficial: <a href="https://learn.microsoft.com/es-es/entra/id-protection/concept-identity-protection-risks" rel="noopener">Tipos de riesgo en ID Protection</a></p>
+          </div>
+        </details>
+      </li>
+      <li class="questao" id="q7" data-certa="A">
+        <div class="cabeca"><span class="num">7</span><span class="de">de 15</span><span class="tema">Soluciones de seguridad</span></div>
+        <p class="enunciado">Una consultora administra máquinas virtuales de Azure por RDP, directamente desde el portal. No tienen IP pública, y la empresa no quiere abrir el puerto de acceso remoto a internet. ¿Qué servicio permite esa conexión?</p>
+        <ul class="opcoes">
+          <li><button type="button" class="opcao" data-letra="A"><span class="letra">A</span><span class="texto">Azure Bastion</span></button></li>
+          <li><button type="button" class="opcao" data-letra="B"><span class="letra">B</span><span class="texto">Azure DDoS Protection</span></button></li>
+          <li><button type="button" class="opcao" data-letra="C"><span class="letra">C</span><span class="texto">Grupo de seguridad de red (NSG)</span></button></li>
+          <li><button type="button" class="opcao" data-letra="D"><span class="letra">D</span><span class="texto">Azure Key Vault</span></button></li>
+        </ul>
+        <p class="veredito" hidden></p>
+        <details>
+          <summary>Ver respuesta y explicación</summary>
+          <div class="explica">
+            <p class="gabarito">Respuesta correcta: <b>A) Azure Bastion</b></p>
+            <p>Azure Bastion está dentro de la red virtual y hace de puente: la persona entra por el portal, con una conexión cifrada en el puerto 443, y él habla con la máquina por la IP privada. La máquina no necesita IP pública, y eso la protege de quienes recorren internet en busca de puertos abiertos.</p>
+            <p class="sub">Por qué las otras están mal</p>
+            <ul class="porque">
+              <li><b>B</b><span>Protege contra el exceso de tráfico malicioso. No abre sesiones remotas.</span></li>
+              <li><b>C</b><span>Permite o bloquea tráfico con reglas. Por sí solo, no ofrece la sesión RDP desde el portal.</span></li>
+              <li><b>D</b><span>Guarda secretos, claves y certificados. No conecta a nadie con las máquinas.</span></li>
+            </ul>
+            <p class="fonte">Fuente oficial: <a href="https://learn.microsoft.com/es-es/azure/bastion/bastion-overview" rel="noopener">Qué es Azure Bastion</a></p>
+          </div>
+        </details>
+      </li>
+      <li class="questao" id="q8" data-certa="D">
+        <div class="cabeca"><span class="num">8</span><span class="de">de 15</span><span class="tema">Soluciones de seguridad</span></div>
+        <p class="enunciado">Alguien escribe comandos SQL en el buscador de una tienda en línea para intentar leer la base de datos. ¿Qué servicio de Azure está pensado para frenar este tipo de ataque?</p>
+        <ul class="opcoes">
+          <li><button type="button" class="opcao" data-letra="A"><span class="letra">A</span><span class="texto">Azure DDoS Protection</span></button></li>
+          <li><button type="button" class="opcao" data-letra="B"><span class="letra">B</span><span class="texto">Grupo de seguridad de red (NSG)</span></button></li>
+          <li><button type="button" class="opcao" data-letra="C"><span class="letra">C</span><span class="texto">Azure Bastion</span></button></li>
+          <li><button type="button" class="opcao" data-letra="D"><span class="letra">D</span><span class="texto">Firewall de aplicaciones web (WAF)</span></button></li>
+        </ul>
+        <p class="veredito" hidden></p>
+        <details>
+          <summary>Ver respuesta y explicación</summary>
+          <div class="explica">
+            <p class="gabarito">Respuesta correcta: <b>D) Firewall de aplicaciones web (WAF)</b></p>
+            <p>El WAF examina cada solicitud que llega al sitio y bloquea ataques conocidos, como la inyección de SQL y los scripts entre sitios (XSS). Recuerda la diferencia: DDoS Protection se ocupa del volumen, el NSG de quién habla con quién en la red, y el WAF del contenido de la solicitud.</p>
+            <p class="sub">Por qué las otras están mal</p>
+            <ul class="porque">
+              <li><b>A</b><span>Protege las capas de red (3 y 4) contra el exceso de tráfico. La inyección de SQL llega en una solicitud común.</span></li>
+              <li><b>B</b><span>Filtra por dirección, puerto y protocolo. No lee lo que se escribió en el formulario.</span></li>
+              <li><b>C</b><span>Da acceso remoto seguro a las máquinas virtuales.</span></li>
+            </ul>
+            <p class="fonte">Fuente oficial: <a href="https://learn.microsoft.com/es-es/azure/web-application-firewall/overview" rel="noopener">Qué es el firewall de aplicaciones web de Azure</a></p>
+          </div>
+        </details>
+      </li>
+      <li class="questao" id="q9" data-certa="D">
+        <div class="cabeca"><span class="num">9</span><span class="de">de 15</span><span class="tema">Soluciones de seguridad</span></div>
+        <p class="enunciado">Una gerente quiere una nota única que muestre cómo está la seguridad de los recursos en Azure y una lista de lo que hay que corregir para que la nota suba. ¿Dónde lo encuentra?</p>
+        <ul class="opcoes">
+          <li><button type="button" class="opcao" data-letra="A"><span class="letra">A</span><span class="texto">En la puntuación de cumplimiento del Administrador de cumplimiento</span></button></li>
+          <li><button type="button" class="opcao" data-letra="B"><span class="letra">B</span><span class="texto">En los informes del Portal de confianza de servicios de Microsoft</span></button></li>
+          <li><button type="button" class="opcao" data-letra="C"><span class="letra">C</span><span class="texto">En los informes de inicios de sesión de riesgo de Microsoft Entra ID Protection</span></button></li>
+          <li><button type="button" class="opcao" data-letra="D"><span class="letra">D</span><span class="texto">En la puntuación de seguridad de Microsoft Defender for Cloud</span></button></li>
+        </ul>
+        <p class="veredito" hidden></p>
+        <details>
+          <summary>Ver respuesta y explicación</summary>
+          <div class="explica">
+            <p class="gabarito">Respuesta correcta: <b>D) En la puntuación de seguridad de Microsoft Defender for Cloud</b></p>
+            <p>La puntuación de seguridad (secure score) reúne los hallazgos de Defender for Cloud en un solo número: cuanto más alto, menor es el riesgo identificado. Cada recomendación dice qué hacer. Ese trabajo continuo de encontrar y corregir configuraciones débiles se llama administración de la posición de seguridad en la nube (CSPM).</p>
+            <p class="sub">Por qué las otras están mal</p>
+            <ul class="porque">
+              <li><b>A</b><span>Los nombres se parecen, pero esa mide el avance en normas y reglamentos, como el RGPD.</span></li>
+              <li><b>B</b><span>Ahí están las auditorías de los servicios de Microsoft, no la situación de los recursos de la empresa.</span></li>
+              <li><b>C</b><span>Muestran el riesgo de cuentas e inicios de sesión. No evalúan máquinas, bases de datos ni redes.</span></li>
+            </ul>
+            <p class="fonte">Fuente oficial: <a href="https://learn.microsoft.com/es-es/azure/defender-for-cloud/secure-score-security-controls" rel="noopener">Puntuación de seguridad en Defender for Cloud</a></p>
+          </div>
+        </details>
+      </li>
+      <li class="questao" id="q10" data-certa="B">
+        <div class="cabeca"><span class="num">10</span><span class="de">de 15</span><span class="tema">Soluciones de seguridad</span></div>
+        <p class="enunciado">El equipo de seguridad recibe alertas del firewall, de Microsoft 365 y de los servidores locales, cada una en un lugar distinto. Quiere reunir todo, investigar y dejar algunas respuestas automáticas. ¿Qué producto está pensado para eso?</p>
+        <ul class="opcoes">
+          <li><button type="button" class="opcao" data-letra="A"><span class="letra">A</span><span class="texto">Microsoft Defender para Office 365</span></button></li>
+          <li><button type="button" class="opcao" data-letra="B"><span class="letra">B</span><span class="texto">Microsoft Sentinel</span></button></li>
+          <li><button type="button" class="opcao" data-letra="C"><span class="letra">C</span><span class="texto">Microsoft Purview</span></button></li>
+          <li><button type="button" class="opcao" data-letra="D"><span class="letra">D</span><span class="texto">Azure Firewall</span></button></li>
+        </ul>
+        <p class="veredito" hidden></p>
+        <details>
+          <summary>Ver respuesta y explicación</summary>
+          <div class="explica">
+            <p class="gabarito">Respuesta correcta: <b>B) Microsoft Sentinel</b></p>
+            <p>Sentinel tiene dos papeles. Como SIEM, recopila registros de varias fuentes, detecta amenazas y ayuda a investigar. Como SOAR, responde con cuadernos de estrategias (playbooks), que pueden, por ejemplo, abrir un ticket o bloquear a un usuario. Conviene saber bien qué significa cada sigla.</p>
+            <p class="sub">Por qué las otras están mal</p>
+            <ul class="porque">
+              <li><b>A</b><span>Protege el correo y la colaboración. Es una de las fuentes de alertas, no el lugar que las reúne todas.</span></li>
+              <li><b>C</b><span>Se ocupa de la protección, la gobernanza y el cumplimiento de los datos.</span></li>
+              <li><b>D</b><span>Filtra el tráfico de la red. Es una fuente más de registros.</span></li>
+            </ul>
+            <p class="fonte">Fuente oficial: <a href="https://learn.microsoft.com/es-es/azure/sentinel/automation/automation" rel="noopener">Automatización en Microsoft Sentinel</a></p>
+          </div>
+        </details>
+      </li>
+      <li class="questao" id="q11" data-certa="A">
+        <div class="cabeca"><span class="num">11</span><span class="de">de 15</span><span class="tema">Soluciones de seguridad</span></div>
+        <p class="enunciado">Marketing usa tres sitios de edición de imágenes que TI nunca aprobó, y TI se enteró por casualidad. ¿Qué producto muestra qué aplicaciones en la nube usa la gente y el riesgo de cada una?</p>
+        <ul class="opcoes">
+          <li><button type="button" class="opcao" data-letra="A"><span class="letra">A</span><span class="texto">Microsoft Defender for Cloud Apps</span></button></li>
+          <li><button type="button" class="opcao" data-letra="B"><span class="letra">B</span><span class="texto">Microsoft Defender for Identity</span></button></li>
+          <li><button type="button" class="opcao" data-letra="C"><span class="letra">C</span><span class="texto">Microsoft Defender para punto de conexión</span></button></li>
+          <li><button type="button" class="opcao" data-letra="D"><span class="letra">D</span><span class="texto">Microsoft Defender para Office 365</span></button></li>
+        </ul>
+        <p class="veredito" hidden></p>
+        <details>
+          <summary>Ver respuesta y explicación</summary>
+          <div class="explica">
+            <p class="gabarito">Respuesta correcta: <b>A) Microsoft Defender for Cloud Apps</b></p>
+            <p>Una aplicación que se usa sin que TI lo sepa se llama TI en la sombra (Shadow IT). Defender for Cloud Apps compara el tráfico de la empresa con un catálogo de más de 31.000 aplicaciones y le da una nota de riesgo a cada una. TI decide qué aprobar y qué bloquear.</p>
+            <p class="sub">Por qué las otras están mal</p>
+            <ul class="porque">
+              <li><b>B</b><span>Busca ataques contra las cuentas de la empresa, como las de Active Directory.</span></li>
+              <li><b>C</b><span>Protege computadoras y celulares. Puede enviar datos para ese descubrimiento, pero no es el que evalúa las aplicaciones.</span></li>
+              <li><b>D</b><span>Protege el correo, los enlaces y los archivos de Microsoft 365.</span></li>
+            </ul>
+            <p class="fonte">Fuente oficial: <a href="https://learn.microsoft.com/es-es/defender-cloud-apps/set-up-cloud-discovery" rel="noopener">Descubrimiento de aplicaciones en la nube</a></p>
+          </div>
+        </details>
+      </li>
+      <li class="questao" id="q12" data-certa="C">
+        <div class="cabeca"><span class="num">12</span><span class="de">de 15</span><span class="tema">Soluciones de seguridad</span></div>
+        <p class="enunciado">Llega un correo con un enlace que parece normal. Dos horas después, el sitio de ese enlace empieza a distribuir virus. ¿Qué recurso vuelve a comprobar la dirección en el momento en que la persona hace clic?</p>
+        <ul class="opcoes">
+          <li><button type="button" class="opcao" data-letra="A"><span class="letra">A</span><span class="texto">Datos adjuntos seguros, de Defender para Office 365</span></button></li>
+          <li><button type="button" class="opcao" data-letra="B"><span class="letra">B</span><span class="texto">Prevención de pérdida de datos, de Purview</span></button></li>
+          <li><button type="button" class="opcao" data-letra="C"><span class="letra">C</span><span class="texto">Vínculos seguros, de Defender para Office 365</span></button></li>
+          <li><button type="button" class="opcao" data-letra="D"><span class="letra">D</span><span class="texto">Firewall de aplicaciones web de Azure</span></button></li>
+        </ul>
+        <p class="veredito" hidden></p>
+        <details>
+          <summary>Ver respuesta y explicación</summary>
+          <div class="explica">
+            <p class="gabarito">Respuesta correcta: <b>C) Vínculos seguros, de Defender para Office 365</b></p>
+            <p>Comprobar solo a la llegada no alcanza, porque el estafador puede cambiar el contenido del sitio después. Vínculos seguros revisa la dirección cuando pasa el correo y otra vez en el momento del clic, en mensajes, en Teams y en aplicaciones de Office compatibles.</p>
+            <p class="sub">Por qué las otras están mal</p>
+            <ul class="porque">
+              <li><b>A</b><span>Es el recurso hermano: abre los archivos adjuntos en un entorno aislado antes de la entrega. Aquí el problema es un enlace.</span></li>
+              <li><b>B</b><span>Evita que salga información sensible de la empresa. No examina los enlaces que llegan.</span></li>
+              <li><b>D</b><span>Protege los sitios de la propia empresa, no el clic de quien lee el correo.</span></li>
+            </ul>
+            <p class="fonte">Fuente oficial: <a href="https://learn.microsoft.com/es-es/defender-office-365/safe-links-about" rel="noopener">Vínculos seguros en Defender para Office 365</a></p>
+          </div>
+        </details>
+      </li>
+      <li class="questao" id="q13" data-certa="B">
+        <div class="cabeca"><span class="num">13</span><span class="de">de 15</span><span class="tema">Soluciones de cumplimiento</span></div>
+        <p class="enunciado">Antes de firmar el contrato, una clienta pide el informe SOC 2 de Azure, hecho por auditores independientes. ¿Dónde descarga la empresa ese documento?</p>
+        <ul class="opcoes">
+          <li><button type="button" class="opcao" data-letra="A"><span class="letra">A</span><span class="texto">En el Administrador de cumplimiento</span></button></li>
+          <li><button type="button" class="opcao" data-letra="B"><span class="letra">B</span><span class="texto">En el Portal de confianza de servicios</span></button></li>
+          <li><button type="button" class="opcao" data-letra="C"><span class="letra">C</span><span class="texto">En el centro de administración de Entra</span></button></li>
+          <li><button type="button" class="opcao" data-letra="D"><span class="letra">D</span><span class="texto">En el portal de Microsoft Defender</span></button></li>
+        </ul>
+        <p class="veredito" hidden></p>
+        <details>
+          <summary>Ver respuesta y explicación</summary>
+          <div class="explica">
+            <p class="gabarito">Respuesta correcta: <b>B) En el Portal de confianza de servicios</b></p>
+            <p>El Portal de confianza de servicios (Service Trust Portal) es el sitio público donde Microsoft publica informes de auditoría de sus propios servicios, como SOC, ISO y PCI DSS. Para no confundirlos: habla del cumplimiento de Microsoft; el Administrador de cumplimiento habla del tuyo.</p>
+            <p class="sub">Por qué las otras están mal</p>
+            <ul class="porque">
+              <li><b>A</b><span>Ayuda a la empresa a evaluar y mejorar su propio cumplimiento. No es la biblioteca de auditorías de Microsoft.</span></li>
+              <li><b>C</b><span>Es donde se administran usuarios, grupos y accesos.</span></li>
+              <li><b>D</b><span>Es donde el equipo de seguridad investiga alertas e incidentes.</span></li>
+            </ul>
+            <p class="fonte">Fuente oficial: <a href="https://learn.microsoft.com/es-es/compliance/assurance/stp-get-started" rel="noopener">Portal de confianza de servicios</a></p>
+          </div>
+        </details>
+      </li>
+      <li class="questao" id="q14" data-certa="A">
+        <div class="cabeca"><span class="num">14</span><span class="de">de 15</span><span class="tema">Soluciones de cumplimiento</span></div>
+        <p class="enunciado">Un agente pega el número de tarjeta de un cliente en un chat de Teams con una persona externa. La empresa quiere que ese mensaje se bloquee solo. ¿Qué solución de Microsoft Purview lo hace?</p>
+        <ul class="opcoes">
+          <li><button type="button" class="opcao" data-letra="A"><span class="letra">A</span><span class="texto">Prevención de pérdida de datos (DLP)</span></button></li>
+          <li><button type="button" class="opcao" data-letra="B"><span class="letra">B</span><span class="texto">Etiquetas de confidencialidad</span></button></li>
+          <li><button type="button" class="opcao" data-letra="C"><span class="letra">C</span><span class="texto">Directivas de retención</span></button></li>
+          <li><button type="button" class="opcao" data-letra="D"><span class="letra">D</span><span class="texto">Descubrimiento electrónico (eDiscovery)</span></button></li>
+        </ul>
+        <p class="veredito" hidden></p>
+        <details>
+          <summary>Ver respuesta y explicación</summary>
+          <div class="explica">
+            <p class="gabarito">Respuesta correcta: <b>A) Prevención de pérdida de datos (DLP)</b></p>
+            <p>La DLP busca información sensible, como números de tarjeta o de documento, y actúa según la regla: avisa, bloquea o registra. Sirve para correo, SharePoint, OneDrive, Teams y computadoras. En Teams, el mensaje se bloquea en segundos.</p>
+            <p class="sub">Por qué las otras están mal</p>
+            <ul class="porque">
+              <li><b>B</b><span>Clasifican y protegen documentos y correos, por ejemplo con cifrado. Quien bloquea el mensaje del chat es la DLP.</span></li>
+              <li><b>C</b><span>Definen cuánto tiempo guardar y cuándo borrar. No impiden el envío.</span></li>
+              <li><b>D</b><span>Sirve para encontrar y entregar información en procesos e investigaciones.</span></li>
+            </ul>
+            <p class="fonte">Fuente oficial: <a href="https://learn.microsoft.com/es-es/purview/dlp-learn-about-dlp" rel="noopener">Prevención de pérdida de datos</a></p>
+          </div>
+        </details>
+      </li>
+      <li class="questao" id="q15" data-certa="C">
+        <div class="cabeca"><span class="num">15</span><span class="de">de 15</span><span class="tema">Soluciones de cumplimiento</span></div>
+        <p class="enunciado">Por regla interna, los contratos deben guardarse cinco años y después borrarse, sin depender de que alguien se acuerde. ¿Qué hay que configurar en Microsoft Purview?</p>
+        <ul class="opcoes">
+          <li><button type="button" class="opcao" data-letra="A"><span class="letra">A</span><span class="texto">Una etiqueta de confidencialidad</span></button></li>
+          <li><button type="button" class="opcao" data-letra="B"><span class="letra">B</span><span class="texto">Una directiva de prevención de pérdida de datos</span></button></li>
+          <li><button type="button" class="opcao" data-letra="C"><span class="letra">C</span><span class="texto">Una directiva o una etiqueta de retención</span></button></li>
+          <li><button type="button" class="opcao" data-letra="D"><span class="letra">D</span><span class="texto">Una evaluación en el Administrador de cumplimiento</span></button></li>
+        </ul>
+        <p class="veredito" hidden></p>
+        <details>
+          <summary>Ver respuesta y explicación</summary>
+          <div class="explica">
+            <p class="gabarito">Respuesta correcta: <b>C) Una directiva o una etiqueta de retención</b></p>
+            <p>La retención tiene tres formas: solo guardar, solo borrar, o guardar y después borrar, que es el caso aquí. La directiva vale para un lugar entero, como un sitio de SharePoint; la etiqueta vale para elementos específicos. Mucha gente la confunde con la etiqueta de confidencialidad, que trata del secreto.</p>
+            <p class="sub">Por qué las otras están mal</p>
+            <ul class="porque">
+              <li><b>A</b><span>Dice qué tan confidencial es el documento y cómo protegerlo. No cuenta plazos.</span></li>
+              <li><b>B</b><span>Impide que la información llegue a quien no debe. No guarda ni borra por plazo.</span></li>
+              <li><b>D</b><span>Muestra cuánto cumple la empresa una norma. No toca los archivos.</span></li>
+            </ul>
+            <p class="fonte">Fuente oficial: <a href="https://learn.microsoft.com/es-es/purview/retention" rel="noopener">Directivas y etiquetas de retención</a></p>
+          </div>
+        </details>
+      </li>
+    </ol>
+
+    <section class="placar" aria-live="polite">
+      <p class="total" id="total">0 de 15 respondidas</p>
+      <p id="nota" hidden></p>
+    </section>
+
+    <section class="prova">
+      <h2>El examen en resumen</h2>
+      <ul>
+        <li>45 minutos de examen.</li>
+        <li>Puntaje mínimo: 700, en una escala hasta 1000.</li>
+        <li>El precio varía según el país. La página de Microsoft muestra el del tuyo.</li>
+        <li>Se puede hacer en español.</li>
+      </ul>
+    </section>
+
+    <section class="continua">
+      <h2>¿Quieres seguir practicando?</h2>
+      <p>Por ahora son estas 15 preguntas. Si mucha gente estudia por aquí, armo los simulacros completos. La guía de Microsoft muestra todo lo que puede entrar y tiene enlaces al material de estudio gratuito.</p>
+      <a class="botao" href="https://learn.microsoft.com/es-es/credentials/certifications/resources/study-guides/sc-900" rel="noopener">Ver la guía oficial de Microsoft</a>
+    </section>
+
+    <section class="outros">
+      <h2>Otros simulacros gratis</h2>
+      <ul>
+        <li><a href="/es/">ITIL® Foundation versión 5</a></li>
+        <li><a href="/es/aws-cloud-practitioner/">AWS Cloud Practitioner (CLF-C02)</a></li>
+        <li><a href="/es/aws-ai-practitioner/">AWS AI Practitioner (AIF-C01)</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p>Material independiente, sin relación con Microsoft. Microsoft, Azure y los nombres de los productos son marcas del grupo Microsoft.</p>
+    <p>Preguntas originales, escritas con ayuda de IA a partir de la guía y la documentación oficiales. No son preguntas reales del examen.</p>
+    <p>Sin cookies y sin seguimiento.</p>
+  </footer>
+</div>
+<script type="application/json" id="textos">{"acertou": "¡Eso! Acertaste.", "errou": "Esta vez no. La correcta está marcada en verde.", "respondidas": "{X} de {T} respondidas", "placar": "Acertaste {X} de {T}", "acima": "Más del 70 %, una buena señal: el examen pide 700 puntos de 1000.", "abaixo": "Menos del 70 %. El examen pide 700 puntos de 1000. Vuelve a leer las explicaciones de las que fallaste."}</script>
+<script>
+(function () {
+  document.documentElement.classList.remove("sem-js");
+  var T = JSON.parse(document.getElementById("textos").textContent);
+  var questoes = Array.prototype.slice.call(document.querySelectorAll(".questao"));
+  var total = document.getElementById("total"), nota = document.getElementById("nota");
+  var respondidas = 0, acertos = 0;
+  var CIRCULO = '<svg class="circulo" viewBox="0 0 44 44" aria-hidden="true"><path d="M24 4c10 1 17 9 16 19-1 11-10 18-20 17C10 39 3 31 4 21 5 12 13 5 26 6"/></svg>';
+  Array.prototype.forEach.call(document.querySelectorAll(".letra"), function (l) { l.insertAdjacentHTML("beforeend", CIRCULO); });
+  function preencher(s, x) { return s.replace("{X}", x).replace("{T}", questoes.length); }
+  questoes.forEach(function (q) {
+    var opcoes = Array.prototype.slice.call(q.querySelectorAll(".opcao"));
+    opcoes.forEach(function (b) {
+      b.addEventListener("click", function () {
+        if (q.classList.contains("respondida")) return;
+        q.classList.add("respondida");
+        var certa = q.getAttribute("data-certa");
+        var ok = b.getAttribute("data-letra") === certa;
+        respondidas++; if (ok) acertos++;
+        opcoes.forEach(function (o) {
+          o.setAttribute("aria-disabled", "true");
+          if (o.getAttribute("data-letra") === certa) o.classList.add("certa");
+        });
+        if (!ok) b.classList.add("errada");
+        b.setAttribute("aria-pressed", "true");
+        var v = q.querySelector(".veredito");
+        v.textContent = ok ? T.acertou : T.errou;
+        v.className = "veredito " + (ok ? "ok" : "bad");
+        v.hidden = false;
+        q.querySelector("details").open = true;
+        if (respondidas === questoes.length) {
+          total.innerHTML = "<span>" + preencher(T.placar, acertos) + "</span>";
+          nota.textContent = acertos / questoes.length >= 0.70 ? T.acima : T.abaixo;
+          nota.hidden = false;
+        } else {
+          total.textContent = preencher(T.respondidas, respondidas);
+        }
+      });
+    });
+  });
+})();
+</script>
+</body>
+</html>
