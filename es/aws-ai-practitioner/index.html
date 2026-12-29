@@ -1,0 +1,594 @@
+<!doctype html>
+<html lang="es" class="sem-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simulacro AWS AI Practitioner gratis (AIF-C01): 15 preguntas comentadas</title>
+<meta name="description" content="15 preguntas gratis al estilo del examen AWS AI Practitioner (AIF-C01), con la explicación de cada alternativa y el enlace a la fuente oficial. Sin registro.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Simulacro AWS AI Practitioner gratis (AIF-C01): 15 preguntas comentadas">
+<meta property="og:description" content="15 preguntas gratis al estilo del examen AWS AI Practitioner (AIF-C01), con la explicación de cada alternativa y el enlace a la fuente oficial. Sin registro.">
+<meta property="og:locale" content="es_ES">
+<link rel="canonical" href="https://simulado-explicado.github.io/es/aws-ai-practitioner/">
+<link rel="alternate" hreflang="pt-BR" href="https://simulado-explicado.github.io/aws-ai-practitioner/">
+<link rel="alternate" hreflang="es" href="https://simulado-explicado.github.io/es/aws-ai-practitioner/">
+<link rel="alternate" hreflang="x-default" href="https://simulado-explicado.github.io/aws-ai-practitioner/">
+<meta property="og:url" content="https://simulado-explicado.github.io/es/aws-ai-practitioner/">
+<meta property="og:image" content="https://simulado-explicado.github.io/capa.png">
+<meta name="theme-color" content="#fbf8f1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23fbf8f1'/%3E%3Cpath d='M13 37c-2-9 3-19 12-24' fill='none' stroke='%23f5d547' stroke-width='11' stroke-linecap='round'/%3E%3Cpath d='M33 7c13 1 23 11 23 24 0 14-11 25-25 25C17 56 7 46 8 32 9 20 19 9 34 9' fill='none' stroke='%231f2a44' stroke-width='4.5' stroke-linecap='round'/%3E%3Cpath d='M20 33l9 9 17-20' fill='none' stroke='%231f2a44' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<style>
+:root {
+  --papel: #fbf8f1; --folha: #fffdf8; --tinta: #1f2a44; --tinta-2: #4b556e; --linha: #e4dccb;
+  --marca: #f5d547; --marca-2: rgba(245, 213, 71, .55); --margem: #eab0a8;
+  --verde: #2b7a4b; --verde-2: #eaf4ed; --vermelho: #b8372b; --vermelho-2: #fbecea;
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--papel); color: var(--tinta); font-family: var(--sans); font-size: 17px; line-height: 1.6; }
+a { color: var(--tinta); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.pagina { max-width: 700px; margin: 0 auto; padding: 18px 18px 56px; }
+
+.topo { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.nome { display: inline-flex; align-items: center; gap: 10px; color: var(--tinta); text-decoration: none; font-family: var(--serif); font-size: 20px; font-weight: 700; }
+.logo { width: 40px; height: 40px; flex: none; }
+.idioma { font-size: 15px; color: var(--tinta-2); }
+
+h1 { font-family: var(--serif); font-size: clamp(30px, 6.2vw, 44px); line-height: 1.12; font-weight: 700; letter-spacing: -.01em; margin: 36px 0 16px; text-wrap: balance; }
+.grifo { background: linear-gradient(100deg, transparent 0 1%, var(--marca-2) 2% 97%, transparent 99%); padding: 0 .12em; margin: 0 -.12em; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.chamada { margin: 0 0 6px; font-size: 19px; color: var(--tinta-2); max-width: 58ch; }
+.detalhes { margin: 0; font-size: 15px; color: var(--tinta-2); }
+
+.bilhete { position: relative; margin: 34px 4px 40px; padding: 22px 22px 18px; background: #fff; border: 1px solid var(--linha); transform: rotate(-.7deg); box-shadow: 0 10px 22px -16px rgba(31, 42, 68, .45); }
+.bilhete::before { content: ""; position: absolute; top: -11px; left: 50%; width: 92px; height: 22px; margin-left: -46px; background: rgba(245, 213, 71, .6); transform: rotate(2deg); }
+.bilhete p { margin: 0 0 8px; font-family: var(--serif); font-size: 18px; line-height: 1.55; }
+.bilhete p:last-child { margin: 0; }
+
+.questoes { list-style: none; margin: 0; padding: 0; }
+.questao { padding: 30px 0 28px; border-top: 1px dashed var(--linha); scroll-margin-top: 12px; }
+.questao:first-child { border-top: 0; padding-top: 8px; }
+.cabeca { display: flex; align-items: baseline; gap: 10px; margin-bottom: 8px; }
+.num { font-family: var(--serif); font-size: 34px; font-weight: 700; line-height: 1; }
+.de { font-size: 14px; color: var(--tinta-2); }
+.tema { font-family: var(--serif); font-style: italic; font-size: 15px; color: var(--tinta-2); margin-left: auto; text-align: right; }
+.enunciado { margin: 0 0 16px; font-size: 18.5px; font-weight: 500; }
+
+.opcoes { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+.opcao { width: 100%; display: grid; grid-template-columns: 40px 1fr; gap: 8px; align-items: start; text-align: left; font: inherit; font-size: 17px; color: var(--tinta); background: transparent; border: 0; border-radius: 6px; padding: 8px 8px 8px 4px; cursor: pointer; }
+.opcao:hover:not([aria-disabled]) { background: rgba(245, 213, 71, .22); }
+.sem-js .opcao, .opcao[aria-disabled] { cursor: default; }
+.opcao .texto { padding-top: 5px; }
+.letra { position: relative; width: 36px; height: 36px; display: grid; place-items: center; font-family: var(--serif); font-size: 19px; font-weight: 700; color: var(--tinta-2); }
+.circulo { position: absolute; inset: -3px; width: 42px; height: 42px; overflow: visible; }
+.circulo path { fill: none; stroke: var(--linha); stroke-width: 2.2; stroke-linecap: round; }
+.opcao.certa .letra, .opcao.errada .letra { color: var(--tinta); }
+.opcao.certa .circulo path { stroke: var(--verde); stroke-width: 3; stroke-dasharray: 130; stroke-dashoffset: 130; animation: risca .5s ease-out forwards; }
+.opcao.errada .circulo path { stroke: var(--vermelho); stroke-width: 3; stroke-dasharray: 130; stroke-dashoffset: 130; animation: risca .5s ease-out forwards; }
+.opcao.certa .texto { font-weight: 600; }
+.opcao.errada .texto { color: var(--tinta-2); text-decoration: line-through; text-decoration-color: var(--vermelho); text-decoration-thickness: 1.5px; }
+@keyframes risca { to { stroke-dashoffset: 0; } }
+@media (prefers-reduced-motion: reduce) { .opcao .circulo path { animation: none !important; stroke-dashoffset: 0 !important; } }
+:focus-visible { outline: 2px solid var(--tinta); outline-offset: 2px; }
+
+.veredito { margin: 12px 0 0; font-family: var(--serif); font-style: italic; font-size: 18px; }
+.veredito.ok { color: var(--verde); }
+.veredito.bad { color: var(--vermelho); }
+details { margin-top: 12px; }
+summary { cursor: pointer; display: inline-block; font-weight: 600; color: var(--tinta); text-decoration: underline; text-decoration-color: var(--marca); text-decoration-thickness: 3px; text-underline-offset: 4px; }
+.explica { margin-top: 14px; padding: 4px 0 4px 18px; border-left: 3px solid var(--marca); display: grid; gap: 10px; }
+.explica p { margin: 0; }
+.gabarito b { color: var(--verde); }
+.sub { font-family: var(--serif); font-style: italic; font-weight: 700; }
+.porque { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; font-size: 15.5px; color: var(--tinta-2); }
+.porque li { display: grid; grid-template-columns: 22px 1fr; gap: 6px; }
+.porque b { font-family: var(--serif); color: var(--tinta); }
+
+.placar { margin: 18px 0 40px; padding-top: 22px; border-top: 1px dashed var(--linha); }
+.placar .total { margin: 0; color: var(--tinta); font-family: var(--serif); font-size: 28px; font-weight: 700; }
+.placar .total span { background: linear-gradient(transparent 62%, var(--marca-2) 62% 92%, transparent 92%); }
+.placar p { margin: 4px 0 0; color: var(--tinta-2); }
+
+.continua { background: #fff; border: 1px solid var(--linha); border-radius: 4px; padding: 26px 24px; box-shadow: 0 10px 22px -18px rgba(31, 42, 68, .5); }
+.continua h2 { margin: 0 0 8px; font-family: var(--serif); font-size: 26px; line-height: 1.2; }
+.continua p { margin: 0 0 18px; }
+.botao { display: inline-block; text-decoration: none; font-weight: 700; color: var(--tinta); background: var(--marca); border: 2px solid var(--tinta); border-radius: 6px; padding: 11px 18px; }
+.botao:hover { background: #f8de6a; }
+
+.rodape { margin-top: 40px; font-size: 13.5px; color: var(--tinta-2); display: grid; gap: 4px; }
+.rodape p { margin: 0; }
+
+@media (min-width: 720px) {
+  .questoes { border-left: 2px solid var(--margem); padding-left: 26px; margin-left: -28px; }
+}
+.outros { margin-top: 36px; }
+.outros h2 { margin: 0 0 8px; font-family: var(--serif); font-size: 22px; line-height: 1.25; }
+.outros ul { margin: 0; padding-left: 20px; }
+.outros li { margin: 4px 0; }
+.fonte { font-size: 15px; color: var(--tinta-2); }
+.prova { margin: 0 0 28px; }
+.prova h2, .outros h2 { margin: 0 0 8px; font-family: var(--serif); font-size: 22px; line-height: 1.25; }
+.prova ul, .outros ul { margin: 0; padding-left: 20px; }
+.prova li, .outros li { margin: 4px 0; }
+.outros { margin-top: 36px; }
+</style>
+</head>
+<body>
+<div class="pagina">
+  <header class="topo">
+    <a class="nome" href="/es/"><svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><path d="M13 37c-2-9 3-19 12-24" fill="none" stroke="#f5d547" stroke-width="11" stroke-linecap="round" opacity=".9"/><path d="M33 7c13 1 23 11 23 24 0 14-11 25-25 25C17 56 7 46 8 32 9 20 19 9 34 9" fill="none" stroke="#1f2a44" stroke-width="3.6" stroke-linecap="round"/><path d="M20 33l9 9 17-20" fill="none" stroke="#1f2a44" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>Simulado Explicado</a>
+    <a class="idioma" href="/aws-ai-practitioner/" hreflang="pt-BR" lang="pt-BR">Português</a>
+  </header>
+
+  <main>
+    <h1>15 preguntas comentadas del examen <span class="grifo">AWS AI Practitioner</span></h1>
+    <p class="chamada">Elige una alternativa. Al instante ves si acertaste y por qué cada una de las otras está mal.</p>
+    <p class="detalhes">Gratis y sin registro. Te lleva unos 20 minutos. Actualizado en diciembre de 2026.</p>
+
+    <aside class="bilhete">
+      <p>¡Hola! Trabajo en service desk y armé estas preguntas a partir de la guía oficial del examen (AIF-C01), que se actualizó en octubre de 2026. La división sigue los pesos de la guía, y lo que más pesa es el uso de modelos ya listos: RAG, prompts y evaluación.</p>
+      <p>Un consejo: no necesitas saber programar para este examen. Quiere saber si reconoces la situación y eliges el camino correcto.</p>
+    </aside>
+
+    <ol class="questoes">
+      <li class="questao" id="q1" data-certa="D">
+        <div class="cabeca"><span class="num">1</span><span class="de">de 15</span><span class="tema">Fundamentos de IA y ML</span></div>
+        <p class="enunciado">Una operadora tiene el historial de 200 mil clientes, y cada registro dice si la persona canceló o no. Quiere un modelo que avise quién tiene más probabilidad de cancelar. ¿Qué tipo de aprendizaje usar?</p>
+        <ul class="opcoes">
+          <li><button type="button" class="opcao" data-letra="A"><span class="letra">A</span><span class="texto">Aprendizaje no supervisado</span></button></li>
+          <li><button type="button" class="opcao" data-letra="B"><span class="letra">B</span><span class="texto">Aprendizaje por refuerzo</span></button></li>
+          <li><button type="button" class="opcao" data-letra="C"><span class="letra">C</span><span class="texto">Generación aumentada por recuperación (RAG)</span></button></li>
+          <li><button type="button" class="opcao" data-letra="D"><span class="letra">D</span><span class="texto">Aprendizaje supervisado</span></button></li>
+        </ul>
+        <p class="veredito" hidden></p>
+        <details>
+          <summary>Ver respuesta y explicación</summary>
+          <div class="explica">
+            <p class="gabarito">Respuesta correcta: <b>D) Aprendizaje supervisado</b></p>
+            <p>La pista está en “cada registro dice si la persona canceló o no”. Eso es una etiqueta, la respuesta que el modelo tiene que aprender a predecir. Datos con etiqueta piden aprendizaje supervisado. Y, como la respuesta es sí o no, el problema es de clasificación.</p>
+            <p class="sub">Por qué las otras están mal</p>
+            <ul class="porque">
+              <li><b>A</b><span>Es para datos sin respuesta conocida, cuando se quiere descubrir grupos o patrones. Aquí la respuesta ya está en el historial.</span></li>
+              <li><b>B</b><span>El modelo aprende por ensayo y error, buscando recompensas. Sirve, por ejemplo, para que un robot aprenda un camino.</span></li>
+              <li><b>C</b><span>Es una técnica para que un modelo de lenguaje consulte documentos antes de responder. No es un tipo de aprendizaje.</span></li>
+            </ul>
+            <p class="fonte">Fuente oficial: <a href="https://docs.aws.amazon.com/es_es/sagemaker/latest/dg/algorithms-choose.html" rel="noopener">Tipos de aprendizaje en SageMaker AI</a></p>
+          </div>
+        </details>
+      </li>
+      <li class="questao" id="q2" data-certa="B">
+        <div class="cabeca"><span class="num">2</span><span class="de">de 15</span><span class="tema">Fundamentos de IA y ML</span></div>
+        <p class="enunciado">El descuento de una tienda sigue una regla fija: 5 % en las compras de más de 200 y 10 % en las de más de 500. Un director propone entrenar un modelo para calcular el descuento. ¿Cuál es la mejor respuesta?</p>
+        <ul class="opcoes">
+          <li><button type="button" class="opcao" data-letra="A"><span class="letra">A</span><span class="texto">Entrenar un modelo de regresión con las ventas del último año</span></button></li>
+          <li><button type="button" class="opcao" data-letra="B"><span class="letra">B</span><span class="texto">Programar la regla, porque el resultado correcto ya se conoce</span></button></li>
+          <li><button type="button" class="opcao" data-letra="C"><span class="letra">C</span><span class="texto">Usar un modelo generativo y revisar algunas respuestas</span></button></li>
+          <li><button type="button" class="opcao" data-letra="D"><span class="letra">D</span><span class="texto">Reunir más datos de clientes antes de tomar la decisión</span></button></li>
+        </ul>
+        <p class="veredito" hidden></p>
+        <details>
+          <summary>Ver respuesta y explicación</summary>
+          <div class="explica">
+            <p class="gabarito">Respuesta correcta: <b>B) Programar la regla, porque el resultado correcto ya se conoce</b></p>
+            <p>Saber cuándo no usar IA también está en la guía del examen. Si se puede llegar al resultado con una regla sencilla, es más barata, exacta y fácil de explicar. El machine learning conviene cuando nadie puede escribir la regla, como para reconocer correo no deseado.</p>
+            <p class="sub">Por qué las otras están mal</p>
+            <ul class="porque">
+              <li><b>A</b><span>El modelo daría una estimación. El descuento tiene que ser exacto, y la cuenta ya está resuelta.</span></li>
+              <li><b>C</b><span>Un modelo generativo puede responder distinto a la misma pregunta. Es lo contrario de lo que pide una regla fija.</span></li>
+              <li><b>D</b><span>Más datos no ayudan: no hay nada que predecir.</span></li>
+            </ul>
+            <p class="fonte">Fuente oficial: <a href="https://docs.aws.amazon.com/es_es/machine-learning/latest/dg/when-to-use-machine-learning.html" rel="noopener">Cuándo usar machine learning</a></p>
+          </div>
+        </details>
+      </li>
+      <li class="questao" id="q3" data-certa="A">
+        <div class="cabeca"><span class="num">3</span><span class="de">de 15</span><span class="tema">Fundamentos de IA y ML</span></div>
+        <p class="enunciado">Un modelo busca fraudes en compras. Para el banco, dejar pasar un fraude cuesta mucho más que detener una compra legítima para revisarla. ¿Qué métrica conviene seguir con más atención?</p>
+        <ul class="opcoes">
+          <li><button type="button" class="opcao" data-letra="A"><span class="letra">A</span><span class="texto">Exhaustividad (recall)</span></button></li>
+          <li><button type="button" class="opcao" data-letra="B"><span class="letra">B</span><span class="texto">Precisión</span></button></li>
+          <li><button type="button" class="opcao" data-letra="C"><span class="letra">C</span><span class="texto">Exactitud</span></button></li>
+          <li><button type="button" class="opcao" data-letra="D"><span class="letra">D</span><span class="texto">BLEU</span></button></li>
+        </ul>
+        <p class="veredito" hidden></p>
+        <details>
+          <summary>Ver respuesta y explicación</summary>
+          <div class="explica">
+            <p class="gabarito">Respuesta correcta: <b>A) Exhaustividad (recall)</b></p>
+            <p>La exhaustividad responde: de todos los fraudes que ocurrieron, ¿cuántos detectó el modelo? Si dejar escapar un fraude es el error caro, esa es la métrica que debe ser alta. Una forma de recordarlo: la exhaustividad mira lo que se escapó, la precisión mira la falsa alarma.</p>
+            <p class="sub">Por qué las otras están mal</p>
+            <ul class="porque">
+              <li><b>B</b><span>Mide cuántas de las alertas eran fraude de verdad. Sería la prioridad si la falsa alarma fuera el error más caro.</span></li>
+              <li><b>C</b><span>Engaña cuando el fraude es raro: un modelo que nunca avisa puede acertar el 99 % de las veces.</span></li>
+              <li><b>D</b><span>Compara un texto generado, como una traducción, con un texto de referencia.</span></li>
+            </ul>
+            <p class="fonte">Fuente oficial: <a href="https://docs.aws.amazon.com/es_es/machine-learning/latest/dg/binary-classification.html" rel="noopener">Métricas de clasificación binaria</a></p>
+          </div>
+        </details>
+      </li>
+      <li class="questao" id="q4" data-certa="C">
+        <div class="cabeca"><span class="num">4</span><span class="de">de 15</span><span class="tema">Fundamentos de IA generativa</span></div>
+        <p class="enunciado">Un asistente hecho en Amazon Bedrock respondía preguntas cortas. El equipo empezó a enviar el manual entero, de 80 páginas, con cada pregunta. Las respuestas tienen el mismo tamaño que antes, pero la factura subió mucho. ¿Por qué?</p>
+        <ul class="opcoes">
+          <li><button type="button" class="opcao" data-letra="A"><span class="letra">A</span><span class="texto">El precio depende de cuántas personas usan el asistente por día</span></button></li>
+          <li><button type="button" class="opcao" data-letra="B"><span class="letra">B</span><span class="texto">El modelo pasó a entrenarse de nuevo con cada pregunta</span></button></li>
+          <li><button type="button" class="opcao" data-letra="C"><span class="letra">C</span><span class="texto">El manual aumenta los tokens de entrada, que también se cobran</span></button></li>
+          <li><button type="button" class="opcao" data-letra="D"><span class="letra">D</span><span class="texto">Solo se cobra la respuesta, así que debe ser un error en la factura</span></button></li>
+        </ul>
+        <p class="veredito" hidden></p>
+        <details>
+          <summary>Ver respuesta y explicación</summary>
+          <div class="explica">
+            <p class="gabarito">Respuesta correcta: <b>C) El manual aumenta los tokens de entrada, que también se cobran</b></p>
+            <p>Un token es el trozo de texto que lee el modelo: una palabra, parte de ella o un signo. Se paga por lo que entra y por lo que sale. Para gastar menos, el equipo puede enviar solo las partes del manual relacionadas con la pregunta, que es la idea de la RAG.</p>
+            <p class="sub">Por qué las otras están mal</p>
+            <ul class="porque">
+              <li><b>A</b><span>En el cobro bajo demanda, lo que cuenta son los tokens, no el número de personas.</span></li>
+              <li><b>B</b><span>Enviar un texto en el prompt no entrena el modelo. Solo lee el texto en ese momento.</span></li>
+              <li><b>D</b><span>La entrada también se cobra, en general con un precio por token distinto al de la salida.</span></li>
+            </ul>
+            <p class="fonte">Fuente oficial: <a href="https://docs.aws.amazon.com/es_es/bedrock/latest/userguide/count-tokens.html" rel="noopener">Recuento de tokens en Amazon Bedrock</a></p>
+          </div>
+        </details>
+      </li>
+      <li class="questao" id="q5" data-certa="B">
+        <div class="cabeca"><span class="num">5</span><span class="de">de 15</span><span class="tema">Fundamentos de IA generativa</span></div>
+        <p class="enunciado">Un abogado le pide a un chatbot sentencias sobre un tema. La respuesta trae tres, con número y fecha, en un tono muy seguro. Dos de ellas no existen. ¿Cómo se llama ese problema?</p>
+        <ul class="opcoes">
+          <li><button type="button" class="opcao" data-letra="A"><span class="letra">A</span><span class="texto">Sobreajuste</span></button></li>
+          <li><button type="button" class="opcao" data-letra="B"><span class="letra">B</span><span class="texto">Alucinación</span></button></li>
+          <li><button type="button" class="opcao" data-letra="C"><span class="letra">C</span><span class="texto">Inyección de prompts</span></button></li>
+          <li><button type="button" class="opcao" data-letra="D"><span class="letra">D</span><span class="texto">Sesgo</span></button></li>
+        </ul>
+        <p class="veredito" hidden></p>
+        <details>
+          <summary>Ver respuesta y explicación</summary>
+          <div class="explica">
+            <p class="gabarito">Respuesta correcta: <b>B) Alucinación</b></p>
+            <p>El modelo genera el texto que parece más probable, y no consulta por sí solo una base de sentencias reales. Por eso puede inventar con total seguridad. Lo que ayuda: darle los documentos correctos (RAG), comprobar que la respuesta tenga apoyo en la fuente y dejar que una persona revise lo importante.</p>
+            <p class="sub">Por qué las otras están mal</p>
+            <ul class="porque">
+              <li><b>A</b><span>Es cuando el modelo memoriza los datos de entrenamiento y falla con datos nuevos.</span></li>
+              <li><b>C</b><span>Es un ataque: alguien esconde instrucciones en el texto para que el modelo desobedezca las reglas.</span></li>
+              <li><b>D</b><span>Es cuando el modelo trata a los grupos de forma desigual. Aquí inventó un hecho.</span></li>
+            </ul>
+            <p class="fonte">Fuente oficial: <a href="https://docs.aws.amazon.com/es_es/bedrock/latest/userguide/guardrails-contextual-grounding-check.html" rel="noopener">Filtro de alucinaciones en Bedrock Guardrails</a></p>
+          </div>
+        </details>
+      </li>
+      <li class="questao" id="q6" data-certa="D">
+        <div class="cabeca"><span class="num">6</span><span class="de">de 15</span><span class="tema">Fundamentos de IA generativa</span></div>
+        <p class="enunciado">Un cliente escribe “quiero devolver los zapatos”. El sistema encuentra el pedido, revisa el plazo, genera la etiqueta de envío y avisa al cliente, eligiendo solo cada paso. ¿Qué tipo de solución es?</p>
+        <ul class="opcoes">
+          <li><button type="button" class="opcao" data-letra="A"><span class="letra">A</span><span class="texto">Un modelo de clasificación de texto</span></button></li>
+          <li><button type="button" class="opcao" data-letra="B"><span class="letra">B</span><span class="texto">Un chatbot de respuestas fijas</span></button></li>
+          <li><button type="button" class="opcao" data-letra="C"><span class="letra">C</span><span class="texto">Un sistema de recomendación</span></button></li>
+          <li><button type="button" class="opcao" data-letra="D"><span class="letra">D</span><span class="texto">Un agente de IA</span></button></li>
+        </ul>
+        <p class="veredito" hidden></p>
+        <details>
+          <summary>Ver respuesta y explicación</summary>
+          <div class="explica">
+            <p class="gabarito">Respuesta correcta: <b>D) Un agente de IA</b></p>
+            <p>La persona define el objetivo, y el agente elige las acciones para llegar: consulta sistemas, llama a herramientas y decide el siguiente paso con lo que encontró. Esa parte de actuar es lo que lo separa de un chatbot común. La guía actual del examen incluye este tema.</p>
+            <p class="sub">Por qué las otras están mal</p>
+            <ul class="porque">
+              <li><b>A</b><span>Diría que el mensaje es sobre una devolución y se detendría ahí.</span></li>
+              <li><b>B</b><span>Mostraría un texto que explica cómo devolver. No haría nada en el sistema de pedidos.</span></li>
+              <li><b>C</b><span>Sirve para sugerir productos según lo que la persona vio o compró.</span></li>
+            </ul>
+            <p class="fonte">Fuente oficial: <a href="https://aws.amazon.com/es/what-is/ai-agents/" rel="noopener">Qué son los agentes de IA</a></p>
+          </div>
+        </details>
+      </li>
+      <li class="questao" id="q7" data-certa="A">
+        <div class="cabeca"><span class="num">7</span><span class="de">de 15</span><span class="tema">Fundamentos de IA generativa</span></div>
+        <p class="enunciado">Una startup quiere probar modelos fundacionales de distintas empresas en su aplicación, con un servicio administrado y sin ocuparse de servidores. ¿Qué servicio de AWS está pensado para eso?</p>
+        <ul class="opcoes">
+          <li><button type="button" class="opcao" data-letra="A"><span class="letra">A</span><span class="texto">Amazon Bedrock</span></button></li>
+          <li><button type="button" class="opcao" data-letra="B"><span class="letra">B</span><span class="texto">Amazon EC2</span></button></li>
+          <li><button type="button" class="opcao" data-letra="C"><span class="letra">C</span><span class="texto">Amazon Comprehend</span></button></li>
+          <li><button type="button" class="opcao" data-letra="D"><span class="letra">D</span><span class="texto">Amazon Personalize</span></button></li>
+        </ul>
+        <p class="veredito" hidden></p>
+        <details>
+          <summary>Ver respuesta y explicación</summary>
+          <div class="explica">
+            <p class="gabarito">Respuesta correcta: <b>A) Amazon Bedrock</b></p>
+            <p>Bedrock da acceso a modelos de varias empresas, incluidos los de la propia Amazon, sin servidores que administrar. Cambiar de modelo para comparar respuesta, precio y velocidad es mucho más simple. Si la idea fuera entrenar un modelo propio de principio a fin, el camino sería Amazon SageMaker AI.</p>
+            <p class="sub">Por qué las otras están mal</p>
+            <ul class="porque">
+              <li><b>B</b><span>Se puede instalar un modelo abierto en una instancia con GPU, pero la startup se ocuparía de todo.</span></li>
+              <li><b>C</b><span>Es un servicio listo para analizar texto, como detectar sentimientos y nombres. No ofrece modelos de varias empresas.</span></li>
+              <li><b>D</b><span>Crea recomendaciones de productos y contenido.</span></li>
+            </ul>
+            <p class="fonte">Fuente oficial: <a href="https://docs.aws.amazon.com/es_es/bedrock/latest/userguide/what-is-bedrock.html" rel="noopener">Qué es Amazon Bedrock</a></p>
+          </div>
+        </details>
+      </li>
+      <li class="questao" id="q8" data-certa="A">
+        <div class="cabeca"><span class="num">8</span><span class="de">de 15</span><span class="tema">Aplicaciones de los modelos fundacionales</span></div>
+        <p class="enunciado">Las reglas de reembolso de una empresa cambian cada semana. El chatbot tiene que responder con la versión actual y mostrar de qué documento sacó la información. ¿Qué enfoque es el más adecuado?</p>
+        <ul class="opcoes">
+          <li><button type="button" class="opcao" data-letra="A"><span class="letra">A</span><span class="texto">RAG, con el modelo consultando los documentos antes de responder</span></button></li>
+          <li><button type="button" class="opcao" data-letra="B"><span class="letra">B</span><span class="texto">Refinamiento del modelo cada semana, con las reglas nuevas</span></button></li>
+          <li><button type="button" class="opcao" data-letra="C"><span class="letra">C</span><span class="texto">Un modelo propio entrenado desde cero con los documentos</span></button></li>
+          <li><button type="button" class="opcao" data-letra="D"><span class="letra">D</span><span class="texto">Una temperatura más alta, para que el modelo varíe más</span></button></li>
+        </ul>
+        <p class="veredito" hidden></p>
+        <details>
+          <summary>Ver respuesta y explicación</summary>
+          <div class="explica">
+            <p class="gabarito">Respuesta correcta: <b>A) RAG, con el modelo consultando los documentos antes de responder</b></p>
+            <p>En la RAG, el sistema busca las partes que tienen que ver con la pregunta y se las entrega al modelo junto con ella. ¿Cambió la regla? Basta con actualizar el documento, sin entrenar nada. Para encontrar las partes por el sentido, y no por la palabra exacta, los textos se convierten en vectores, los llamados embeddings.</p>
+            <p class="sub">Por qué las otras están mal</p>
+            <ul class="porque">
+              <li><b>B</b><span>Es caro, tarda y no muestra la fuente. El refinamiento es mejor para enseñar un estilo o una tarea.</span></li>
+              <li><b>C</b><span>Es la opción más cara de todas, y el modelo quedaría viejo a la semana siguiente.</span></li>
+              <li><b>D</b><span>Solo hace que la respuesta sea más libre. El modelo seguiría sin conocer las reglas nuevas.</span></li>
+            </ul>
+            <p class="fonte">Fuente oficial: <a href="https://docs.aws.amazon.com/es_es/bedrock/latest/userguide/knowledge-base.html" rel="noopener">Bases de conocimientos de Amazon Bedrock</a></p>
+          </div>
+        </details>
+      </li>
+      <li class="questao" id="q9" data-certa="C">
+        <div class="cabeca"><span class="num">9</span><span class="de">de 15</span><span class="tema">Aplicaciones de los modelos fundacionales</span></div>
+        <p class="enunciado">Un asistente clasifica tickets en cinco categorías. Con el mismo texto, a veces responde “red” y a veces responde “acceso”. ¿Qué ajuste ayuda a que las respuestas sean más estables?</p>
+        <ul class="opcoes">
+          <li><button type="button" class="opcao" data-letra="A"><span class="letra">A</span><span class="texto">Subir la temperatura</span></button></li>
+          <li><button type="button" class="opcao" data-letra="B"><span class="letra">B</span><span class="texto">Subir el Top K</span></button></li>
+          <li><button type="button" class="opcao" data-letra="C"><span class="letra">C</span><span class="texto">Bajar la temperatura</span></button></li>
+          <li><button type="button" class="opcao" data-letra="D"><span class="letra">D</span><span class="texto">Subir la longitud máxima de la respuesta</span></button></li>
+        </ul>
+        <p class="veredito" hidden></p>
+        <details>
+          <summary>Ver respuesta y explicación</summary>
+          <div class="explica">
+            <p class="gabarito">Respuesta correcta: <b>C) Bajar la temperatura</b></p>
+            <p>Con temperatura baja, el modelo se queda con las opciones más probables y repite más la misma respuesta. Es lo indicado para clasificar, extraer datos y responder hechos. La temperatura alta va bien para crear nombres, historias e ideas.</p>
+            <p class="sub">Por qué las otras están mal</p>
+            <ul class="porque">
+              <li><b>A</b><span>Hace lo contrario: da más oportunidad a las palabras menos probables, y la respuesta varía más.</span></li>
+              <li><b>B</b><span>El modelo pasa a elegir entre más candidatos, lo que también aumenta la variación.</span></li>
+              <li><b>D</b><span>Permite respuestas más largas. La categoría seguiría cambiando.</span></li>
+            </ul>
+            <p class="fonte">Fuente oficial: <a href="https://docs.aws.amazon.com/es_es/bedrock/latest/userguide/inference-parameters.html" rel="noopener">Parámetros de inferencia</a></p>
+          </div>
+        </details>
+      </li>
+      <li class="questao" id="q10" data-certa="D">
+        <div class="cabeca"><span class="num">10</span><span class="de">de 15</span><span class="tema">Aplicaciones de los modelos fundacionales</span></div>
+        <p class="enunciado">En el prompt, la analista pega tres opiniones de clientes ya marcadas como positiva o negativa. Debajo, pone la opinión nueva para que el modelo la clasifique. ¿Qué técnica es?</p>
+        <ul class="opcoes">
+          <li><button type="button" class="opcao" data-letra="A"><span class="letra">A</span><span class="texto">Zero-shot (sin ejemplos)</span></button></li>
+          <li><button type="button" class="opcao" data-letra="B"><span class="letra">B</span><span class="texto">Cadena de pensamiento</span></button></li>
+          <li><button type="button" class="opcao" data-letra="C"><span class="letra">C</span><span class="texto">Prompt negativo</span></button></li>
+          <li><button type="button" class="opcao" data-letra="D"><span class="letra">D</span><span class="texto">Few-shot (pocos ejemplos)</span></button></li>
+        </ul>
+        <p class="veredito" hidden></p>
+        <details>
+          <summary>Ver respuesta y explicación</summary>
+          <div class="explica">
+            <p class="gabarito">Respuesta correcta: <b>D) Few-shot (pocos ejemplos)</b></p>
+            <p>Cada ejemplo con su respuesta es un “shot”. Tres ejemplos enseñan el formato y el criterio sin tocar el modelo, solo el texto del pedido. Por eso la técnica también se llama aprendizaje en contexto. Si hubiera un solo ejemplo, sería one-shot.</p>
+            <p class="sub">Por qué las otras están mal</p>
+            <ul class="porque">
+              <li><b>A</b><span>Es pedir la tarea directamente, sin mostrar ningún ejemplo.</span></li>
+              <li><b>B</b><span>Es pedir que el modelo razone paso a paso antes de dar la respuesta.</span></li>
+              <li><b>C</b><span>Es decir lo que el modelo no debe hacer o mostrar.</span></li>
+            </ul>
+            <p class="fonte">Fuente oficial: <a href="https://docs.aws.amazon.com/es_es/bedrock/latest/userguide/prompt-engineering-guidelines.html" rel="noopener">Directrices de ingeniería de peticiones</a></p>
+          </div>
+        </details>
+      </li>
+      <li class="questao" id="q11" data-certa="B">
+        <div class="cabeca"><span class="num">11</span><span class="de">de 15</span><span class="tema">Aplicaciones de los modelos fundacionales</span></div>
+        <p class="enunciado">Un equipo tiene resúmenes escritos por personas y quiere medir, de forma automática, cuánto se parecen a ellos los resúmenes del modelo. ¿Qué métrica está pensada para eso?</p>
+        <ul class="opcoes">
+          <li><button type="button" class="opcao" data-letra="A"><span class="letra">A</span><span class="texto">Latencia</span></button></li>
+          <li><button type="button" class="opcao" data-letra="B"><span class="letra">B</span><span class="texto">ROUGE</span></button></li>
+          <li><button type="button" class="opcao" data-letra="C"><span class="letra">C</span><span class="texto">Tasa de conversión</span></button></li>
+          <li><button type="button" class="opcao" data-letra="D"><span class="letra">D</span><span class="texto">Costo por usuario</span></button></li>
+        </ul>
+        <p class="veredito" hidden></p>
+        <details>
+          <summary>Ver respuesta y explicación</summary>
+          <div class="explica">
+            <p class="gabarito">Respuesta correcta: <b>B) ROUGE</b></p>
+            <p>ROUGE cuenta cuántas palabras o secuencias de palabras del resumen de referencia aparecen en el resumen del modelo. Tiene un límite: no entiende sinónimos. Para comparar por el sentido existe BERTScore. Y, para traducción, la métrica más citada es BLEU.</p>
+            <p class="sub">Por qué las otras están mal</p>
+            <ul class="porque">
+              <li><b>A</b><span>Mide cuánto tarda el modelo en responder, no si el resumen es bueno.</span></li>
+              <li><b>C</b><span>Es una métrica de negocio: cuántas personas compraron o se registraron.</span></li>
+              <li><b>D</b><span>También es una métrica de negocio. Muestra gasto, no calidad del texto.</span></li>
+            </ul>
+            <p class="fonte">Fuente oficial: <a href="https://docs.aws.amazon.com/es_es/sagemaker/latest/dg/clarify-foundation-model-evaluate-overview.html" rel="noopener">Evaluación de modelos fundacionales</a></p>
+          </div>
+        </details>
+      </li>
+      <li class="questao" id="q12" data-certa="C">
+        <div class="cabeca"><span class="num">12</span><span class="de">de 15</span><span class="tema">IA responsable</span></div>
+        <p class="enunciado">Un modelo que filtra currículums se entrenó con las contrataciones de los últimos diez años, casi todas de hombres. Ahora, da notas más bajas a mujeres con la misma experiencia. ¿Cuál es la causa más probable?</p>
+        <ul class="opcoes">
+          <li><button type="button" class="opcao" data-letra="A"><span class="letra">A</span><span class="texto">Temperatura demasiado alta en el modelo</span></button></li>
+          <li><button type="button" class="opcao" data-letra="B"><span class="letra">B</span><span class="texto">Falta de capacidad en los servidores</span></button></li>
+          <li><button type="button" class="opcao" data-letra="C"><span class="letra">C</span><span class="texto">Datos de entrenamiento desequilibrados</span></button></li>
+          <li><button type="button" class="opcao" data-letra="D"><span class="letra">D</span><span class="texto">Ventana de contexto demasiado pequeña</span></button></li>
+        </ul>
+        <p class="veredito" hidden></p>
+        <details>
+          <summary>Ver respuesta y explicación</summary>
+          <div class="explica">
+            <p class="gabarito">Respuesta correcta: <b>C) Datos de entrenamiento desequilibrados</b></p>
+            <p>El modelo aprendió del pasado y repitió el patrón que encontró: eso es sesgo. Quitar el campo “género” puede no alcanzar, porque otros datos dan pistas. El camino es equilibrar los datos, comparar los resultados por grupo y mantener a una persona en la decisión.</p>
+            <p class="sub">Por qué las otras están mal</p>
+            <ul class="porque">
+              <li><b>A</b><span>La temperatura cambia la variación de las respuestas generadas. No explicaría notas siempre más bajas para un grupo.</span></li>
+              <li><b>B</b><span>Haría el sistema lento, no injusto.</span></li>
+              <li><b>D</b><span>Limita cuánto texto lee el modelo de una vez. Afectaría igual a hombres y mujeres.</span></li>
+            </ul>
+            <p class="fonte">Fuente oficial: <a href="https://aws.amazon.com/es/ai/responsible-ai/" rel="noopener">IA responsable en AWS</a></p>
+          </div>
+        </details>
+      </li>
+      <li class="questao" id="q13" data-certa="C">
+        <div class="cabeca"><span class="num">13</span><span class="de">de 15</span><span class="tema">IA responsable</span></div>
+        <p class="enunciado">Seis meses después de publicar un modelo, nadie en la empresa recuerda para qué uso se aprobó ni con qué datos se evaluó. ¿Qué recurso sirve para registrar eso?</p>
+        <ul class="opcoes">
+          <li><button type="button" class="opcao" data-letra="A"><span class="letra">A</span><span class="texto">Amazon SageMaker JumpStart</span></button></li>
+          <li><button type="button" class="opcao" data-letra="B"><span class="letra">B</span><span class="texto">Amazon Bedrock Guardrails</span></button></li>
+          <li><button type="button" class="opcao" data-letra="C"><span class="letra">C</span><span class="texto">Amazon SageMaker Model Cards</span></button></li>
+          <li><button type="button" class="opcao" data-letra="D"><span class="letra">D</span><span class="texto">Amazon CloudWatch</span></button></li>
+        </ul>
+        <p class="veredito" hidden></p>
+        <details>
+          <summary>Ver respuesta y explicación</summary>
+          <div class="explica">
+            <p class="gabarito">Respuesta correcta: <b>C) Amazon SageMaker Model Cards</b></p>
+            <p>La tarjeta de modelo es la ficha del modelo: uso previsto, nivel de riesgo, datos y resultados del entrenamiento y la evaluación, y recomendaciones. Cada edición crea una versión nueva, así que el historial no se pierde. Es transparencia en la práctica, uno de los temas de IA responsable del examen.</p>
+            <p class="sub">Por qué las otras están mal</p>
+            <ul class="porque">
+              <li><b>A</b><span>Es un catálogo de modelos listos para empezar un proyecto.</span></li>
+              <li><b>B</b><span>Filtra preguntas y respuestas mientras el modelo está en uso. No documenta el modelo.</span></li>
+              <li><b>D</b><span>Sigue métricas y registros. No guarda la finalidad ni la aprobación.</span></li>
+            </ul>
+            <p class="fonte">Fuente oficial: <a href="https://docs.aws.amazon.com/es_es/sagemaker/latest/dg/model-cards.html" rel="noopener">Amazon SageMaker Model Cards</a></p>
+          </div>
+        </details>
+      </li>
+      <li class="questao" id="q14" data-certa="A">
+        <div class="cabeca"><span class="num">14</span><span class="de">de 15</span><span class="tema">Seguridad y gobernanza</span></div>
+        <p class="enunciado">Un banco tiene un asistente con IA generativa y no quiere que dé consejos de inversión, ni siquiera cuando el cliente insiste. ¿Qué hay que configurar?</p>
+        <ul class="opcoes">
+          <li><button type="button" class="opcao" data-letra="A"><span class="letra">A</span><span class="texto">Un tema denegado en Amazon Bedrock Guardrails</span></button></li>
+          <li><button type="button" class="opcao" data-letra="B"><span class="letra">B</span><span class="texto">Una política de contraseñas en AWS IAM</span></button></li>
+          <li><button type="button" class="opcao" data-letra="C"><span class="letra">C</span><span class="texto">Una clave de cifrado en AWS KMS</span></button></li>
+          <li><button type="button" class="opcao" data-letra="D"><span class="letra">D</span><span class="texto">Una regla de configuración en AWS Config</span></button></li>
+        </ul>
+        <p class="veredito" hidden></p>
+        <details>
+          <summary>Ver respuesta y explicación</summary>
+          <div class="explica">
+            <p class="gabarito">Respuesta correcta: <b>A) Un tema denegado en Amazon Bedrock Guardrails</b></p>
+            <p>En Guardrails, la empresa describe el tema prohibido en pocas palabras. El filtro examina la pregunta y la respuesta y, si aparece el tema, devuelve un mensaje fijo. Escribir “no hables de eso” solo en el prompt es más frágil, porque un cliente insistente puede esquivarlo.</p>
+            <p class="sub">Por qué las otras están mal</p>
+            <ul class="porque">
+              <li><b>B</b><span>Controla el acceso a la cuenta de AWS, no el tema de la conversación.</span></li>
+              <li><b>C</b><span>Protege los datos guardados. El asistente seguiría hablando de inversiones.</span></li>
+              <li><b>D</b><span>Comprueba si los recursos de la cuenta siguen un estándar. No lee las respuestas del modelo.</span></li>
+            </ul>
+            <p class="fonte">Fuente oficial: <a href="https://docs.aws.amazon.com/es_es/bedrock/latest/userguide/guardrails-denied-topics.html" rel="noopener">Temas denegados en Bedrock Guardrails</a></p>
+          </div>
+        </details>
+      </li>
+      <li class="questao" id="q15" data-certa="B">
+        <div class="cabeca"><span class="num">15</span><span class="de">de 15</span><span class="tema">Seguridad y gobernanza</span></div>
+        <p class="enunciado">Una auditoría quiere saber quién llamó a la API de Amazon Bedrock, qué día y cuál fue la operación. ¿Qué servicio tiene ese registro?</p>
+        <ul class="opcoes">
+          <li><button type="button" class="opcao" data-letra="A"><span class="letra">A</span><span class="texto">Amazon Macie</span></button></li>
+          <li><button type="button" class="opcao" data-letra="B"><span class="letra">B</span><span class="texto">AWS CloudTrail</span></button></li>
+          <li><button type="button" class="opcao" data-letra="C"><span class="letra">C</span><span class="texto">AWS Artifact</span></button></li>
+          <li><button type="button" class="opcao" data-letra="D"><span class="letra">D</span><span class="texto">Amazon Inspector</span></button></li>
+        </ul>
+        <p class="veredito" hidden></p>
+        <details>
+          <summary>Ver respuesta y explicación</summary>
+          <div class="explica">
+            <p class="gabarito">Respuesta correcta: <b>B) AWS CloudTrail</b></p>
+            <p>CloudTrail registra las llamadas a la API hechas en la cuenta: usuario, hora, dirección de origen y operación. Sirve para Bedrock igual que para los demás servicios. Para guardar también el texto de las preguntas y respuestas, hay que activar el registro de invocación de modelos, que es otra función.</p>
+            <p class="sub">Por qué las otras están mal</p>
+            <ul class="porque">
+              <li><b>A</b><span>Busca datos sensibles en buckets de Amazon S3.</span></li>
+              <li><b>C</b><span>Ofrece informes de cumplimiento de AWS, no el historial de tu cuenta.</span></li>
+              <li><b>D</b><span>Busca vulnerabilidades en instancias, contenedores y funciones.</span></li>
+            </ul>
+            <p class="fonte">Fuente oficial: <a href="https://docs.aws.amazon.com/es_es/bedrock/latest/userguide/logging-using-cloudtrail.html" rel="noopener">CloudTrail en Amazon Bedrock</a></p>
+          </div>
+        </details>
+      </li>
+    </ol>
+
+    <section class="placar" aria-live="polite">
+      <p class="total" id="total">0 de 15 respondidas</p>
+      <p id="nota" hidden></p>
+    </section>
+
+    <section class="prova">
+      <h2>El examen en resumen</h2>
+      <ul>
+        <li>65 preguntas en 90 minutos. Solo 50 cuentan para la nota.</li>
+        <li>Puntaje mínimo: 700, en una escala de 100 a 1000.</li>
+        <li>Precio: 100 USD, sin contar el tipo de cambio y otros cargos.</li>
+        <li>Se puede hacer en español de Latinoamérica o de España.</li>
+      </ul>
+    </section>
+
+    <section class="continua">
+      <h2>¿Quieres seguir practicando?</h2>
+      <p>Por ahora son estas 15 preguntas. Si mucha gente estudia por aquí, armo los simulacros completos. La guía de AWS muestra todo lo que puede entrar, dominio por dominio.</p>
+      <a class="botao" href="https://docs.aws.amazon.com/es_es/aws-certification/latest/ai-practitioner-01/ai-practitioner-01.html" rel="noopener">Ver la guía oficial de AWS</a>
+    </section>
+
+    <section class="outros">
+      <h2>Otros simulacros gratis</h2>
+      <ul>
+        <li><a href="/es/">ITIL® Foundation versión 5</a></li>
+        <li><a href="/es/aws-cloud-practitioner/">AWS Cloud Practitioner (CLF-C02)</a></li>
+        <li><a href="/es/sc-900/">SC-900: seguridad de Microsoft</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p>Material independiente, sin relación con Amazon Web Services. AWS y los nombres de los servicios son marcas de Amazon.com, Inc. o de sus filiales.</p>
+    <p>Preguntas originales, escritas con ayuda de IA a partir de la guía y la documentación oficiales. No son preguntas reales del examen.</p>
+    <p>Sin cookies y sin seguimiento.</p>
+  </footer>
+</div>
+<script type="application/json" id="textos">{"acertou": "¡Eso! Acertaste.", "errou": "Esta vez no. La correcta está marcada en verde.", "respondidas": "{X} de {T} respondidas", "placar": "Acertaste {X} de {T}", "acima": "Más del 70 %, una buena señal: el examen pide 700 puntos de 1000.", "abaixo": "Menos del 70 %. El examen pide 700 puntos de 1000. Vuelve a leer las explicaciones de las que fallaste."}</script>
+<script>
+(function () {
+  document.documentElement.classList.remove("sem-js");
+  var T = JSON.parse(document.getElementById("textos").textContent);
+  var questoes = Array.prototype.slice.call(document.querySelectorAll(".questao"));
+  var total = document.getElementById("total"), nota = document.getElementById("nota");
+  var respondidas = 0, acertos = 0;
+  var CIRCULO = '<svg class="circulo" viewBox="0 0 44 44" aria-hidden="true"><path d="M24 4c10 1 17 9 16 19-1 11-10 18-20 17C10 39 3 31 4 21 5 12 13 5 26 6"/></svg>';
+  Array.prototype.forEach.call(document.querySelectorAll(".letra"), function (l) { l.insertAdjacentHTML("beforeend", CIRCULO); });
+  function preencher(s, x) { return s.replace("{X}", x).replace("{T}", questoes.length); }
+  questoes.forEach(function (q) {
+    var opcoes = Array.prototype.slice.call(q.querySelectorAll(".opcao"));
+    opcoes.forEach(function (b) {
+      b.addEventListener("click", function () {
+        if (q.classList.contains("respondida")) return;
+        q.classList.add("respondida");
+        var certa = q.getAttribute("data-certa");
+        var ok = b.getAttribute("data-letra") === certa;
+        respondidas++; if (ok) acertos++;
+        opcoes.forEach(function (o) {
+          o.setAttribute("aria-disabled", "true");
+          if (o.getAttribute("data-letra") === certa) o.classList.add("certa");
+        });
+        if (!ok) b.classList.add("errada");
+        b.setAttribute("aria-pressed", "true");
+        var v = q.querySelector(".veredito");
+        v.textContent = ok ? T.acertou : T.errou;
+        v.className = "veredito " + (ok ? "ok" : "bad");
+        v.hidden = false;
+        q.querySelector("details").open = true;
+        if (respondidas === questoes.length) {
+          total.innerHTML = "<span>" + preencher(T.placar, acertos) + "</span>";
+          nota.textContent = acertos / questoes.length >= 0.70 ? T.acima : T.abaixo;
+          nota.hidden = false;
+        } else {
+          total.textContent = preencher(T.respondidas, respondidas);
+        }
+      });
+    });
+  });
+})();
+</script>
+</body>
+</html>
