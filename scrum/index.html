@@ -1,0 +1,596 @@
+<!doctype html>
+<html lang="pt-BR" class="sem-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simulado Scrum grátis: 15 questões comentadas</title>
+<meta name="description" content="15 questões grátis sobre Scrum, a partir do Guia do Scrum 2020, com a explicação de cada alternativa. Sem cadastro.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Simulado Scrum grátis: 15 questões comentadas">
+<meta property="og:description" content="15 questões grátis sobre Scrum, a partir do Guia do Scrum 2020, com a explicação de cada alternativa. Sem cadastro.">
+<meta property="og:locale" content="pt_BR">
+<link rel="canonical" href="https://simulado-explicado.github.io/scrum/">
+<link rel="alternate" hreflang="pt-BR" href="https://simulado-explicado.github.io/scrum/">
+<link rel="alternate" hreflang="es" href="https://simulado-explicado.github.io/es/scrum/">
+<link rel="alternate" hreflang="x-default" href="https://simulado-explicado.github.io/scrum/">
+<meta property="og:url" content="https://simulado-explicado.github.io/scrum/">
+<meta property="og:image" content="https://simulado-explicado.github.io/capa.png">
+<meta name="theme-color" content="#fbf8f1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23fbf8f1'/%3E%3Cpath d='M13 37c-2-9 3-19 12-24' fill='none' stroke='%23f5d547' stroke-width='11' stroke-linecap='round'/%3E%3Cpath d='M33 7c13 1 23 11 23 24 0 14-11 25-25 25C17 56 7 46 8 32 9 20 19 9 34 9' fill='none' stroke='%231f2a44' stroke-width='4.5' stroke-linecap='round'/%3E%3Cpath d='M20 33l9 9 17-20' fill='none' stroke='%231f2a44' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<style>
+:root {
+  --papel: #fbf8f1; --folha: #fffdf8; --tinta: #1f2a44; --tinta-2: #4b556e; --linha: #e4dccb;
+  --marca: #f5d547; --marca-2: rgba(245, 213, 71, .55); --margem: #eab0a8;
+  --verde: #2b7a4b; --verde-2: #eaf4ed; --vermelho: #b8372b; --vermelho-2: #fbecea;
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--papel); color: var(--tinta); font-family: var(--sans); font-size: 17px; line-height: 1.6; }
+a { color: var(--tinta); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.pagina { max-width: 700px; margin: 0 auto; padding: 18px 18px 56px; }
+
+.topo { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.nome { display: inline-flex; align-items: center; gap: 10px; color: var(--tinta); text-decoration: none; font-family: var(--serif); font-size: 20px; font-weight: 700; }
+.logo { width: 40px; height: 40px; flex: none; }
+.idioma { font-size: 15px; color: var(--tinta-2); }
+
+h1 { font-family: var(--serif); font-size: clamp(30px, 6.2vw, 44px); line-height: 1.12; font-weight: 700; letter-spacing: -.01em; margin: 36px 0 16px; text-wrap: balance; }
+.grifo { background: linear-gradient(100deg, transparent 0 1%, var(--marca-2) 2% 97%, transparent 99%); padding: 0 .12em; margin: 0 -.12em; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.chamada { margin: 0 0 6px; font-size: 19px; color: var(--tinta-2); max-width: 58ch; }
+.detalhes { margin: 0; font-size: 15px; color: var(--tinta-2); }
+
+.bilhete { position: relative; margin: 34px 4px 40px; padding: 22px 22px 18px; background: #fff; border: 1px solid var(--linha); transform: rotate(-.7deg); box-shadow: 0 10px 22px -16px rgba(31, 42, 68, .45); }
+.bilhete::before { content: ""; position: absolute; top: -11px; left: 50%; width: 92px; height: 22px; margin-left: -46px; background: rgba(245, 213, 71, .6); transform: rotate(2deg); }
+.bilhete p { margin: 0 0 8px; font-family: var(--serif); font-size: 18px; line-height: 1.55; }
+.bilhete p:last-child { margin: 0; }
+
+.questoes { list-style: none; margin: 0; padding: 0; }
+.questao { padding: 30px 0 28px; border-top: 1px dashed var(--linha); scroll-margin-top: 12px; }
+.questao:first-child { border-top: 0; padding-top: 8px; }
+.cabeca { display: flex; align-items: baseline; gap: 10px; margin-bottom: 8px; }
+.num { font-family: var(--serif); font-size: 34px; font-weight: 700; line-height: 1; }
+.de { font-size: 14px; color: var(--tinta-2); }
+.tema { font-family: var(--serif); font-style: italic; font-size: 15px; color: var(--tinta-2); margin-left: auto; text-align: right; }
+.enunciado { margin: 0 0 16px; font-size: 18.5px; font-weight: 500; }
+
+.opcoes { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+.opcao { width: 100%; display: grid; grid-template-columns: 40px 1fr; gap: 8px; align-items: start; text-align: left; font: inherit; font-size: 17px; color: var(--tinta); background: transparent; border: 0; border-radius: 6px; padding: 8px 8px 8px 4px; cursor: pointer; }
+.opcao:hover:not([aria-disabled]) { background: rgba(245, 213, 71, .22); }
+.sem-js .opcao, .opcao[aria-disabled] { cursor: default; }
+.opcao .texto { padding-top: 5px; }
+.letra { position: relative; width: 36px; height: 36px; display: grid; place-items: center; font-family: var(--serif); font-size: 19px; font-weight: 700; color: var(--tinta-2); }
+.circulo { position: absolute; inset: -3px; width: 42px; height: 42px; overflow: visible; }
+.circulo path { fill: none; stroke: var(--linha); stroke-width: 2.2; stroke-linecap: round; }
+.opcao.certa .letra, .opcao.errada .letra { color: var(--tinta); }
+.opcao.certa .circulo path { stroke: var(--verde); stroke-width: 3; stroke-dasharray: 130; stroke-dashoffset: 130; animation: risca .5s ease-out forwards; }
+.opcao.errada .circulo path { stroke: var(--vermelho); stroke-width: 3; stroke-dasharray: 130; stroke-dashoffset: 130; animation: risca .5s ease-out forwards; }
+.opcao.certa .texto { font-weight: 600; }
+.opcao.errada .texto { color: var(--tinta-2); text-decoration: line-through; text-decoration-color: var(--vermelho); text-decoration-thickness: 1.5px; }
+@keyframes risca { to { stroke-dashoffset: 0; } }
+@media (prefers-reduced-motion: reduce) { .opcao .circulo path { animation: none !important; stroke-dashoffset: 0 !important; } }
+:focus-visible { outline: 2px solid var(--tinta); outline-offset: 2px; }
+
+.veredito { margin: 12px 0 0; font-family: var(--serif); font-style: italic; font-size: 18px; }
+.veredito.ok { color: var(--verde); }
+.veredito.bad { color: var(--vermelho); }
+details { margin-top: 12px; }
+summary { cursor: pointer; display: inline-block; font-weight: 600; color: var(--tinta); text-decoration: underline; text-decoration-color: var(--marca); text-decoration-thickness: 3px; text-underline-offset: 4px; }
+.explica { margin-top: 14px; padding: 4px 0 4px 18px; border-left: 3px solid var(--marca); display: grid; gap: 10px; }
+.explica p { margin: 0; }
+.gabarito b { color: var(--verde); }
+.sub { font-family: var(--serif); font-style: italic; font-weight: 700; }
+.porque { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; font-size: 15.5px; color: var(--tinta-2); }
+.porque li { display: grid; grid-template-columns: 22px 1fr; gap: 6px; }
+.porque b { font-family: var(--serif); color: var(--tinta); }
+
+.placar { margin: 18px 0 40px; padding-top: 22px; border-top: 1px dashed var(--linha); }
+.placar .total { margin: 0; color: var(--tinta); font-family: var(--serif); font-size: 28px; font-weight: 700; }
+.placar .total span { background: linear-gradient(transparent 62%, var(--marca-2) 62% 92%, transparent 92%); }
+.placar p { margin: 4px 0 0; color: var(--tinta-2); }
+
+.continua { background: #fff; border: 1px solid var(--linha); border-radius: 4px; padding: 26px 24px; box-shadow: 0 10px 22px -18px rgba(31, 42, 68, .5); }
+.continua h2 { margin: 0 0 8px; font-family: var(--serif); font-size: 26px; line-height: 1.2; }
+.continua p { margin: 0 0 18px; }
+.botao { display: inline-block; text-decoration: none; font-weight: 700; color: var(--tinta); background: var(--marca); border: 2px solid var(--tinta); border-radius: 6px; padding: 11px 18px; }
+.botao:hover { background: #f8de6a; }
+
+.rodape { margin-top: 40px; font-size: 13.5px; color: var(--tinta-2); display: grid; gap: 4px; }
+.rodape p { margin: 0; }
+
+@media (min-width: 720px) {
+  .questoes { border-left: 2px solid var(--margem); padding-left: 26px; margin-left: -28px; }
+}
+.outros { margin-top: 36px; }
+.outros h2 { margin: 0 0 8px; font-family: var(--serif); font-size: 22px; line-height: 1.25; }
+.outros ul { margin: 0; padding-left: 20px; }
+.outros li { margin: 4px 0; }
+.fonte { font-size: 15px; color: var(--tinta-2); }
+.prova { margin: 0 0 28px; }
+.prova h2, .outros h2 { margin: 0 0 8px; font-family: var(--serif); font-size: 22px; line-height: 1.25; }
+.prova ul, .outros ul { margin: 0; padding-left: 20px; }
+.prova li, .outros li { margin: 4px 0; }
+.outros { margin-top: 36px; }
+</style>
+</head>
+<body>
+<div class="pagina">
+  <header class="topo">
+    <a class="nome" href="/"><svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><path d="M13 37c-2-9 3-19 12-24" fill="none" stroke="#f5d547" stroke-width="11" stroke-linecap="round" opacity=".9"/><path d="M33 7c13 1 23 11 23 24 0 14-11 25-25 25C17 56 7 46 8 32 9 20 19 9 34 9" fill="none" stroke="#1f2a44" stroke-width="3.6" stroke-linecap="round"/><path d="M20 33l9 9 17-20" fill="none" stroke="#1f2a44" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>Simulado Explicado</a>
+    <a class="idioma" href="/es/scrum/" hreflang="es" lang="es">Español</a>
+  </header>
+
+  <main>
+    <h1>15 questões comentadas sobre <span class="grifo">Scrum</span></h1>
+    <p class="chamada">Escolha uma alternativa. Na hora, você vê se acertou e por que cada uma das outras está errada.</p>
+    <p class="detalhes">Grátis e sem cadastro. Leva uns 20 minutos. Atualizado em dezembro de 2026.</p>
+
+    <aside class="bilhete">
+      <p>Oi! Eu trabalho com service desk e montei estas questões a partir do Guia do Scrum de 2020, que é a versão atual. São 3 de teoria e valores, 4 sobre o Scrum Team, 4 sobre os eventos e 4 sobre os artefatos.</p>
+      <p>Uma dica: responda pelo que está no Guia, não pelo que a sua empresa faz. Muita questão de Scrum mora nessa diferença.</p>
+    </aside>
+
+    <ol class="questoes">
+      <li class="questao" id="q1" data-certa="C">
+        <div class="cabeca"><span class="num">1</span><span class="de">de 15</span><span class="tema">Teoria e valores</span></div>
+        <p class="enunciado">Um time só mostra o progresso real ao gerente. Para os clientes, diz que está tudo bem. Três meses depois, uma decisão cara é tomada com base numa informação errada. Qual pilar do Scrum falhou primeiro?</p>
+        <ul class="opcoes">
+          <li><button type="button" class="opcao" data-letra="A"><span class="letra">A</span><span class="texto">Inspeção</span></button></li>
+          <li><button type="button" class="opcao" data-letra="B"><span class="letra">B</span><span class="texto">Adaptação</span></button></li>
+          <li><button type="button" class="opcao" data-letra="C"><span class="letra">C</span><span class="texto">Transparência</span></button></li>
+          <li><button type="button" class="opcao" data-letra="D"><span class="letra">D</span><span class="texto">Velocidade</span></button></li>
+        </ul>
+        <p class="veredito" hidden></p>
+        <details>
+          <summary>Ver resposta e explicação</summary>
+          <div class="explica">
+            <p class="gabarito">Resposta certa: <b>C) Transparência</b></p>
+            <p>Os três pilares funcionam em cadeia. A transparência permite a inspeção, e a inspeção permite a adaptação. Quando o trabalho não está visível para quem faz e para quem recebe, as decisões ficam piores e o risco aumenta.</p>
+            <p class="sub">Por que as outras estão erradas</p>
+            <ul class="porque">
+              <li><b>A</b><span>Também ficou prejudicada, mas como consequência: não dá para inspecionar bem o que está escondido.</span></li>
+              <li><b>B</b><span>É ajustar o rumo depois de inspecionar. O problema começou antes disso.</span></li>
+              <li><b>D</b><span>Não é um pilar do Scrum. O Guia nem usa essa medida.</span></li>
+            </ul>
+            <p class="fonte">Fonte oficial: <a href="https://scrumguides.org/docs/scrumguide/v2020/2020-Scrum-Guide-PortugueseBR-3.0.pdf" rel="noopener">Guia do Scrum 2020, Teoria do Scrum</a></p>
+          </div>
+        </details>
+      </li>
+      <li class="questao" id="q2" data-certa="A">
+        <div class="cabeca"><span class="num">2</span><span class="de">de 15</span><span class="tema">Teoria e valores</span></div>
+        <p class="enunciado">Uma empresa adotou a Daily Scrum e o quadro de tarefas, mas não tem Product Owner nem faz Retrospectiva. Ela diz que usa Scrum. O que o Guia do Scrum diz sobre isso?</p>
+        <ul class="opcoes">
+          <li><button type="button" class="opcao" data-letra="A"><span class="letra">A</span><span class="texto">É possível usar só partes, mas o resultado não é Scrum</span></button></li>
+          <li><button type="button" class="opcao" data-letra="B"><span class="letra">B</span><span class="texto">É Scrum, desde que o time faça a reunião todos os dias</span></button></li>
+          <li><button type="button" class="opcao" data-letra="C"><span class="letra">C</span><span class="texto">É Scrum, porque cada empresa pode tirar o que não precisa</span></button></li>
+          <li><button type="button" class="opcao" data-letra="D"><span class="letra">D</span><span class="texto">É proibido, e a empresa precisa de uma licença para continuar</span></button></li>
+        </ul>
+        <p class="veredito" hidden></p>
+        <details>
+          <summary>Ver resposta e explicação</summary>
+          <div class="explica">
+            <p class="gabarito">Resposta certa: <b>A) É possível usar só partes, mas o resultado não é Scrum</b></p>
+            <p>O Scrum é propositalmente enxuto, e cada parte cobre um problema. Tirar uma delas esconde o problema em vez de resolver. Já o jeito de estimar, desenhar o quadro ou escrever os itens é livre: o Guia não impõe nenhuma técnica.</p>
+            <p class="sub">Por que as outras estão erradas</p>
+            <ul class="porque">
+              <li><b>B</b><span>A Daily é um dos eventos. Sozinha, não faz o conjunto.</span></li>
+              <li><b>C</b><span>O Guia é claro: o Scrum existe só na totalidade. O que varia são as práticas usadas dentro dele.</span></li>
+              <li><b>D</b><span>O Guia é gratuito, com licença aberta. Não existe essa exigência.</span></li>
+            </ul>
+            <p class="fonte">Fonte oficial: <a href="https://scrumguides.org/docs/scrumguide/v2020/2020-Scrum-Guide-PortugueseBR-3.0.pdf" rel="noopener">Guia do Scrum 2020, Nota final</a></p>
+          </div>
+        </details>
+      </li>
+      <li class="questao" id="q3" data-certa="D">
+        <div class="cabeca"><span class="num">3</span><span class="de">de 15</span><span class="tema">Teoria e valores</span></div>
+        <p class="enunciado">No meio da Sprint, uma pessoa do time avisa que a solução escolhida está errada, mesmo sabendo que a notícia vai incomodar. Qual valor do Scrum aparece mais nessa atitude?</p>
+        <ul class="opcoes">
+          <li><button type="button" class="opcao" data-letra="A"><span class="letra">A</span><span class="texto">Foco</span></button></li>
+          <li><button type="button" class="opcao" data-letra="B"><span class="letra">B</span><span class="texto">Agilidade</span></button></li>
+          <li><button type="button" class="opcao" data-letra="C"><span class="letra">C</span><span class="texto">Obediência</span></button></li>
+          <li><button type="button" class="opcao" data-letra="D"><span class="letra">D</span><span class="texto">Coragem</span></button></li>
+        </ul>
+        <p class="veredito" hidden></p>
+        <details>
+          <summary>Ver resposta e explicação</summary>
+          <div class="explica">
+            <p class="gabarito">Resposta certa: <b>D) Coragem</b></p>
+            <p>Os cinco valores são compromisso, foco, abertura, respeito e coragem. Coragem, no Guia, é fazer a coisa certa e trabalhar em problemas difíceis. A abertura também ajuda aqui, porque o time precisa aceitar falar dos desafios.</p>
+            <p class="sub">Por que as outras estão erradas</p>
+            <ul class="porque">
+              <li><b>A</b><span>É concentrar-se no trabalho da Sprint para avançar o máximo possível.</span></li>
+              <li><b>B</b><span>Não está entre os cinco valores do Scrum.</span></li>
+              <li><b>C</b><span>Também não é um valor do Scrum. O time é autogerenciável.</span></li>
+            </ul>
+            <p class="fonte">Fonte oficial: <a href="https://scrumguides.org/docs/scrumguide/v2020/2020-Scrum-Guide-PortugueseBR-3.0.pdf" rel="noopener">Guia do Scrum 2020, Valores do Scrum</a></p>
+          </div>
+        </details>
+      </li>
+      <li class="questao" id="q4" data-certa="B">
+        <div class="cabeca"><span class="num">4</span><span class="de">de 15</span><span class="tema">Scrum Team</span></div>
+        <p class="enunciado">Três diretores querem decidir juntos a ordem do Product Backlog, e cada semana um muda as prioridades. O que o Guia do Scrum recomenda?</p>
+        <ul class="opcoes">
+          <li><button type="button" class="opcao" data-letra="A"><span class="letra">A</span><span class="texto">Um comitê de Product Owners, com votação a cada semana</span></button></li>
+          <li><button type="button" class="opcao" data-letra="B"><span class="letra">B</span><span class="texto">Uma única pessoa como Product Owner, com as decisões respeitadas</span></button></li>
+          <li><button type="button" class="opcao" data-letra="C"><span class="letra">C</span><span class="texto">O Scrum Master, que define a ordem quando há conflito</span></button></li>
+          <li><button type="button" class="opcao" data-letra="D"><span class="letra">D</span><span class="texto">Os Developers, que escolhem a cada Sprint o que preferem fazer</span></button></li>
+        </ul>
+        <p class="veredito" hidden></p>
+        <details>
+          <summary>Ver resposta e explicação</summary>
+          <div class="explica">
+            <p class="gabarito">Resposta certa: <b>B) Uma única pessoa como Product Owner, com as decisões respeitadas</b></p>
+            <p>O Product Owner pode ouvir os três diretores e representar o que cada um precisa. Quem quiser mudar a ordem tenta convencê-lo. Ele também pode delegar tarefas, como escrever os itens, mas continua respondendo pelo resultado.</p>
+            <p class="sub">Por que as outras estão erradas</p>
+            <ul class="porque">
+              <li><b>A</b><span>O Guia diz que o Product Owner é uma pessoa, não um comitê.</span></li>
+              <li><b>C</b><span>O Scrum Master ajuda o Product Owner com técnicas, mas não ordena o backlog no lugar dele.</span></li>
+              <li><b>D</b><span>Eles decidem quanto cabe na Sprint e como fazer. A ordem do backlog é do Product Owner.</span></li>
+            </ul>
+            <p class="fonte">Fonte oficial: <a href="https://scrumguides.org/docs/scrumguide/v2020/2020-Scrum-Guide-PortugueseBR-3.0.pdf" rel="noopener">Guia do Scrum 2020, Product Owner</a></p>
+          </div>
+        </details>
+      </li>
+      <li class="questao" id="q5" data-certa="A">
+        <div class="cabeca"><span class="num">5</span><span class="de">de 15</span><span class="tema">Scrum Team</span></div>
+        <p class="enunciado">O time espera há dias a liberação de um acesso que depende de outra área. Qual é a atitude esperada do Scrum Master?</p>
+        <ul class="opcoes">
+          <li><button type="button" class="opcao" data-letra="A"><span class="letra">A</span><span class="texto">Procurar que o impedimento seja removido</span></button></li>
+          <li><button type="button" class="opcao" data-letra="B"><span class="letra">B</span><span class="texto">Anotar o atraso e apresentar na Sprint Review</span></button></li>
+          <li><button type="button" class="opcao" data-letra="C"><span class="letra">C</span><span class="texto">Trocar as pessoas do time que estão paradas</span></button></li>
+          <li><button type="button" class="opcao" data-letra="D"><span class="letra">D</span><span class="texto">Fazer ele mesmo as tarefas que estão atrasadas</span></button></li>
+        </ul>
+        <p class="veredito" hidden></p>
+        <details>
+          <summary>Ver resposta e explicação</summary>
+          <div class="explica">
+            <p class="gabarito">Resposta certa: <b>A) Procurar que o impedimento seja removido</b></p>
+            <p>O Scrum Master responde pela eficácia do Scrum Team, e uma parte disso é fazer com que os impedimentos sumam. Isso não quer dizer resolver tudo sozinho: muitas vezes é colocar as pessoas certas para conversar, ou ensinar o time a resolver.</p>
+            <p class="sub">Por que as outras estão erradas</p>
+            <ul class="porque">
+              <li><b>B</b><span>Esperar até o fim da Sprint deixaria o time parado.</span></li>
+              <li><b>C</b><span>O problema não está nas pessoas, e sim no acesso.</span></li>
+              <li><b>D</b><span>O papel dele é ajudar o time a ser eficaz. O trabalho da Sprint é dos Developers.</span></li>
+            </ul>
+            <p class="fonte">Fonte oficial: <a href="https://scrumguides.org/docs/scrumguide/v2020/2020-Scrum-Guide-PortugueseBR-3.0.pdf" rel="noopener">Guia do Scrum 2020, Scrum Master</a></p>
+          </div>
+        </details>
+      </li>
+      <li class="questao" id="q6" data-certa="B">
+        <div class="cabeca"><span class="num">6</span><span class="de">de 15</span><span class="tema">Scrum Team</span></div>
+        <p class="enunciado">Durante a Sprint Planning, quem decide quantos itens do Product Backlog entram na Sprint?</p>
+        <ul class="opcoes">
+          <li><button type="button" class="opcao" data-letra="A"><span class="letra">A</span><span class="texto">O Product Owner, porque ele define as prioridades</span></button></li>
+          <li><button type="button" class="opcao" data-letra="B"><span class="letra">B</span><span class="texto">Os Developers, conversando com o Product Owner</span></button></li>
+          <li><button type="button" class="opcao" data-letra="C"><span class="letra">C</span><span class="texto">O Scrum Master, com base na Sprint anterior</span></button></li>
+          <li><button type="button" class="opcao" data-letra="D"><span class="letra">D</span><span class="texto">O gerente da área, para garantir a produtividade</span></button></li>
+        </ul>
+        <p class="veredito" hidden></p>
+        <details>
+          <summary>Ver resposta e explicação</summary>
+          <div class="explica">
+            <p class="gabarito">Resposta certa: <b>B) Os Developers, conversando com o Product Owner</b></p>
+            <p>Ninguém de fora empurra trabalho para dentro da Sprint. O Product Owner diz o que tem mais valor, e os Developers escolhem quanto cabe. Conhecer o desempenho passado, a capacidade da Sprint e a Definição de Pronto deixa essa previsão mais confiável.</p>
+            <p class="sub">Por que as outras estão erradas</p>
+            <ul class="porque">
+              <li><b>A</b><span>Ele define a ordem dos itens. Quem sabe quanto consegue fazer é quem vai fazer.</span></li>
+              <li><b>C</b><span>Ele cuida para que o evento funcione. Não escolhe a quantidade de trabalho.</span></li>
+              <li><b>D</b><span>O Scrum Team é autogerenciável: decide internamente quem faz o quê, quando e como.</span></li>
+            </ul>
+            <p class="fonte">Fonte oficial: <a href="https://scrumguides.org/docs/scrumguide/v2020/2020-Scrum-Guide-PortugueseBR-3.0.pdf" rel="noopener">Guia do Scrum 2020, Sprint Planning</a></p>
+          </div>
+        </details>
+      </li>
+      <li class="questao" id="q7" data-certa="D">
+        <div class="cabeca"><span class="num">7</span><span class="de">de 15</span><span class="tema">Scrum Team</span></div>
+        <p class="enunciado">Um Scrum Team cresceu para 19 pessoas, e a comunicação ficou difícil. O que o Guia do Scrum sugere?</p>
+        <ul class="opcoes">
+          <li><button type="button" class="opcao" data-letra="A"><span class="letra">A</span><span class="texto">Manter um time só, com um subtime de testes e outro de design</span></button></li>
+          <li><button type="button" class="opcao" data-letra="B"><span class="letra">B</span><span class="texto">Dividir em times, cada um com um Product Backlog</span></button></li>
+          <li><button type="button" class="opcao" data-letra="C"><span class="letra">C</span><span class="texto">Aumentar a Daily Scrum para uma hora, para todos falarem</span></button></li>
+          <li><button type="button" class="opcao" data-letra="D"><span class="letra">D</span><span class="texto">Dividir em times coesos, com o mesmo Product Owner</span></button></li>
+        </ul>
+        <p class="veredito" hidden></p>
+        <details>
+          <summary>Ver resposta e explicação</summary>
+          <div class="explica">
+            <p class="gabarito">Resposta certa: <b>D) Dividir em times coesos, com o mesmo Product Owner</b></p>
+            <p>O tamanho típico é de 10 pessoas ou menos, porque times menores se comunicam melhor. Quando vários times trabalham no mesmo produto, eles compartilham a Meta do Produto, o Product Backlog e o Product Owner, e seguem a mesma Definição de Pronto.</p>
+            <p class="sub">Por que as outras estão erradas</p>
+            <ul class="porque">
+              <li><b>A</b><span>No Scrum Team não há subtimes nem hierarquias.</span></li>
+              <li><b>B</b><span>No mesmo produto, os times compartilham um único Product Backlog.</span></li>
+              <li><b>C</b><span>A Daily continua com 15 minutos, em qualquer tamanho de time.</span></li>
+            </ul>
+            <p class="fonte">Fonte oficial: <a href="https://scrumguides.org/docs/scrumguide/v2020/2020-Scrum-Guide-PortugueseBR-3.0.pdf" rel="noopener">Guia do Scrum 2020, Scrum Team</a></p>
+          </div>
+        </details>
+      </li>
+      <li class="questao" id="q8" data-certa="C">
+        <div class="cabeca"><span class="num">8</span><span class="de">de 15</span><span class="tema">Eventos</span></div>
+        <p class="enunciado">Na segunda semana da Sprint, a empresa desiste do produto para o qual a Meta da Sprint foi criada. Quem pode cancelar a Sprint?</p>
+        <ul class="opcoes">
+          <li><button type="button" class="opcao" data-letra="A"><span class="letra">A</span><span class="texto">Só o Scrum Master</span></button></li>
+          <li><button type="button" class="opcao" data-letra="B"><span class="letra">B</span><span class="texto">Os Developers, por maioria</span></button></li>
+          <li><button type="button" class="opcao" data-letra="C"><span class="letra">C</span><span class="texto">Só o Product Owner</span></button></li>
+          <li><button type="button" class="opcao" data-letra="D"><span class="letra">D</span><span class="texto">Ninguém, porque a Sprint tem duração fixa</span></button></li>
+        </ul>
+        <p class="veredito" hidden></p>
+        <details>
+          <summary>Ver resposta e explicação</summary>
+          <div class="explica">
+            <p class="gabarito">Resposta certa: <b>C) Só o Product Owner</b></p>
+            <p>Uma Sprint pode ser cancelada se a Meta da Sprint ficar obsoleta, e só o Product Owner tem autoridade para isso. Atraso ou tarefa difícil não são motivo: nesses casos, o time renegocia o escopo com o Product Owner e mantém a meta.</p>
+            <p class="sub">Por que as outras estão erradas</p>
+            <ul class="porque">
+              <li><b>A</b><span>Ele pode ajudar na conversa, mas não tem essa autoridade.</span></li>
+              <li><b>B</b><span>Eles podem alertar que a meta perdeu o sentido. A decisão não é por votação.</span></li>
+              <li><b>D</b><span>A duração é fixa, mas existe essa exceção.</span></li>
+            </ul>
+            <p class="fonte">Fonte oficial: <a href="https://scrumguides.org/docs/scrumguide/v2020/2020-Scrum-Guide-PortugueseBR-3.0.pdf" rel="noopener">Guia do Scrum 2020, A Sprint</a></p>
+          </div>
+        </details>
+      </li>
+      <li class="questao" id="q9" data-certa="D">
+        <div class="cabeca"><span class="num">9</span><span class="de">de 15</span><span class="tema">Eventos</span></div>
+        <p class="enunciado">Na Daily Scrum, cada pessoa conta ao gerente o que fez ontem, e o encontro dura 40 minutos. Qual mudança deixa o evento mais perto do Guia do Scrum?</p>
+        <ul class="opcoes">
+          <li><button type="button" class="opcao" data-letra="A"><span class="letra">A</span><span class="texto">Até 15 minutos, com o Scrum Master cobrando as tarefas de cada um</span></button></li>
+          <li><button type="button" class="opcao" data-letra="B"><span class="letra">B</span><span class="texto">Uma vez por semana, com mais tempo para discutir a fundo cada problema</span></button></li>
+          <li><button type="button" class="opcao" data-letra="C"><span class="letra">C</span><span class="texto">Todos os dias, por e-mail, para não interromper o trabalho</span></button></li>
+          <li><button type="button" class="opcao" data-letra="D"><span class="letra">D</span><span class="texto">Até 15 minutos, com os Developers planejando rumo à Meta da Sprint</span></button></li>
+        </ul>
+        <p class="veredito" hidden></p>
+        <details>
+          <summary>Ver resposta e explicação</summary>
+          <div class="explica">
+            <p class="gabarito">Resposta certa: <b>D) Até 15 minutos, com os Developers planejando rumo à Meta da Sprint</b></p>
+            <p>A Daily serve para inspecionar o progresso rumo à Meta da Sprint e ajustar o plano do dia seguinte. As três perguntas clássicas saíram da versão de 2020: os Developers escolhem o formato. Discussões longas podem acontecer depois, com quem precisa.</p>
+            <p class="sub">Por que as outras estão erradas</p>
+            <ul class="porque">
+              <li><b>A</b><span>O evento é dos Developers. Não é prestação de contas a ninguém.</span></li>
+              <li><b>B</b><span>Ela acontece todo dia útil da Sprint, no mesmo lugar e horário, para simplificar.</span></li>
+              <li><b>C</b><span>Um relatório não substitui a conversa em que o plano do dia é ajustado.</span></li>
+            </ul>
+            <p class="fonte">Fonte oficial: <a href="https://scrumguides.org/docs/scrumguide/v2020/2020-Scrum-Guide-PortugueseBR-3.0.pdf" rel="noopener">Guia do Scrum 2020, Daily Scrum</a></p>
+          </div>
+        </details>
+      </li>
+      <li class="questao" id="q10" data-certa="A">
+        <div class="cabeca"><span class="num">10</span><span class="de">de 15</span><span class="tema">Eventos</span></div>
+        <p class="enunciado">Na Sprint Review, o time mostra slides por uma hora, os clientes batem palmas e todos vão embora. O que está faltando?</p>
+        <ul class="opcoes">
+          <li><button type="button" class="opcao" data-letra="A"><span class="letra">A</span><span class="texto">Conversar sobre o resultado e decidir o que adaptar</span></button></li>
+          <li><button type="button" class="opcao" data-letra="B"><span class="letra">B</span><span class="texto">Pedir a aprovação formal dos clientes por escrito</span></button></li>
+          <li><button type="button" class="opcao" data-letra="C"><span class="letra">C</span><span class="texto">Avaliar o desempenho de cada pessoa do time</span></button></li>
+          <li><button type="button" class="opcao" data-letra="D"><span class="letra">D</span><span class="texto">Escolher as melhorias no jeito de o time trabalhar junto</span></button></li>
+        </ul>
+        <p class="veredito" hidden></p>
+        <details>
+          <summary>Ver resposta e explicação</summary>
+          <div class="explica">
+            <p class="gabarito">Resposta certa: <b>A) Conversar sobre o resultado e decidir o que adaptar</b></p>
+            <p>A Review é uma sessão de trabalho, não uma apresentação. O Scrum Team e os principais interessados olham o que foi feito e o que mudou no mercado, e combinam o que fazer em seguida. O Product Backlog pode ser ajustado ali mesmo.</p>
+            <p class="sub">Por que as outras estão erradas</p>
+            <ul class="porque">
+              <li><b>B</b><span>O Guia não fala em aprovação formal. A Review não é uma barreira para entregar valor.</span></li>
+              <li><b>C</b><span>O evento inspeciona o resultado da Sprint, não as pessoas.</span></li>
+              <li><b>D</b><span>Isso é assunto da Sprint Retrospective, que vem depois.</span></li>
+            </ul>
+            <p class="fonte">Fonte oficial: <a href="https://scrumguides.org/docs/scrumguide/v2020/2020-Scrum-Guide-PortugueseBR-3.0.pdf" rel="noopener">Guia do Scrum 2020, Sprint Review</a></p>
+          </div>
+        </details>
+      </li>
+      <li class="questao" id="q11" data-certa="C">
+        <div class="cabeca"><span class="num">11</span><span class="de">de 15</span><span class="tema">Eventos</span></div>
+        <p class="enunciado">Em uma Sprint de um mês, qual é o tempo máximo da Sprint Retrospective?</p>
+        <ul class="opcoes">
+          <li><button type="button" class="opcao" data-letra="A"><span class="letra">A</span><span class="texto">Quatro horas</span></button></li>
+          <li><button type="button" class="opcao" data-letra="B"><span class="letra">B</span><span class="texto">Oito horas</span></button></li>
+          <li><button type="button" class="opcao" data-letra="C"><span class="letra">C</span><span class="texto">Três horas</span></button></li>
+          <li><button type="button" class="opcao" data-letra="D"><span class="letra">D</span><span class="texto">Quinze minutos</span></button></li>
+        </ul>
+        <p class="veredito" hidden></p>
+        <details>
+          <summary>Ver resposta e explicação</summary>
+          <div class="explica">
+            <p class="gabarito">Resposta certa: <b>C) Três horas</b></p>
+            <p>Vale decorar a sequência para uma Sprint de um mês: Planning até 8 horas, Review até 4, Retrospective até 3 e Daily sempre 15 minutos. Em Sprints mais curtas, os três primeiros costumam ser mais curtos também. A Daily não muda.</p>
+            <p class="sub">Por que as outras estão erradas</p>
+            <ul class="porque">
+              <li><b>A</b><span>É o máximo da Sprint Review.</span></li>
+              <li><b>B</b><span>É o máximo da Sprint Planning.</span></li>
+              <li><b>D</b><span>É a duração da Daily Scrum.</span></li>
+            </ul>
+            <p class="fonte">Fonte oficial: <a href="https://scrumguides.org/docs/scrumguide/v2020/2020-Scrum-Guide-PortugueseBR-3.0.pdf" rel="noopener">Guia do Scrum 2020, Sprint Retrospective</a></p>
+          </div>
+        </details>
+      </li>
+      <li class="questao" id="q12" data-certa="B">
+        <div class="cabeca"><span class="num">12</span><span class="de">de 15</span><span class="tema">Artefatos</span></div>
+        <p class="enunciado">No último dia da Sprint, uma função está programada, mas não passou pelos testes que a Definição de Pronto exige. O que fazer com ela?</p>
+        <ul class="opcoes">
+          <li><button type="button" class="opcao" data-letra="A"><span class="letra">A</span><span class="texto">Apresentar na Review, avisando que faltam os testes</span></button></li>
+          <li><button type="button" class="opcao" data-letra="B"><span class="letra">B</span><span class="texto">Devolver ao Product Backlog, sem apresentar na Review</span></button></li>
+          <li><button type="button" class="opcao" data-letra="C"><span class="letra">C</span><span class="texto">Esticar a Sprint por dois dias para terminar os testes</span></button></li>
+          <li><button type="button" class="opcao" data-letra="D"><span class="letra">D</span><span class="texto">Tirar os testes da Definição de Pronto só desta vez</span></button></li>
+        </ul>
+        <p class="veredito" hidden></p>
+        <details>
+          <summary>Ver resposta e explicação</summary>
+          <div class="explica">
+            <p class="gabarito">Resposta certa: <b>B) Devolver ao Product Backlog, sem apresentar na Review</b></p>
+            <p>A Definição de Pronto diz quando o trabalho faz parte de um Incremento. Enquanto não atende, não é Incremento, mesmo que pareça quase pronto. O item volta ao Product Backlog, e o Product Owner decide quando retomar.</p>
+            <p class="sub">Por que as outras estão erradas</p>
+            <ul class="porque">
+              <li><b>A</b><span>O que não atende à Definição de Pronto não pode ser liberado nem apresentado na Review.</span></li>
+              <li><b>C</b><span>A Sprint tem duração fixa. Uma nova começa logo depois da anterior.</span></li>
+              <li><b>D</b><span>Durante a Sprint, a qualidade não diminui. Baixar a régua esconde o problema.</span></li>
+            </ul>
+            <p class="fonte">Fonte oficial: <a href="https://scrumguides.org/docs/scrumguide/v2020/2020-Scrum-Guide-PortugueseBR-3.0.pdf" rel="noopener">Guia do Scrum 2020, Incremento</a></p>
+          </div>
+        </details>
+      </li>
+      <li class="questao" id="q13" data-certa="B">
+        <div class="cabeca"><span class="num">13</span><span class="de">de 15</span><span class="tema">Artefatos</span></div>
+        <p class="enunciado">Na metade da Sprint, os Developers descobrem que precisam de uma tarefa que ninguém tinha previsto. Eles podem colocá-la no Sprint Backlog?</p>
+        <ul class="opcoes">
+          <li><button type="button" class="opcao" data-letra="A"><span class="letra">A</span><span class="texto">Não, o Sprint Backlog fica congelado depois da Sprint Planning</span></button></li>
+          <li><button type="button" class="opcao" data-letra="B"><span class="letra">B</span><span class="texto">Sim, o Sprint Backlog é atualizado conforme o time aprende</span></button></li>
+          <li><button type="button" class="opcao" data-letra="C"><span class="letra">C</span><span class="texto">Só se o Scrum Master aprovar a mudança por escrito</span></button></li>
+          <li><button type="button" class="opcao" data-letra="D"><span class="letra">D</span><span class="texto">Só na próxima Sprint, para não atrapalhar a atual</span></button></li>
+        </ul>
+        <p class="veredito" hidden></p>
+        <details>
+          <summary>Ver resposta e explicação</summary>
+          <div class="explica">
+            <p class="gabarito">Resposta certa: <b>B) Sim, o Sprint Backlog é atualizado conforme o time aprende</b></p>
+            <p>O Sprint Backlog junta três coisas: a Meta da Sprint (por quê), os itens escolhidos (o quê) e o plano (como). Ele mostra em tempo real o trabalho dos Developers. Se a descoberta mexer no escopo, eles conversam com o Product Owner, sem abandonar a meta.</p>
+            <p class="sub">Por que as outras estão erradas</p>
+            <ul class="porque">
+              <li><b>A</b><span>O que não muda é a Meta da Sprint. O plano para chegar nela muda sempre que preciso.</span></li>
+              <li><b>C</b><span>O Sprint Backlog é um plano feito pelos Developers e para eles. Não precisa dessa aprovação.</span></li>
+              <li><b>D</b><span>Se a tarefa é necessária para a meta, adiar colocaria a meta em risco.</span></li>
+            </ul>
+            <p class="fonte">Fonte oficial: <a href="https://scrumguides.org/docs/scrumguide/v2020/2020-Scrum-Guide-PortugueseBR-3.0.pdf" rel="noopener">Guia do Scrum 2020, Sprint Backlog</a></p>
+          </div>
+        </details>
+      </li>
+      <li class="questao" id="q14" data-certa="D">
+        <div class="cabeca"><span class="num">14</span><span class="de">de 15</span><span class="tema">Artefatos</span></div>
+        <p class="enunciado">Cada artefato do Scrum tem um compromisso ligado a ele. Qual par está certo?</p>
+        <ul class="opcoes">
+          <li><button type="button" class="opcao" data-letra="A"><span class="letra">A</span><span class="texto">Sprint Backlog e Definição de Pronto</span></button></li>
+          <li><button type="button" class="opcao" data-letra="B"><span class="letra">B</span><span class="texto">Incremento e Meta da Sprint</span></button></li>
+          <li><button type="button" class="opcao" data-letra="C"><span class="letra">C</span><span class="texto">Product Backlog e Meta da Sprint</span></button></li>
+          <li><button type="button" class="opcao" data-letra="D"><span class="letra">D</span><span class="texto">Product Backlog e Meta do Produto</span></button></li>
+        </ul>
+        <p class="veredito" hidden></p>
+        <details>
+          <summary>Ver resposta e explicação</summary>
+          <div class="explica">
+            <p class="gabarito">Resposta certa: <b>D) Product Backlog e Meta do Produto</b></p>
+            <p>Os três pares são: Product Backlog com Meta do Produto, Sprint Backlog com Meta da Sprint e Incremento com Definição de Pronto. Os compromissos entraram na versão de 2020 para dar foco e uma medida de progresso a cada artefato.</p>
+            <p class="sub">Por que as outras estão erradas</p>
+            <ul class="porque">
+              <li><b>A</b><span>O compromisso do Sprint Backlog é a Meta da Sprint.</span></li>
+              <li><b>B</b><span>O compromisso do Incremento é a Definição de Pronto.</span></li>
+              <li><b>C</b><span>A Meta da Sprint vale para uma Sprint. O Product Backlog olha mais longe.</span></li>
+            </ul>
+            <p class="fonte">Fonte oficial: <a href="https://scrumguides.org/docs/scrumguide/v2020/2020-Scrum-Guide-PortugueseBR-3.0.pdf" rel="noopener">Guia do Scrum 2020, Artefatos do Scrum</a></p>
+          </div>
+        </details>
+      </li>
+      <li class="questao" id="q15" data-certa="A">
+        <div class="cabeca"><span class="num">15</span><span class="de">de 15</span><span class="tema">Artefatos</span></div>
+        <p class="enunciado">Na terceira semana de uma Sprint de quatro, uma melhoria já atende à Definição de Pronto. Um cliente pede para usá-la agora. Pode entregar antes da Sprint Review?</p>
+        <ul class="opcoes">
+          <li><button type="button" class="opcao" data-letra="A"><span class="letra">A</span><span class="texto">Pode, um Incremento pode ser entregue antes do fim da Sprint</span></button></li>
+          <li><button type="button" class="opcao" data-letra="B"><span class="letra">B</span><span class="texto">Não, toda entrega precisa ser aprovada na Sprint Review</span></button></li>
+          <li><button type="button" class="opcao" data-letra="C"><span class="letra">C</span><span class="texto">Não, cada Sprint só pode ter um Incremento, e só no último dia</span></button></li>
+          <li><button type="button" class="opcao" data-letra="D"><span class="letra">D</span><span class="texto">Pode, mas a Sprint termina no momento da entrega</span></button></li>
+        </ul>
+        <p class="veredito" hidden></p>
+        <details>
+          <summary>Ver resposta e explicação</summary>
+          <div class="explica">
+            <p class="gabarito">Resposta certa: <b>A) Pode, um Incremento pode ser entregue antes do fim da Sprint</b></p>
+            <p>Assim que um item atende à Definição de Pronto, nasce um Incremento, e ele já pode chegar aos clientes. Na Review, o time apresenta a soma de tudo o que foi feito. Entregar cedo ainda traz uma vantagem: a conversa da Review já conta com quem usou.</p>
+            <p class="sub">Por que as outras estão erradas</p>
+            <ul class="porque">
+              <li><b>B</b><span>A Review não é uma barreira para liberar valor.</span></li>
+              <li><b>C</b><span>Vários Incrementos podem ser criados na mesma Sprint.</span></li>
+              <li><b>D</b><span>A Sprint continua até o fim do prazo, com a mesma meta.</span></li>
+            </ul>
+            <p class="fonte">Fonte oficial: <a href="https://scrumguides.org/docs/scrumguide/v2020/2020-Scrum-Guide-PortugueseBR-3.0.pdf" rel="noopener">Guia do Scrum 2020, Incremento</a></p>
+          </div>
+        </details>
+      </li>
+    </ol>
+
+    <section class="placar" aria-live="polite">
+      <p class="total" id="total">0 de 15 respondidas</p>
+      <p id="nota" hidden></p>
+    </section>
+
+    <section class="prova">
+      <h2>Sobre as provas de Scrum</h2>
+      <ul>
+        <li>Não existe uma prova única de Scrum. Várias organizações têm a sua, e o Guia do Scrum é a base.</li>
+        <li>A PSM I, da Scrum.org, tem 80 questões em 60 minutos e exige 85% de acerto.</li>
+        <li>A PSM I custa US$ 200 e só existe em inglês e japonês.</li>
+        <li>O Guia do Scrum é gratuito e tem tradução oficial para o português.</li>
+      </ul>
+    </section>
+
+    <section class="continua">
+      <h2>Quer continuar treinando?</h2>
+      <p>Por enquanto, são estas 15 questões. Se muita gente estudar por aqui, eu monto os simulados completos. O Guia do Scrum é curto e vale a leitura inteira.</p>
+      <a class="botao" href="https://scrumguides.org/docs/scrumguide/v2020/2020-Scrum-Guide-PortugueseBR-3.0.pdf" rel="noopener">Abrir o Guia do Scrum em português</a>
+    </section>
+
+    <section class="outros">
+      <h2>Outros simulados grátis</h2>
+      <ul>
+        <li><a href="/">ITIL® Foundation versão 5</a></li>
+        <li><a href="/aws-cloud-practitioner/">AWS Cloud Practitioner (CLF-C02)</a></li>
+        <li><a href="/az-900/">AZ-900: fundamentos do Azure</a></li>
+        <li><a href="/sc-900/">SC-900: segurança da Microsoft</a></li>
+        <li><a href="/aws-ai-practitioner/">AWS AI Practitioner (AIF-C01)</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p>Material independente, sem ligação com a Scrum.org ou a Scrum Alliance. O Guia do Scrum é de Ken Schwaber e Jeff Sutherland, com licença Creative Commons BY-SA 4.0. As questões e explicações desta página são texto próprio.</p>
+    <p>Questões originais, escritas com ajuda de IA a partir do Guia do Scrum. Não são perguntas reais de nenhuma prova.</p>
+    <p>Sem cookies e sem rastreamento.</p>
+  </footer>
+</div>
+<script type="application/json" id="textos">{"acertou": "Isso! Você acertou.", "errou": "Não foi dessa vez. A certa está circulada em verde.", "respondidas": "{X} de {T} respondidas", "placar": "Você acertou {X} de {T}", "acima": "Acima de 70%, um bom começo. A PSM I exige 85%, então mire mais alto.", "abaixo": "Abaixo de 70%. Releia as explicações das que errou e o Guia do Scrum, que é curto."}</script>
+<script>
+(function () {
+  document.documentElement.classList.remove("sem-js");
+  var T = JSON.parse(document.getElementById("textos").textContent);
+  var questoes = Array.prototype.slice.call(document.querySelectorAll(".questao"));
+  var total = document.getElementById("total"), nota = document.getElementById("nota");
+  var respondidas = 0, acertos = 0;
+  var CIRCULO = '<svg class="circulo" viewBox="0 0 44 44" aria-hidden="true"><path d="M24 4c10 1 17 9 16 19-1 11-10 18-20 17C10 39 3 31 4 21 5 12 13 5 26 6"/></svg>';
+  Array.prototype.forEach.call(document.querySelectorAll(".letra"), function (l) { l.insertAdjacentHTML("beforeend", CIRCULO); });
+  function preencher(s, x) { return s.replace("{X}", x).replace("{T}", questoes.length); }
+  questoes.forEach(function (q) {
+    var opcoes = Array.prototype.slice.call(q.querySelectorAll(".opcao"));
+    opcoes.forEach(function (b) {
+      b.addEventListener("click", function () {
+        if (q.classList.contains("respondida")) return;
+        q.classList.add("respondida");
+        var certa = q.getAttribute("data-certa");
+        var ok = b.getAttribute("data-letra") === certa;
+        respondidas++; if (ok) acertos++;
+        opcoes.forEach(function (o) {
+          o.setAttribute("aria-disabled", "true");
+          if (o.getAttribute("data-letra") === certa) o.classList.add("certa");
+        });
+        if (!ok) b.classList.add("errada");
+        b.setAttribute("aria-pressed", "true");
+        var v = q.querySelector(".veredito");
+        v.textContent = ok ? T.acertou : T.errou;
+        v.className = "veredito " + (ok ? "ok" : "bad");
+        v.hidden = false;
+        q.querySelector("details").open = true;
+        if (respondidas === questoes.length) {
+          total.innerHTML = "<span>" + preencher(T.placar, acertos) + "</span>";
+          nota.textContent = acertos / questoes.length >= 0.70 ? T.acima : T.abaixo;
+          nota.hidden = false;
+        } else {
+          total.textContent = preencher(T.respondidas, respondidas);
+        }
+      });
+    });
+  });
+})();
+</script>
+</body>
+</html>
