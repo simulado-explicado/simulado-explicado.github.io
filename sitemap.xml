@@ -2,5 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://simulado-explicado.github.io/</loc></url>
   <url><loc>https://simulado-explicado.github.io/es/</loc></url>
+  <url><loc>https://simulado-explicado.github.io/aws-cloud-practitioner/</loc></url>
+  <url><loc>https://simulado-explicado.github.io/es/aws-cloud-practitioner/</loc></url>
+  <url><loc>https://simulado-explicado.github.io/sc-900/</loc></url>
+  <url><loc>https://simulado-explicado.github.io/es/sc-900/</loc></url>
+  <url><loc>https://simulado-explicado.github.io/aws-ai-practitioner/</loc></url>
+  <url><loc>https://simulado-explicado.github.io/es/aws-ai-practitioner/</loc></url>
   <url><loc>https://simulado-explicado.github.io/portugal/</loc></url>
 </urlset>
